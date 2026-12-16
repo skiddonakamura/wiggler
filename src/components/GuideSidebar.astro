@@ -1,0 +1,26 @@
+---
+import MobileMenuFooter from '@astrojs/starlight/components/MobileMenuFooter.astro';
+import SidebarPersister from '@astrojs/starlight/components/SidebarPersister.astro';
+import SidebarSublist from '@astrojs/starlight/components/SidebarSublist.astro';
+import GuideNavigation from './GuideNavigation.astro';
+import { parseGameOverviewPath, parseWeaponPagePath } from '../utils/siteConfig';
+
+const pathname = Astro.url.pathname;
+const usesGuideNavigation = Boolean(
+	parseWeaponPagePath(pathname) || parseGameOverviewPath(pathname)
+);
+---
+
+{
+	usesGuideNavigation ? (
+		<GuideNavigation variant="sidebar" />
+	) : (
+		<SidebarPersister>
+			<SidebarSublist sublist={Astro.locals.starlightRoute.sidebar} />
+		</SidebarPersister>
+	)
+}
+
+<div class="md:sl-hidden">
+	<MobileMenuFooter />
+</div>

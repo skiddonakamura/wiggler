@@ -1,8 +1,18 @@
 ---
-title: "longsword - Guide"
-description: "longsword weapon guide for Monster Hunter world"
+title: "Longsword — Guide"
+description: "Longsword guide for Monster Hunter World: Iceborne is being prepared."
+tableOfContents: false
+publication:
+  status: draft
+pagefind: false
+sidebar:
+  hidden: true
+head:
+  - tag: meta
+    attrs:
+      name: robots
+      content: noindex, follow
 ---
+This Longsword guide page is being prepared.
 
-# longsword Guide
-
-Content for longsword guide will go here.
+[Open the original guide library](/world/guide/longsword.html) or [browse available Monster Hunter World: Iceborne guides](/world/).

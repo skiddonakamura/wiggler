@@ -1,10 +1,18 @@
 ---
-title: Guide
-description: Monster Hunter World guide
+title: "Guide"
+description: "Monster Hunter World: Iceborne guide is being prepared."
+tableOfContents: false
+publication:
+  status: draft
+pagefind: false
+sidebar:
+  hidden: true
+head:
+  - tag: meta
+    attrs:
+      name: robots
+      content: noindex, follow
 ---
+This section is being prepared.
 
-[← Back to Monster Hunter World](/world/)
-
-# Guide
-
-Content for Monster Hunter World guide will go here.
+[Open the original guide library](/world.html) or [browse available Monster Hunter World: Iceborne guides](/world/).

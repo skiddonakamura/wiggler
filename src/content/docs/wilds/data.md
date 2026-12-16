@@ -1,11 +1,18 @@
 ---
-title: Data
-description: Monster Hunter Wilds data and tips
-next: false
+title: "Data"
+description: "Monster Hunter Wilds data is being prepared."
+tableOfContents: false
+publication:
+  status: draft
+pagefind: false
+sidebar:
+  hidden: true
+head:
+  - tag: meta
+    attrs:
+      name: robots
+      content: noindex, follow
 ---
+This section is being prepared.
 
-[← Back to Monster Hunter Wilds](/wilds/)
-
-# Data
-
-Additional data and tips for Monster Hunter Wilds will go here.
+[Open the original guide library](/wilds.html) or [browse available Monster Hunter Wilds guides](/wilds/).

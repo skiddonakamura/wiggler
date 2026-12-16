@@ -1,8 +1,18 @@
 ---
-title: "lance - Guide"
-description: "lance weapon guide for Monster Hunter rise"
+title: "Lance — Guide"
+description: "Lance guide for Monster Hunter Rise: Sunbreak is being prepared."
+tableOfContents: false
+publication:
+  status: draft
+pagefind: false
+sidebar:
+  hidden: true
+head:
+  - tag: meta
+    attrs:
+      name: robots
+      content: noindex, follow
 ---
+This Lance guide page is being prepared.
 
-# lance Guide
-
-Content for lance guide will go here.
+[Open the original guide library](/rise/guide/lance.html) or [browse available Monster Hunter Rise: Sunbreak guides](/rise/).

@@ -1,8 +1,18 @@
 ---
-title: "dual Blades - Data"
-description: "dual Blades data for Monster Hunter world"
+title: "Dual Blades — Data"
+description: "Dual Blades data for Monster Hunter World: Iceborne is being prepared."
+tableOfContents: false
+publication:
+  status: draft
+pagefind: false
+sidebar:
+  hidden: true
+head:
+  - tag: meta
+    attrs:
+      name: robots
+      content: noindex, follow
 ---
+This Dual Blades data page is being prepared.
 
-# dual Blades Data
-
-Content for dual Blades data will go here.
+[Open the original guide library](/world.html) or [browse available Monster Hunter World: Iceborne guides](/world/).

@@ -1,8 +1,18 @@
 ---
-title: "switch axe - Guide"
-description: "switch axe weapon guide for Monster Hunter rise"
+title: "Switch Axe — Guide"
+description: "Switch Axe guide for Monster Hunter Rise: Sunbreak is being prepared."
+tableOfContents: false
+publication:
+  status: draft
+pagefind: false
+sidebar:
+  hidden: true
+head:
+  - tag: meta
+    attrs:
+      name: robots
+      content: noindex, follow
 ---
+This Switch Axe guide page is being prepared.
 
-# switch axe Guide
-
-Content for switch axe guide will go here.
+[Open the original guide library](/rise/guide/switch_axe.html) or [browse available Monster Hunter Rise: Sunbreak guides](/rise/).

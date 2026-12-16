@@ -1,8 +1,18 @@
 ---
-title: "charge Blade - Data"
-description: "charge Blade data for Monster Hunter world"
+title: "Charge Blade — Data"
+description: "Charge Blade data for Monster Hunter World: Iceborne is being prepared."
+tableOfContents: false
+publication:
+  status: draft
+pagefind: false
+sidebar:
+  hidden: true
+head:
+  - tag: meta
+    attrs:
+      name: robots
+      content: noindex, follow
 ---
+This Charge Blade data page is being prepared.
 
-# charge Blade Data
-
-Content for charge Blade data will go here.
+[Open the original guide library](/world.html) or [browse available Monster Hunter World: Iceborne guides](/world/).

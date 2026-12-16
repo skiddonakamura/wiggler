@@ -1,0 +1,64 @@
+---
+import GuideNavigation from './GuideNavigation.astro';
+import {
+	gameConfigs,
+	parseWeaponPagePath,
+	weaponConfigBySlug,
+} from '../utils/siteConfig';
+
+const guideRoute = parseWeaponPagePath(Astro.url.pathname);
+const game = guideRoute && gameConfigs.find((entry) => entry.slug === guideRoute.game);
+const weapon = guideRoute && weaponConfigBySlug[guideRoute.weapon];
+const title = Astro.locals.starlightRoute.entry.data.title;
+const publication = Astro.locals.starlightRoute.entry.data.publication;
+---
+
+{
+	guideRoute && game && weapon && (
+		<>
+			<GuideNavigation variant="tabs" />
+			<p class="guide-context">{game.label} · {weapon.label}</p>
+		</>
+	)
+}
+
+<h1 id="_top">{title}</h1>
+
+{publication?.status === 'migration' && (
+	<p class="migration-status">
+		Some figures and build cards are still being added.
+		{publication.sourceUrl && <> Find the complete figures in the <a href={publication.sourceUrl}>source guide</a>.</>}
+	</p>
+)}
+{publication?.status === 'draft' && <p class="migration-status">This page is being prepared.</p>}
+
+<style>
+	.migration-status {
+		background: var(--sl-color-gray-6);
+		border-left: 3px solid var(--sl-color-accent);
+		padding: 0.75rem 1rem;
+	}
+
+	.guide-context {
+		color: var(--sl-color-gray-3);
+		font-family: var(--sl-font-mono);
+		font-size: var(--sl-text-xs);
+		letter-spacing: 0.09em;
+		margin: 0.25rem 0 0;
+		text-transform: uppercase;
+	}
+
+	@layer starlight.core {
+		h1 {
+			color: var(--sl-color-white);
+			font-size: var(--sl-text-h1);
+			font-weight: 600;
+			line-height: var(--sl-line-height-headings);
+			margin-top: 1rem;
+		}
+
+		.guide-context + h1 {
+			margin-top: 0.35rem;
+		}
+	}
+</style>

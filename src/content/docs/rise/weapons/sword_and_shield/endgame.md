@@ -1,8 +1,18 @@
 ---
-title: "sword and shield - Endgame"
-description: "sword and shield endgame sets for Monster Hunter rise"
+title: "Sword and Shield — Endgame Sets"
+description: "Sword and Shield endgame sets for Monster Hunter Rise: Sunbreak is being prepared."
+tableOfContents: false
+publication:
+  status: draft
+pagefind: false
+sidebar:
+  hidden: true
+head:
+  - tag: meta
+    attrs:
+      name: robots
+      content: noindex, follow
 ---
+This Sword and Shield endgame sets page is being prepared.
 
-# sword and shield Endgame
-
-Content for sword and shield endgame will go here.
+[Open the original guide library](/rise/endgame/sword_and_shield.html) or [browse available Monster Hunter Rise: Sunbreak guides](/rise/).

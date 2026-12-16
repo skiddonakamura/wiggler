@@ -1,24 +1,31 @@
 ---
 import type { HTMLAttributes } from 'astro/types';
-import type { ImageMetadata } from 'astro:assets';
+import type { ImageMetadata } from 'astro';
 import { Image } from 'astro:assets';
+import { withBasePath } from '../utils/paths';
 
 interface Props extends Omit<HTMLAttributes<'a'>, 'title'> {
   title: string;
   href: string;
   img: ImageMetadata;
+  priority?: boolean;
 }
 
-const { title, href, img, ...attributes } = Astro.props;
+const { title, href, img, priority = false, ...attributes } = Astro.props;
 ---
 
 <div class="sl-link-card">
-  <a href={href} {...attributes}>
+  <a href={withBasePath(href)} {...attributes}>
     <Image
       src={img}
       alt={title}
       format="webp"
-      loading="lazy"
+      widths={[320, 480, 768, 1024]}
+      sizes="(min-width: 50rem) 24rem, calc(100vw - 2rem)"
+      width={1024}
+      loading={priority ? 'eager' : 'lazy'}
+      fetchpriority={priority ? 'high' : 'auto'}
+      decoding="async"
     />
   </a>
 </div>

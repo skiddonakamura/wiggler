@@ -1,31 +1,33 @@
+import { stripBasePath, withBasePath } from './paths.ts';
+
 export const gameConfigs = [
-	{ slug: 'wilds', label: 'Monster Hunter Wilds' },
-	{ slug: 'rise', label: 'Monster Hunter Rise: Sunbreak' },
-	{ slug: 'world', label: 'Monster Hunter World: Iceborne' },
+	{ slug: 'wilds', label: 'Monster Hunter Wilds', navLabel: 'Wilds' },
+	{ slug: 'rise', label: 'Monster Hunter Rise: Sunbreak', navLabel: 'Rise' },
+	{ slug: 'world', label: 'Monster Hunter World: Iceborne', navLabel: 'World' },
 ] as const;
 
 export const weaponConfigs = [
-	{ slug: 'greatsword', label: 'Greatsword' },
-	{ slug: 'longsword', label: 'Longsword' },
-	{ slug: 'sword_and_shield', label: 'Sword and Shield' },
-	{ slug: 'dual_blades', label: 'Dual Blades' },
-	{ slug: 'hammer', label: 'Hammer' },
-	{ slug: 'hunting_horn', label: 'Hunting Horn' },
-	{ slug: 'lance', label: 'Lance' },
-	{ slug: 'gunlance', label: 'Gunlance' },
-	{ slug: 'switch_axe', label: 'Switch Axe' },
-	{ slug: 'charge_blade', label: 'Charge Blade' },
-	{ slug: 'insect_glaive', label: 'Insect Glaive' },
-	{ slug: 'light_bowgun', label: 'Light Bowgun' },
-	{ slug: 'heavy_bowgun', label: 'Heavy Bowgun' },
-	{ slug: 'bow', label: 'Bow' },
+	{ slug: 'greatsword', label: 'Greatsword', glyph: 'GS' },
+	{ slug: 'longsword', label: 'Longsword', glyph: 'LS' },
+	{ slug: 'sword_and_shield', label: 'Sword and Shield', glyph: 'SnS' },
+	{ slug: 'dual_blades', label: 'Dual Blades', glyph: 'DB' },
+	{ slug: 'hammer', label: 'Hammer', glyph: 'HAM' },
+	{ slug: 'hunting_horn', label: 'Hunting Horn', glyph: 'HH' },
+	{ slug: 'lance', label: 'Lance', glyph: 'LAN' },
+	{ slug: 'gunlance', label: 'Gunlance', glyph: 'GL' },
+	{ slug: 'switch_axe', label: 'Switch Axe', glyph: 'SA' },
+	{ slug: 'charge_blade', label: 'Charge Blade', glyph: 'CB' },
+	{ slug: 'insect_glaive', label: 'Insect Glaive', glyph: 'IG' },
+	{ slug: 'light_bowgun', label: 'Light Bowgun', glyph: 'LBG' },
+	{ slug: 'heavy_bowgun', label: 'Heavy Bowgun', glyph: 'HBG' },
+	{ slug: 'bow', label: 'Bow', glyph: 'BOW' },
 ] as const;
 
 export const sectionConfigs = [
-	{ slug: 'guide', label: 'Guide' },
-	{ slug: 'progression', label: 'Progression' },
-	{ slug: 'endgame', label: 'Endgame Sets' },
-	{ slug: 'data', label: 'Game Data' },
+	{ slug: 'guide', label: 'Guide', tabLabel: 'Guide' },
+	{ slug: 'progression', label: 'Progression', tabLabel: 'Progression' },
+	{ slug: 'endgame', label: 'Endgame Sets', tabLabel: 'Endgame' },
+	{ slug: 'data', label: 'Game Data', tabLabel: 'Data' },
 ] as const;
 
 export const paginationSectionConfigs = sectionConfigs.filter(
@@ -36,6 +38,26 @@ export type GameSlug = (typeof gameConfigs)[number]['slug'];
 export type WeaponSlug = (typeof weaponConfigs)[number]['slug'];
 export type SectionSlug = (typeof sectionConfigs)[number]['slug'];
 
+/**
+ * The navigation is intentionally modelled separately from the Starlight sidebar.
+ * That lets a game opt into a different weapon roster or section set as guides are
+ * ported, without creating a deeply nested global navigation tree.
+ */
+export type GuideNavigationConfig = {
+	game: GameSlug;
+	weapons: readonly WeaponSlug[];
+	sections: readonly SectionSlug[];
+};
+
+const standardWeaponRoster = weaponConfigs.map((weapon) => weapon.slug) as WeaponSlug[];
+const standardSections = sectionConfigs.map((section) => section.slug) as SectionSlug[];
+
+export const guideNavigationConfigs = [
+	{ game: 'wilds', weapons: standardWeaponRoster, sections: standardSections },
+	{ game: 'rise', weapons: standardWeaponRoster, sections: standardSections },
+	{ game: 'world', weapons: standardWeaponRoster, sections: standardSections },
+] satisfies readonly GuideNavigationConfig[];
+
 export const weaponSlugs = weaponConfigs.map((weapon) => weapon.slug);
 
 export const weaponDisplayNames = Object.fromEntries(
@@ -43,15 +65,44 @@ export const weaponDisplayNames = Object.fromEntries(
 ) as Record<WeaponSlug, string>;
 
 export const gameOverviewHrefs = Object.fromEntries(
-	gameConfigs.map((game) => [game.slug, `/${game.slug}/`])
+	gameConfigs.map((game) => [game.slug, withBasePath(`/${game.slug}/`)])
 ) as Record<GameSlug, string>;
+
+export const weaponConfigBySlug = Object.fromEntries(
+	weaponConfigs.map((weapon) => [weapon.slug, weapon])
+) as Record<WeaponSlug, (typeof weaponConfigs)[number]>;
+
+export const sectionConfigBySlug = Object.fromEntries(
+	sectionConfigs.map((section) => [section.slug, section])
+) as Record<SectionSlug, (typeof sectionConfigs)[number]>;
+
+export function getGuideNavigationConfig(game: GameSlug) {
+	const config = guideNavigationConfigs.find((entry) => entry.game === game);
+
+	if (!config) {
+		throw new Error(`No guide navigation configuration exists for "${game}".`);
+	}
+
+	return config;
+}
+
+export function getGuideHref(game: GameSlug, weapon: WeaponSlug, section: SectionSlug) {
+	return withBasePath(`/${game}/weapons/${weapon}/${section}/`);
+}
+
+/** Temporary original-library destinations for sections still being prepared. */
+export function getLegacyGuideHref(game: GameSlug, weapon?: WeaponSlug, section?: SectionSlug) {
+	return withBasePath(weapon && section && section !== 'data'
+		? `/${game}/${section}/${weapon}.html`
+		: `/${game}.html`);
+}
 
 const validGameSlugs = new Set(gameConfigs.map((game) => game.slug));
 const validWeaponSlugs = new Set(weaponConfigs.map((weapon) => weapon.slug));
 const validSectionSlugs = new Set(sectionConfigs.map((section) => section.slug));
 
 export function normalizePathname(pathname: string) {
-	return pathname.replace(/\/$/, '') || '/';
+	return stripBasePath(pathname).replace(/\/$/, '') || '/';
 }
 
 export function parseGameOverviewPath(pathname: string): GameSlug | null {

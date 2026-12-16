@@ -1,8 +1,18 @@
 ---
-title: "hammer - Guide"
-description: "hammer weapon guide for Monster Hunter rise"
+title: "Hammer — Guide"
+description: "Hammer guide for Monster Hunter Rise: Sunbreak is being prepared."
+tableOfContents: false
+publication:
+  status: draft
+pagefind: false
+sidebar:
+  hidden: true
+head:
+  - tag: meta
+    attrs:
+      name: robots
+      content: noindex, follow
 ---
+This Hammer guide page is being prepared.
 
-# hammer Guide
-
-Content for hammer guide will go here.
+[Open the original guide library](/rise/guide/hammer.html) or [browse available Monster Hunter Rise: Sunbreak guides](/rise/).

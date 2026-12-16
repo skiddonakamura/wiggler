@@ -1,8 +1,18 @@
 ---
-title: "uow - Endgame"
-description: "uow endgame sets for Monster Hunter rise"
+title: "Bow — Endgame Sets"
+description: "Bow endgame sets for Monster Hunter Rise: Sunbreak is being prepared."
+tableOfContents: false
+publication:
+  status: draft
+pagefind: false
+sidebar:
+  hidden: true
+head:
+  - tag: meta
+    attrs:
+      name: robots
+      content: noindex, follow
 ---
+This Bow endgame sets page is being prepared.
 
-# uow Endgame
-
-Content for uow endgame will go here.
+[Open the original guide library](/rise/endgame/bow.html) or [browse available Monster Hunter Rise: Sunbreak guides](/rise/).

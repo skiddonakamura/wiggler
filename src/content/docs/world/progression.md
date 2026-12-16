@@ -1,10 +1,18 @@
 ---
-title: Progression
-description: Monster Hunter World progression guide
+title: "Progression"
+description: "Monster Hunter World: Iceborne progression is being prepared."
+tableOfContents: false
+publication:
+  status: draft
+pagefind: false
+sidebar:
+  hidden: true
+head:
+  - tag: meta
+    attrs:
+      name: robots
+      content: noindex, follow
 ---
+This section is being prepared.
 
-[← Back to Monster Hunter World](/world/)
-
-# Progression
-
-Content for Monster Hunter World progression will go here.
+[Open the original guide library](/world.html) or [browse available Monster Hunter World: Iceborne guides](/world/).

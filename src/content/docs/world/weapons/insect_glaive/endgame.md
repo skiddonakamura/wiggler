@@ -1,8 +1,18 @@
 ---
-title: "insect glaive - Endgame"
-description: "insect glaive endgame sets for Monster Hunter world"
+title: "Insect Glaive — Endgame Sets"
+description: "Insect Glaive endgame sets for Monster Hunter World: Iceborne is being prepared."
+tableOfContents: false
+publication:
+  status: draft
+pagefind: false
+sidebar:
+  hidden: true
+head:
+  - tag: meta
+    attrs:
+      name: robots
+      content: noindex, follow
 ---
+This Insect Glaive endgame sets page is being prepared.
 
-# insect glaive Endgame
-
-Content for insect glaive endgame will go here.
+[Open the original guide library](/world/endgame/insect_glaive.html) or [browse available Monster Hunter World: Iceborne guides](/world/).

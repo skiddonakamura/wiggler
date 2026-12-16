@@ -1,8 +1,18 @@
 ---
-title: "greatsword - Progression"
-description: "greatsword weapon progression for Monster Hunter rise"
+title: "Greatsword — Progression"
+description: "Greatsword progression for Monster Hunter Rise: Sunbreak is being prepared."
+tableOfContents: false
+publication:
+  status: draft
+pagefind: false
+sidebar:
+  hidden: true
+head:
+  - tag: meta
+    attrs:
+      name: robots
+      content: noindex, follow
 ---
+This Greatsword progression page is being prepared.
 
-# greatsword Progression
-
-Content for greatsword progression will go here.
+[Open the original guide library](/rise/progression/greatsword.html) or [browse available Monster Hunter Rise: Sunbreak guides](/rise/).

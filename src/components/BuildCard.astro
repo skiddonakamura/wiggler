@@ -1,4 +1,6 @@
 ---
+import { withBasePath } from '../utils/paths';
+
 interface Props {
 	title: string;
 	tier: 'Meta' | 'Comfort' | 'Budget' | 'Meme';
@@ -18,7 +20,7 @@ const { title, tier, audience, calculator } = Astro.props;
 		<span>{audience}</span>
 	</header>
 	<div class="content"><slot /></div>
-	{calculator && <p class="calculator"><a href={calculator} target="_blank" rel="noreferrer">Open in set builder <span aria-hidden="true">↗</span></a></p>}
+	{calculator && <p class="calculator"><a href={withBasePath(calculator)} target="_blank" rel="noreferrer">Open in set builder <span aria-hidden="true">↗</span></a></p>}
 </section>
 
 <style>

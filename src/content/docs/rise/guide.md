@@ -1,10 +1,18 @@
 ---
-title: Guide
-description: Monster Hunter Rise guide
+title: "Guide"
+description: "Monster Hunter Rise: Sunbreak guide is being prepared."
+tableOfContents: false
+publication:
+  status: draft
+pagefind: false
+sidebar:
+  hidden: true
+head:
+  - tag: meta
+    attrs:
+      name: robots
+      content: noindex, follow
 ---
+This section is being prepared.
 
-[← Back to Monster Hunter Rise](/rise/)
-
-# Guide
-
-Content for Monster Hunter Rise guide will go here.
+[Open the original guide library](/rise.html) or [browse available Monster Hunter Rise: Sunbreak guides](/rise/).

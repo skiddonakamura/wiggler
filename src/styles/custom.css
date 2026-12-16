@@ -1,5 +1,21 @@
 @import 'katex/dist/katex.min.css';
 
+@font-face {
+	font-display: swap;
+	font-family: 'Lato';
+	font-style: normal;
+	font-weight: 400;
+	src: url('/fonts/lato-400.woff2') format('woff2');
+}
+
+@font-face {
+	font-display: swap;
+	font-family: 'Lato';
+	font-style: normal;
+	font-weight: 700;
+	src: url('/fonts/lato-700.woff2') format('woff2');
+}
+
 :root {
 	--sl-color-accent-low: #213c39;
 	--sl-color-accent: #8fd1bd;
@@ -12,13 +28,22 @@
 	--sl-color-gray-5: #3e403d;
 	--sl-color-gray-6: #272a28;
 	--sl-color-black: #151715;
-	--sl-font: 'Didact Gothic', ui-sans-serif, system-ui, sans-serif;
+	--sl-font: 'Lato', ui-sans-serif, system-ui, sans-serif;
 }
 
-@font-face {
-	font-display: swap;
-	font-family: 'Didact Gothic';
-	src: url('/fonts/didact-gothic.woff2') format('woff2');
+:root[data-theme='light'] {
+	--sl-color-accent-low: #d9eee6;
+	--sl-color-accent: #276553;
+	--sl-color-accent-high: #163e32;
+	--sl-color-white: #202923;
+	--sl-color-gray-1: #303b34;
+	--sl-color-gray-2: #424e46;
+	--sl-color-gray-3: #59665d;
+	--sl-color-gray-4: #849187;
+	--sl-color-gray-5: #c6d0c8;
+	--sl-color-gray-6: #e9eee8;
+	--sl-color-gray-7: #f1f5ef;
+	--sl-color-black: #fcfdf9;
 }
 
 main {
@@ -55,8 +80,7 @@ main details summary {
 	font-weight: 700;
 }
 
-/* Text-first control labels: all schemes are rendered in HTML so switching works
-   without JavaScript or icon requests. The selected value is exposed visually. */
+/* All schemes are rendered in HTML so the selected controls work without JS. */
 .control-display {
 	display: inline;
 	white-space: nowrap;
@@ -83,6 +107,10 @@ main details summary {
 	max-inline-size: none;
 	vertical-align: -.5em;
 	width: auto;
+}
+
+:root[data-theme='light'] .control-icon {
+	filter: invert(1);
 }
 
 .control-key--switch,
@@ -116,39 +144,94 @@ main details summary {
 	}
 }
 
-/* Center images and their figure captions */
+/* Center standalone images. Figure captions are grouped by rehypeFigureCaptions. */
 img {
 	display: block;
 	margin-inline: auto;
 }
 
-/* Caption in the same paragraph as the image (no blank line between them) */
-p:has(> img) {
-	text-align: center;
+/* The SnS contributor marks are inline signatures in the source document. */
+.sl-markdown-content img[src*='/wilds/sword_and_shield/images/guide-about-the-author-'] {
+	display: inline-block;
+	height: 1.4em;
+	margin: 0 0.12em;
+	vertical-align: -0.3em;
+	width: 1.4em;
 }
 
-/* Caption in a separate paragraph after the image (blank line between them) */
-p:has(> img) + p > em:only-child {
-	display: block;
-	text-align: center;
+.sl-markdown-content p:has(> img[src*='/wilds/sword_and_shield/images/guide-about-the-author-']) {
+	text-align: inherit;
 }
 
-/* Center tables and their following captions */
+
+
+/* Keep standalone data tables compact and centered. */
 table {
 	width: fit-content;
+	max-width: 100%;
 	margin-inline: auto;
 	text-align: center;
 }
 
-table + p > em:only-child {
-	display: block;
+/* A source caption beginning with “Fig” becomes a semantic, unified media card. */
+.sl-markdown-content .media-figure {
+	display: flow-root;
+	inline-size: fit-content;
+	max-inline-size: 100%;
+	margin: 1.5rem auto;
+	overflow: hidden;
+	background: var(--sl-color-bg-nav);
+	border: 1px solid var(--sl-color-hairline-light);
+	border-radius: 0.55rem;
+	box-shadow: var(--sl-shadow-sm);
 	text-align: center;
 }
 
-/* Center captions after video embeds */
-/* The first embed on a page has a <script> injected after it, breaking the adjacent sibling selector */
-lite-youtube + p > em:only-child,
-lite-youtube + script + p > em:only-child {
+.sl-markdown-content .media-figure > p,
+.sl-markdown-content .media-figure > p > img,
+.sl-markdown-content .media-figure > lite-youtube,
+.sl-markdown-content .media-figure > video,
+.sl-markdown-content .media-figure > iframe {
+	margin: 0;
+}
+
+.sl-markdown-content .media-figure > p > img,
+.sl-markdown-content .media-figure > video,
+.sl-markdown-content .media-figure > iframe,
+.sl-markdown-content .media-figure > lite-youtube {
 	display: block;
+	max-inline-size: 100%;
+}
+
+.sl-markdown-content .media-figure__table-scroll {
+	max-inline-size: 100%;
+	overflow-x: auto;
+}
+
+.sl-markdown-content .media-figure__table-scroll > table {
+	inline-size: 100%;
+	margin: 0;
+}
+
+@media (max-width: 50rem) {
+	.sl-markdown-content .media-figure:has(> .media-figure__table-scroll) {
+		inline-size: 100%;
+	}
+
+	.sl-markdown-content .media-figure__table-scroll > table {
+		min-inline-size: 40rem;
+	}
+}
+
+.sl-markdown-content .media-figure > figcaption {
+	display: block;
+	margin: 0;
+	padding: 0.6rem 0.9rem;
+	border-top: 1px solid var(--sl-color-hairline-light);
+	background: color-mix(in srgb, var(--sl-color-bg-nav) 88%, var(--sl-color-accent-low));
+	color: var(--sl-color-gray-2);
+	font-size: var(--sl-text-sm);
+	font-style: italic;
+	line-height: 1.45;
 	text-align: center;
 }

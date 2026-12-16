@@ -1,6 +1,6 @@
 import type { ControlMapping } from './controlsMapping';
 
-type GameId = 'wilds';
+export type GameId = 'wilds';
 
 const BASE_PATH = '/button_icons';
 
@@ -10,7 +10,7 @@ type GameControls = Record<GameId, ActionControls>;
 // Wilds defaults are based on the published default control tables referenced here:
 // https://www.capcom-support.com/hc/en-us/articles/20394941803292-Monster-Hunter-Wilds-Online-Manual
 // https://game8.co/games/Monster-Hunter-Wilds/archives/499810
-const gameControls: GameControls = {
+const gameControls = {
 	wilds: {
 		attack_primary: {
 			switch: 'X',
@@ -307,12 +307,16 @@ const gameControls: GameControls = {
 			keyboard: 'Ctrl + Up / Down',
 		},
 	},
-};
+} satisfies GameControls;
+
+export type GameAction = keyof typeof gameControls.wilds;
 
 export function getGameControlMapping(game: string, action: string): ControlMapping | undefined {
 	if (game !== 'wilds') {
 		return undefined;
 	}
 
-	return gameControls[game][action];
+	return Object.hasOwn(gameControls[game], action)
+		? gameControls[game][action as GameAction]
+		: undefined;
 }

@@ -1,8 +1,18 @@
 ---
-title: "uow - Data"
-description: "uow data for Monster Hunter wilds"
+title: "Bow — Data"
+description: "Bow data for Monster Hunter Wilds is being prepared."
+tableOfContents: false
+publication:
+  status: draft
+pagefind: false
+sidebar:
+  hidden: true
+head:
+  - tag: meta
+    attrs:
+      name: robots
+      content: noindex, follow
 ---
+This Bow data page is being prepared.
 
-# uow Data
-
-Content for uow data will go here.
+[Open the original guide library](/wilds.html) or [browse available Monster Hunter Wilds guides](/wilds/).

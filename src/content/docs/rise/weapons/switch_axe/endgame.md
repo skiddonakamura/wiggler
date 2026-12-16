@@ -1,8 +1,18 @@
 ---
-title: "switch axe - Endgame"
-description: "switch axe endgame sets for Monster Hunter rise"
+title: "Switch Axe — Endgame Sets"
+description: "Switch Axe endgame sets for Monster Hunter Rise: Sunbreak is being prepared."
+tableOfContents: false
+publication:
+  status: draft
+pagefind: false
+sidebar:
+  hidden: true
+head:
+  - tag: meta
+    attrs:
+      name: robots
+      content: noindex, follow
 ---
+This Switch Axe endgame sets page is being prepared.
 
-# switch axe Endgame
-
-Content for switch axe endgame will go here.
+[Open the original guide library](/rise/endgame/switch_axe.html) or [browse available Monster Hunter Rise: Sunbreak guides](/rise/).

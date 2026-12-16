@@ -1,8 +1,18 @@
 ---
-title: "light Bowgun - Data"
-description: "light Bowgun data for Monster Hunter wilds"
+title: "Light Bowgun — Data"
+description: "Light Bowgun data for Monster Hunter Wilds is being prepared."
+tableOfContents: false
+publication:
+  status: draft
+pagefind: false
+sidebar:
+  hidden: true
+head:
+  - tag: meta
+    attrs:
+      name: robots
+      content: noindex, follow
 ---
+This Light Bowgun data page is being prepared.
 
-# light Bowgun Data
-
-Content for light Bowgun data will go here.
+[Open the original guide library](/wilds.html) or [browse available Monster Hunter Wilds guides](/wilds/).

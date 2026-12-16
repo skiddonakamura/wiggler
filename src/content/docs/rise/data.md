@@ -1,11 +1,18 @@
 ---
-title: Data
-description: Monster Hunter Rise data and tips
-next: false
+title: "Data"
+description: "Monster Hunter Rise: Sunbreak data is being prepared."
+tableOfContents: false
+publication:
+  status: draft
+pagefind: false
+sidebar:
+  hidden: true
+head:
+  - tag: meta
+    attrs:
+      name: robots
+      content: noindex, follow
 ---
+This section is being prepared.
 
-[← Back to Monster Hunter Rise](/rise/)
-
-# Data
-
-Additional data and tips for Monster Hunter Rise will go here.
+[Open the original guide library](/rise.html) or [browse available Monster Hunter Rise: Sunbreak guides](/rise/).

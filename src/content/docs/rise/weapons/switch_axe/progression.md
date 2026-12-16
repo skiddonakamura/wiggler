@@ -1,8 +1,18 @@
 ---
-title: "switch axe - Progression"
-description: "switch axe weapon progression for Monster Hunter rise"
+title: "Switch Axe — Progression"
+description: "Switch Axe progression for Monster Hunter Rise: Sunbreak is being prepared."
+tableOfContents: false
+publication:
+  status: draft
+pagefind: false
+sidebar:
+  hidden: true
+head:
+  - tag: meta
+    attrs:
+      name: robots
+      content: noindex, follow
 ---
+This Switch Axe progression page is being prepared.
 
-# switch axe Progression
-
-Content for switch axe progression will go here.
+[Open the original guide library](/rise/progression/switch_axe.html) or [browse available Monster Hunter Rise: Sunbreak guides](/rise/).

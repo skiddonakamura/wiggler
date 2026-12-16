@@ -1,8 +1,18 @@
 ---
-title: "gunlance - Data"
-description: "gunlance data for Monster Hunter world"
+title: "Gunlance — Data"
+description: "Gunlance data for Monster Hunter World: Iceborne is being prepared."
+tableOfContents: false
+publication:
+  status: draft
+pagefind: false
+sidebar:
+  hidden: true
+head:
+  - tag: meta
+    attrs:
+      name: robots
+      content: noindex, follow
 ---
+This Gunlance data page is being prepared.
 
-# gunlance Data
-
-Content for gunlance data will go here.
+[Open the original guide library](/world.html) or [browse available Monster Hunter World: Iceborne guides](/world/).

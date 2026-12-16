@@ -1,8 +1,18 @@
 ---
-title: "hammer - Data"
-description: "hammer data for Monster Hunter rise"
+title: "Hammer — Data"
+description: "Hammer data for Monster Hunter Rise: Sunbreak is being prepared."
+tableOfContents: false
+publication:
+  status: draft
+pagefind: false
+sidebar:
+  hidden: true
+head:
+  - tag: meta
+    attrs:
+      name: robots
+      content: noindex, follow
 ---
+This Hammer data page is being prepared.
 
-# hammer Data
-
-Content for hammer data will go here.
+[Open the original guide library](/rise.html) or [browse available Monster Hunter Rise: Sunbreak guides](/rise/).

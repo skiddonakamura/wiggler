@@ -1,8 +1,18 @@
 ---
-title: "insect glaive - Endgame"
-description: "insect glaive endgame sets for Monster Hunter rise"
+title: "Insect Glaive — Endgame Sets"
+description: "Insect Glaive endgame sets for Monster Hunter Rise: Sunbreak is being prepared."
+tableOfContents: false
+publication:
+  status: draft
+pagefind: false
+sidebar:
+  hidden: true
+head:
+  - tag: meta
+    attrs:
+      name: robots
+      content: noindex, follow
 ---
+This Insect Glaive endgame sets page is being prepared.
 
-# insect glaive Endgame
-
-Content for insect glaive endgame will go here.
+[Open the original guide library](/rise/endgame/insect_glaive.html) or [browse available Monster Hunter Rise: Sunbreak guides](/rise/).

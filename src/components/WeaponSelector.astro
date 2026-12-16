@@ -1,93 +1,100 @@
 ---
 import { Image } from 'astro:assets';
-import { processWeaponData } from '../utils/weapons';
-import type { WeaponContent } from '../utils/weapons';
-import { sectionConfigs, type GameSlug } from '../utils/siteConfig';
+import { getCollection } from 'astro:content';
+import { weaponIcons } from '../utils/weapons';
+import { gameConfigs, getGuideHref, getLegacyGuideHref, sectionConfigs, weaponConfigBySlug, type GameSlug } from '../utils/siteConfig';
+import { buildGuideAvailability, getAvailableSections, getAvailableWeapons } from '../utils/guideAvailability';
 
 interface Props {
 	game: GameSlug;
 }
 
 const { game } = Astro.props;
-
-const weaponContentModules = {
-	wilds: import.meta.glob('../content/docs/wilds/weapons/*/*.{md,mdx}', { eager: true }),
-	rise: import.meta.glob('../content/docs/rise/weapons/*/*.{md,mdx}', { eager: true }),
-	world: import.meta.glob('../content/docs/world/weapons/*/*.{md,mdx}', { eager: true }),
-} satisfies Record<GameSlug, Record<string, WeaponContent>>;
-
-const weapons = processWeaponData(Object.values(weaponContentModules[game]));
-
+const availability = buildGuideAvailability(await getCollection('docs'));
+const weapons = getAvailableWeapons(availability, game).map((slug) => weaponConfigBySlug[slug]);
+const gameLabel = gameConfigs.find((entry) => entry.slug === game)!.label;
 const sectionDescriptions = {
 	guide: 'Learn the moveset and core gameplan.',
 	progression: 'Build a loadout for the story.',
-	endgame: 'Choose a polished late-game set.',
+	endgame: 'Choose a late-game set.',
 	data: 'Reference frame data and mechanics.',
 } as const;
 ---
 
-<weapon-selector>
-	<section class="weapon-selector" aria-label="Weapon guides">
-		<div class="weapon-tabs" role="tablist" aria-label="Weapons">
-			{weapons.map((weapon, index) => (
-				<button
-					id={`weapon-tab-${game}-${weapon.name}`}
-					class="weapon-tab"
-					data-weapon-tab={weapon.name}
-					role="tab"
-					aria-label={weapon.displayName}
-					aria-selected="false"
-					aria-controls={`weapon-panel-${game}-${weapon.name}`}
-					tabindex={index === 0 ? 0 : -1}
-				>
-					<Image src={weapon.icon} alt="" />
-				</button>
-			))}
-		</div>
-
-		{weapons.map((weapon) => (
-			<section
-				id={`weapon-panel-${game}-${weapon.name}`}
-				class="weapon-panel"
-				data-weapon-panel={weapon.name}
-				role="tabpanel"
-				aria-labelledby={`weapon-tab-${game}-${weapon.name}`}
-				hidden
-			>
-				<div class="panel-heading">
-					<Image src={weapon.icon} alt="" />
-					<div>
-						<h3>{weapon.displayName}</h3>
-					</div>
-				</div>
-
-				<div class="section-links">
-					{sectionConfigs.map((section) => (
-						<a class="section-link" href={`/${game}/weapons/${weapon.name}/${section.slug}/`}>
-							<span class="section-label">{section.label}</span>
-							<span class="section-description">{sectionDescriptions[section.slug]}</span>
-							<span class="section-arrow" aria-hidden="true">→</span>
-						</a>
-					))}
-				</div>
-			</section>
-		))}
+{weapons.length === 0 ? (
+	<section class="migration-notice" aria-label="Guide availability">
+		<p>{gameLabel} guides are being prepared for this site. The original guide library is still available.</p>
+		<a class="section-link" href={getLegacyGuideHref(game)}>
+			<span class="section-label">Open {gameLabel} guides</span>
+			<span class="section-description">Browse the original guide library.</span>
+			<span class="section-arrow" aria-hidden="true">→</span>
+		</a>
 	</section>
-</weapon-selector>
+) : (
+	<weapon-selector>
+		<section class="weapon-selector" aria-label="Weapon guides">
+			<p class="availability-note">Choose a weapon below. More guides are available in the <a href={getLegacyGuideHref(game)}>original library</a>.</p>
+			<nav class="weapon-tabs" aria-label="Weapons">
+				{weapons.map((weapon) => (
+					<a
+						id={`weapon-tab-${game}-${weapon.slug}`}
+						class="weapon-tab"
+						data-weapon-tab={weapon.slug}
+						href={`#weapon-panel-${game}-${weapon.slug}`}
+					>
+						<Image src={weaponIcons[weapon.slug]} alt="" />
+						<span>{weapon.label}</span>
+					</a>
+				))}
+			</nav>
+
+			{weapons.map((weapon) => (
+				<section
+					id={`weapon-panel-${game}-${weapon.slug}`}
+					class="weapon-panel"
+					data-weapon-panel={weapon.slug}
+					aria-labelledby={`weapon-tab-${game}-${weapon.slug}`}
+				>
+					<div class="panel-heading">
+						<Image src={weaponIcons[weapon.slug]} alt="" />
+						<h2>{weapon.label}</h2>
+					</div>
+					<div class="section-links">
+						{sectionConfigs.filter((section) => getAvailableSections(availability, game, weapon.slug).includes(section.slug)).map((section) => (
+							<a class="section-link" href={getGuideHref(game, weapon.slug, section.slug)}>
+								<span class="section-label">{section.label}</span>
+								<span class="section-description">{sectionDescriptions[section.slug]}</span>
+								<span class="section-arrow" aria-hidden="true">→</span>
+							</a>
+						))}
+					</div>
+				</section>
+			))}
+		</section>
+	</weapon-selector>
+)}
 
 <script>
 	class WeaponSelector extends HTMLElement {
-		private tabs: HTMLButtonElement[] = [];
+		private tabs: HTMLAnchorElement[] = [];
 		private panels: HTMLElement[] = [];
 
 		connectedCallback() {
 			this.tabs = Array.from(this.querySelectorAll('[data-weapon-tab]'));
 			this.panels = Array.from(this.querySelectorAll('[data-weapon-panel]'));
-
+			this.querySelector('.weapon-tabs')?.setAttribute('role', 'tablist');
 			this.tabs.forEach((tab) => {
+				tab.setAttribute('role', 'tab');
+				tab.setAttribute('aria-controls', tab.hash.slice(1));
 				tab.addEventListener('click', this.handleClick);
 				tab.addEventListener('keydown', this.handleKeydown);
 			});
+			this.panels.forEach((panel) => {
+				panel.setAttribute('role', 'tabpanel');
+				panel.tabIndex = 0;
+			});
+			const initialTab = this.tabs.find((tab) => tab.hash === window.location.hash) ?? this.tabs[0];
+			if (initialTab) this.selectTab(initialTab, false);
 		}
 
 		disconnectedCallback() {
@@ -98,39 +105,26 @@ const sectionDescriptions = {
 		}
 
 		private handleClick = (event: Event) => {
-			this.selectTab(event.currentTarget as HTMLButtonElement, true);
+			event.preventDefault();
+			this.selectTab(event.currentTarget as HTMLAnchorElement, true);
 		};
 
 		private handleKeydown = (event: KeyboardEvent) => {
-			const currentTab = event.currentTarget as HTMLButtonElement;
-			const currentIndex = this.tabs.indexOf(currentTab);
+			const currentIndex = this.tabs.indexOf(event.currentTarget as HTMLAnchorElement);
 			let nextIndex: number | null = null;
-
 			switch (event.key) {
-				case 'ArrowRight':
-					nextIndex = (currentIndex + 1) % this.tabs.length;
-					break;
-				case 'ArrowLeft':
-					nextIndex = (currentIndex - 1 + this.tabs.length) % this.tabs.length;
-					break;
-				case 'ArrowDown':
-					nextIndex = Math.min(currentIndex + this.columnCount(), this.tabs.length - 1);
-					break;
-				case 'ArrowUp':
-					nextIndex = Math.max(currentIndex - this.columnCount(), 0);
-					break;
-				case 'Home':
-					nextIndex = 0;
-					break;
-				case 'End':
-					nextIndex = this.tabs.length - 1;
-					break;
+				case ' ': nextIndex = currentIndex; break;
+				case 'ArrowRight': nextIndex = (currentIndex + 1) % this.tabs.length; break;
+				case 'ArrowLeft': nextIndex = (currentIndex - 1 + this.tabs.length) % this.tabs.length; break;
+				case 'ArrowDown': nextIndex = Math.min(currentIndex + this.columnCount(), this.tabs.length - 1); break;
+				case 'ArrowUp': nextIndex = Math.max(currentIndex - this.columnCount(), 0); break;
+				case 'Home': nextIndex = 0; break;
+				case 'End': nextIndex = this.tabs.length - 1; break;
 			}
-
 			if (nextIndex === null) return;
-
 			event.preventDefault();
 			const nextTab = this.tabs[nextIndex];
+			if (!nextTab) return;
 			this.selectTab(nextTab, false);
 			nextTab.focus();
 		};
@@ -138,40 +132,28 @@ const sectionDescriptions = {
 		private columnCount() {
 			const firstRowTop = this.tabs[0]?.getBoundingClientRect().top;
 			if (firstRowTop === undefined) return 1;
-
-			const nextRowIndex = this.tabs.findIndex(
-				(tab, index) => index > 0 && tab.getBoundingClientRect().top > firstRowTop + 1
-			);
-
+			const nextRowIndex = this.tabs.findIndex((tab, index) => index > 0 && tab.getBoundingClientRect().top > firstRowTop + 1);
 			return nextRowIndex === -1 ? this.tabs.length : nextRowIndex;
 		}
 
-		private selectTab(selectedTab: HTMLButtonElement, shouldScroll: boolean) {
+		private selectTab(selectedTab: HTMLAnchorElement, shouldScroll: boolean) {
 			const weapon = selectedTab.dataset.weaponTab;
 			if (!weapon) return;
-
 			this.tabs.forEach((tab) => {
-				const isSelected = tab === selectedTab;
-				tab.setAttribute('aria-selected', String(isSelected));
-				tab.tabIndex = isSelected ? 0 : -1;
+				const selected = tab === selectedTab;
+				tab.setAttribute('aria-selected', String(selected));
+				tab.tabIndex = selected ? 0 : -1;
 			});
-
-			this.panels.forEach((panel) => {
-				panel.hidden = panel.dataset.weaponPanel !== weapon;
-			});
-
+			this.panels.forEach((panel) => { panel.hidden = panel.dataset.weaponPanel !== weapon; });
 			if (shouldScroll) {
 				this.querySelector(`[data-weapon-panel="${weapon}"]`)?.scrollIntoView({
-					behavior: 'smooth',
+					behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth',
 					block: 'nearest',
 				});
 			}
 		}
 	}
-
-	if (!customElements.get('weapon-selector')) {
-		customElements.define('weapon-selector', WeaponSelector);
-	}
+	if (!customElements.get('weapon-selector')) customElements.define('weapon-selector', WeaponSelector);
 </script>
 
 <style>
@@ -180,11 +162,12 @@ const sectionDescriptions = {
 		margin: 2.5rem 0;
 	}
 
-	.weapon-selector {
+	.weapon-selector,
+	.migration-notice {
 		--selector-border: color-mix(in srgb, var(--sl-color-gray-4), transparent 30%);
 	}
 
-	.panel-heading h3 {
+	.panel-heading h2 {
 		border: 0;
 		color: var(--sl-color-white);
 		font-size: clamp(1.5rem, 3vw, 2rem);
@@ -211,11 +194,17 @@ const sectionDescriptions = {
 		color: var(--sl-color-gray-1);
 		cursor: pointer;
 		display: flex;
+		flex-direction: column;
 		font: inherit;
+		font-size: 0.75rem;
+		gap: 0.4rem;
 		justify-content: center;
+		line-height: 1.2;
 		margin: 0;
-		aspect-ratio: 1;
+		min-height: 5.5rem;
 		padding: 0.45rem;
+		text-align: center;
+		text-decoration: none;
 		transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease, transform 150ms ease;
 		width: calc((100% - 1.5rem) / 4);
 	}
@@ -247,6 +236,10 @@ const sectionDescriptions = {
 	.weapon-panel {
 		border-top: 1px solid var(--selector-border);
 		padding: clamp(1.25rem, 3vw, 2rem);
+	}
+
+	.weapon-panel[hidden] {
+		display: none;
 	}
 
 	.panel-heading {

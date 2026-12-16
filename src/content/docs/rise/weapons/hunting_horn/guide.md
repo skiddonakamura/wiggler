@@ -1,8 +1,18 @@
 ---
-title: "hunting horn - Guide"
-description: "hunting horn weapon guide for Monster Hunter rise"
+title: "Hunting Horn — Guide"
+description: "Hunting Horn guide for Monster Hunter Rise: Sunbreak is being prepared."
+tableOfContents: false
+publication:
+  status: draft
+pagefind: false
+sidebar:
+  hidden: true
+head:
+  - tag: meta
+    attrs:
+      name: robots
+      content: noindex, follow
 ---
+This Hunting Horn guide page is being prepared.
 
-# hunting horn Guide
-
-Content for hunting horn guide will go here.
+[Open the original guide library](/rise/guide/hunting_horn.html) or [browse available Monster Hunter Rise: Sunbreak guides](/rise/).

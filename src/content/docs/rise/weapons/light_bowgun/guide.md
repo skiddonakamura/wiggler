@@ -1,8 +1,18 @@
 ---
-title: "light Bowgun - Guide"
-description: "light Bowgun weapon guide for Monster Hunter rise"
+title: "Light Bowgun — Guide"
+description: "Light Bowgun guide for Monster Hunter Rise: Sunbreak is being prepared."
+tableOfContents: false
+publication:
+  status: draft
+pagefind: false
+sidebar:
+  hidden: true
+head:
+  - tag: meta
+    attrs:
+      name: robots
+      content: noindex, follow
 ---
+This Light Bowgun guide page is being prepared.
 
-# light Bowgun Guide
-
-Content for light Bowgun guide will go here.
+[Open the original guide library](/rise/guide/light_bowgun.html) or [browse available Monster Hunter Rise: Sunbreak guides](/rise/).

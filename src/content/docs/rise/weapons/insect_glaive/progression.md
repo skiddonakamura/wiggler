@@ -1,8 +1,18 @@
 ---
-title: "insect glaive - Progression"
-description: "insect glaive weapon progression for Monster Hunter rise"
+title: "Insect Glaive — Progression"
+description: "Insect Glaive progression for Monster Hunter Rise: Sunbreak is being prepared."
+tableOfContents: false
+publication:
+  status: draft
+pagefind: false
+sidebar:
+  hidden: true
+head:
+  - tag: meta
+    attrs:
+      name: robots
+      content: noindex, follow
 ---
+This Insect Glaive progression page is being prepared.
 
-# insect glaive Progression
-
-Content for insect glaive progression will go here.
+[Open the original guide library](/rise/progression/insect_glaive.html) or [browse available Monster Hunter Rise: Sunbreak guides](/rise/).

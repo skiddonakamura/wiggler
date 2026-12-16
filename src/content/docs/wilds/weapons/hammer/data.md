@@ -1,8 +1,18 @@
 ---
-title: "hammer - Data"
-description: "hammer data for Monster Hunter wilds"
+title: "Hammer — Data"
+description: "Hammer data for Monster Hunter Wilds is being prepared."
+tableOfContents: false
+publication:
+  status: draft
+pagefind: false
+sidebar:
+  hidden: true
+head:
+  - tag: meta
+    attrs:
+      name: robots
+      content: noindex, follow
 ---
+This Hammer data page is being prepared.
 
-# hammer Data
-
-Content for hammer data will go here.
+[Open the original guide library](/wilds.html) or [browse available Monster Hunter Wilds guides](/wilds/).

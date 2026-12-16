@@ -1,49 +1,57 @@
-# Starlight Starter Kit: Basics
+# Wiggler
 
-[![Built with Starlight](https://astro.badg.es/v2/built-with-starlight/tiny.svg)](https://starlight.astro.build)
+Monster Hunter guides built with Astro and Starlight. The Astro project lives at the repository root.
 
-```
-npm create astro@latest -- --template starlight
-```
+## Development
 
-> 🧑‍🚀 **Seasoned astronaut?** Delete this file. Have fun!
+Use the pinned Node.js 24.13.0 (`nvm use`), then run:
 
-## 🚀 Project Structure
-
-Inside of your Astro + Starlight project, you'll see the following folders and files:
-
-```
-.
-├── public/
-├── src/
-│   ├── assets/
-│   ├── content/
-│   │   └── docs/
-│   └── content.config.ts
-├── astro.config.mjs
-├── package.json
-└── tsconfig.json
+```sh
+npm ci
+npm run dev
 ```
 
-Starlight looks for `.md` or `.mdx` files in the `src/content/docs/` directory. Each file is exposed as a route based on its file name.
+Open `http://localhost:4321/wiggler/`. Run `npm run build` to generate `dist/`, and `npm run preview` to preview the production build.
 
-Images can be added to `src/assets/` and embedded in Markdown with a relative link.
+`npm ci` installs exactly the committed lockfile. The initial installation needs access to npm and GitHub to download the pinned `ffmpeg-static` build-tool binary. Commit `package.json` and `package-lock.json` together when changing dependencies. Do not run `npm audit fix --force`; framework upgrades need compatibility review.
 
-Static assets, like favicons, can be placed in the `public/` directory.
+## Validation
 
-## 🧞 Commands
+Run the same release checks as CI before submitting a change:
 
-All commands are run from the root of the project, from a terminal:
+```sh
+npm test
+npm run build
+npm run check
+npm run verify
+```
 
-| Command                   | Action                                           |
-| :------------------------ | :----------------------------------------------- |
-| `npm install`             | Installs dependencies                            |
-| `npm run dev`             | Starts local dev server at `localhost:4321`      |
-| `npm run build`           | Build your production site to `./dist/`          |
-| `npm run preview`         | Preview your build locally, before deploying     |
-| `npm run astro ...`       | Run CLI commands like `astro add`, `astro check` |
-| `npm run astro -- --help` | Get help using the Astro CLI                     |
+The Node tests cover shared behavior and the output validator. `astro check` checks TypeScript and Astro templates. Build verification checks Astro pages for broken local links and fragments, missing assets, canonical URLs, descriptions, and indexable template placeholders. It does not fetch external sites. The default expected production URL is `https://skiddonakamura.github.io/wiggler/`; set `SITE_URL` when validating an intentionally different deployment.
 
-## 👀 Want to learn more?
+Use `npm audit` to review current dependency advisories separately from these deterministic release checks. A dependency advisory is not by itself evidence that the static output is exploitable; assess the affected build or runtime feature.
 
-Check out [Starlight’s docs](https://starlight.astro.build/), read [the Astro documentation](https://docs.astro.build), or jump into the [Astro Discord server](https://astro.build/chat).
+The scoped overrides in `package.json` keep both math plugins on the same patched KaTeX as the site styles, and SVGO/CSS Select on the patched CSS selector parser. Compatibility tests exercise actual math, chemistry, trust restrictions, and SVG style optimization. Review these overrides when upgrading their parent packages; do not remove them solely to satisfy the older declared ranges.
+
+## Content
+
+- `src/content/docs/`: Markdown and MDX guides.
+- `src/components/`, `src/layouts/`, `src/utils/`: shared UI and behavior.
+- `src/styles/custom.css`: site styles.
+- `public/`: static guide media, fonts, and controller icons.
+- `guide-template/`: templates for new guides.
+
+Create a guide with `npm run new-guide -- wilds charge_blade`; see [the guide template](guide-template/README.md) for authoring details. Write content links and image paths relative to the site root, such as `/wilds/weapons/charge_blade/guide/`. The build adds the configured `/wiggler/` prefix. Components should use `withBasePath` from `src/utils/paths.ts` for root-relative URLs.
+
+## Legacy content
+
+Legacy HTML sources remain in Git history. The delivery integration uses Git history to generate a temporary archive under `/legacy/`, preserves old HTML entry points, and redirects migrated routes to their Astro guides. Archived pages are marked `noindex` and excluded from site search. Inherited broken archive links are reported separately by `npm run verify`; they do not block release of the maintained Astro pages. A full Git checkout is required for this compatibility archive, so CI uses `fetch-depth: 0`.
+
+## GitHub Pages
+
+The site is configured for **https://skiddonakamura.github.io/wiggler/** in `astro.config.mjs`. This repository does not use a custom domain or a `CNAME` file.
+
+In [repository Settings → Pages](https://github.com/skiddonakamura/wiggler/settings/pages), select **GitHub Actions** as the publishing source and leave the custom domain empty.
+
+[The deployment workflow](.github/workflows/deploy.yml) installs dependencies with `npm ci`, runs tests, builds from the repository root, checks types and generated output, and uploads `dist/`. Pull requests to `main` run validation; pushes to `main` deploy it. You can also run the workflow manually from `main` in the Actions tab.
+
+Future site changes belong in the root Astro project. Do not commit `dist/` or build the removed `wiggler-astro/` subdirectory.

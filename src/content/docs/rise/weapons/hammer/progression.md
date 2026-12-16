@@ -1,8 +1,18 @@
 ---
-title: "hammer - Progression"
-description: "hammer weapon progression for Monster Hunter rise"
+title: "Hammer — Progression"
+description: "Hammer progression for Monster Hunter Rise: Sunbreak is being prepared."
+tableOfContents: false
+publication:
+  status: draft
+pagefind: false
+sidebar:
+  hidden: true
+head:
+  - tag: meta
+    attrs:
+      name: robots
+      content: noindex, follow
 ---
+This Hammer progression page is being prepared.
 
-# hammer Progression
-
-Content for hammer progression will go here.
+[Open the original guide library](/rise/progression/hammer.html) or [browse available Monster Hunter Rise: Sunbreak guides](/rise/).

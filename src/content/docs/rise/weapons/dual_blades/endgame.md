@@ -1,8 +1,18 @@
 ---
-title: "dual Blades - Endgame"
-description: "dual Blades endgame sets for Monster Hunter rise"
+title: "Dual Blades — Endgame Sets"
+description: "Dual Blades endgame sets for Monster Hunter Rise: Sunbreak is being prepared."
+tableOfContents: false
+publication:
+  status: draft
+pagefind: false
+sidebar:
+  hidden: true
+head:
+  - tag: meta
+    attrs:
+      name: robots
+      content: noindex, follow
 ---
+This Dual Blades endgame sets page is being prepared.
 
-# dual Blades Endgame
-
-Content for dual Blades endgame will go here.
+[Open the original guide library](/rise/endgame/dual_blades.html) or [browse available Monster Hunter Rise: Sunbreak guides](/rise/).

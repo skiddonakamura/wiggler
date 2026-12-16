@@ -1,282 +1,266 @@
 ---
 title: "Hammer - Endgame Sets"
-description: "Hammer endgame sets for Monster Hunter Wilds"
+description: "Hammer endgame builds and meta sets for Monster Hunter Wilds"
+publication:
+  status: available
 ---
+> Crit meta dead, by the way. Trust, trust.
 
-## 1. A Preface by the Author
+## 1. Build Guide Assumptions
 
-*Crit Meta Dead BTW. Trust Trust.*
+The sets in this guide assume that you understand Hammer's moveset and general matchups, have reached endgame, and can access higher-tier decoration quests.
 
-## 2. Build Guide Assumptions
+They do not assume Might Seed, Demon Powder, Mega Demondrug, or specific food skills because those resources are inconvenient to farm. They do assume the Powercharm, obtained from the double Ajarakan arena quest **As Gatekeeper** in Rex's Suja questline.
 
-All Sets listed in the following Sections generally assume players to have general knowledge on moveset options and knowing Hammer’s kit and general matchup knowledge, aswell as having reached endgame and general access to the higher tier decoration quests.
+### 1.1 Skill Priority
 
-### 2.1 Skill Priority
+The listed offensive armor skills ultimately fit together, so the priority numbers mainly identify core skills rather than a strict order. Other skills can be highly situational or ineffective; the source guide leaves open whether some alternatives are bugged or intentionally weaker than heavy affinity investment.
 
-**Armor Skill Priority**
-
-| Priority | Skill | Notes |
+| Priority | Armor skill | Notes |
 |---|---|---|
-| 1 | Burst 1 | Just Free damage Skills. 2 of them just give affinity for free which all of Hammers Kit can crit using |
-| 1 | Weakness Exploit | |
-| 1 | 2 Piece Gore + Antivirus 3 | |
-| 2 | Coal/Agitator | Good depending on what set youre running boosting your damage |
+| 1 | Burst 1 | Free damage for Hammer's crit-capable kit |
+| 1 | Weakness Exploit | Core affinity source |
+| 1 | 2-Piece Gore + Antivirus 3 | Core affinity package |
+| 2 | Coalescence / Agitator | Strong damage depending on the set |
 
-*Fig. 2.1A - Offensive Armor Skill "Priority"*
-
-The table is called "Priority", because there is no actual priority. You will fit all these skills together, most other skills are either immensely situational or just straight up don’t work. Whether they are “just” bugged or the intend to nerf a lot of alternatives to heavy crit investment is currently unknown.
-
-**Weapon Skill Priority**
-
-| Priority | Skill | Notes |
+| Priority | Weapon skill | Notes |
 |---|---|---|
-| 1 | Critical Boost 3 | Undisputedly the best skill in the game, once again. |
-| 1 | Crit element | Hammer Gets a 1.21 Crit element Modifier making it huge |
-| 2 | Handicraft | Good for combo decos overall |
+| 1 | Critical Boost 3 | One of the strongest damage skills in the game |
+| 1 | Critical Element | Hammer receives a 1.21 Critical Element modifier |
+| 2 | Handicraft | Useful when bundled into combo decorations |
 
-*Fig. 2.1B - Weapon Skill Priority*
+### 1.2 Gear Requirements
 
-### 2.2 Gear Requirements
+The baseline requirement for most sets is access to Gogmazios equipment.
 
-Strictly speaking, the baseline requirement for most sets is Having access to Gog.
+Every non-Level 3 decoration becomes target-meldable at HR100, so bad luck should not lock you out of a build completely. In the worst case, dropping one level of Critical Boost hurts damage but does not break the set.
 
-Every Non-Level 3 Decoration becomes target meldable at HR 100, meaning you’ll never truly be locked out of a set completely. In situations of extreme strokes of bad luck, you might have to give up 1 level of crit boost, which hurts, but has no hunt-breaking impact given how short lived monsters in Base-base Wilds seem to be.
+### 1.3 Other Considerations
 
-### 2.3 Other Considerations
+**Food skills:**
 
-Food Skills: First Slot: Meat as a base for food grants +2 Raw. Second Slot: Caprice Meal (Hi) (Airy Egg) gives +15 Raw in random intervals during its Duration, which last for 10 seconds each.
+- First slot: Meat grants +2 Raw
+- Second slot: Caprice Meal (Hi), from Airy Egg, grants +15 Raw during random 10-second intervals
+- Alternative second slot: Tumbler Meal, from Mud or Turbid Shrimp, grants additional dodge iframes
+- Moxie Meal, from Specialty or Slid Garlic, can prevent one cart
+- Third slot: Choose according to the set and locale
 
-Alternatively, Tumbler Meal (Mud and Turbid Shrimp) grant additional Iframes on dodges. Lastly, Moxie Meal (Specialty/Slid Garlic) can prevent one cart.
+There is no universally mandatory meal, so eating whatever is available—even plain Meat—is sufficient.
 
-Third Slot depends on Set and Location.
+**Out-of-quest setup:** Testing is ongoing around Mushroomancer and Item Prolonger buffs, including whether they persist through set changes and quest starts and how they interact with Wide-Range.
 
-Ultimately, there is no stand-out absolute banger meal that will make a ginormous impact, so eating whatever is available or cooked by villagers or even just Meat is good enough.
+**Palico:** Use a Paralysis weapon or leave the Palico at home. Paralysis is preferred because it does not interfere with Agitator. Side quests unlock a revive at half health once per quest, Vigorwasps, and material-stealing abilities. Palicos cap at level 30.
 
-Out of quest-set:
+## 2. Artian Weapon Preamble
 
-There is ongoing testing whether items consumed while having Mushroomancer and Item prolonger equipped retain their buffs through changing your Set, how they interact with Wide Range and if they persist through Quest Start. This might become optimal, and will receive an update in Section 3 if so.
+The current Hammer meta revolves around Artian and Gogma Artian weapons.
 
-Cat: The current consensus is to either give it a Para Weapon or to leave it at home. Para is the preferred status, as it does not interfere with Agitator, which is taking a more central role in this Meta again.
+### 2.1 Investigations and Crafting
 
-Cat unlocks extra abilities by doing its Side Quests, namely:
+The materials for the strongest base Artians come from HR41+ Tempered Investigations. Look for investigations with a large number of high-rarity weapon-part rewards.
 
-- Revive on cart with half health (once/quest)
-- Spawn Vigor Wasps
-- Steal materials
+![Examples of strong Tempered Investigations for Artian parts](/wilds/hammer/images/hammer-artian-investigations.png)
 
-Cats max out at level 30.
+*Fig. 2.1A — Investigation examples.*
 
-## 3. Meta Build Guide
+An Artian Hammer requires **2 Discs and 1 Tube**. Talk to Gemma and choose **Forge Artian Weapon**.
 
-The following sets are ordered from weakest to strongest. They do NOT assume Might Seed, Demon Powder, Mega/Demon Drug or specific food skills due to how annoying they are to farm. They DO however assume the Power Charm, obtained by doing the Double Ajarakan Arena quest (“As Gatekeeper”) from Rex’ Questline in Suja.
+![Artian Hammer part-selection menu](/wilds/hammer/images/hammer-artian-crafting.png)
 
-Overall, the current Meta is strongly reminiscent of Iceborne’s Fatalis Meta.
+*Fig. 2.1B — Artian crafting menu.*
 
-### 3.1 - Preamble: Artian Weapons
+Each part has an Element or Status plus either Attack or Affinity. Using at least two parts with the same Element or Status gives the resulting weapon that property; using three matching parts increases its value. To make a pure Raw Hammer, use three different Element or Status types.
 
-The Current meta revolves around Artian Weapons.
+Rarity 8 Artian weapons begin with 190 Raw, 5% Affinity, 20 units of White Sharpness, and three Level 3 slots. Each production infusion adds 5 to its associated stat.
 
-The Materials to craft the good ones are obtained from HR41+ Tempered Investigations. Good Investigations look like this:
-
-![Investigation Examples](/wilds/endgame/sets/hammer3.1a.webp)
-
-The Three materials needed to craft a Hammer are 2x Disc and 1xTube.
-
-To craft an Artian Hammer, talk to Gemma and select the Forge Artian Weapon option.
-
-Next, Select the parts:
-
-![Crafting Menu](/wilds/endgame/sets/hammer3.1b.webp)
-
-Each part has an Element (or a Status), and either Attack or Affinity associated with it. Using two of the same Element/Status makes the resulting weapon have that Element/Status. For a Pure Raw Hammer you want to be Using 3 Parts all of Different Status/Element to get No element. Using the same Element/Status three times boosts the value a bit.
-
-The “Infusions” on these parts always resemble 5. Current Highest Tier Artian Weapons have a base of 190 Raw and 5% Affinity, aswell as 20 Units of White Sharpness. They always have 3-3-3 Slots.
-
-The above example uses 2 Attack Infusions and 1 Affinity Infusion, which means the resulting weapon will have 190 + (2x5) Attack and 5+(1x5)% Affinity.
-
-The results thus work like this:
-
-| Part, Element, Infusion | Part 2, Element, Infusion | Part 3, Element, Infusion | Result |
+| Part 1 | Part 2 | Part 3 | Result |
 |---|---|---|---|
-| Disc, Fire, Attack | Disc, Water, Affinity | Tube, Sleep, Attack | 200 Attack, 10% Affinity, Dragon Phial (26) |
-| Disc, Dragon, Attack | Disc, Dragon, Attack | Tube, Ice, Attack | 205 Attack, 5% Affinity, Element Phial, 32 Dragon Element |
-| Disc, Water, Affinity | Disc, Water, Affinity | Tube, Water, Affinity | 190 Attack, 20% Affinity, Element Phial, 35 Water Element |
-| Disc, Paralysis, Attack | Disc, Paralysis, Affinity | Tube, Paralysis, Attack | 200 Attack, 10% Affinity, Power Phial, 15 Para |
-| Disc, Sleep, Attack | Disc, Poison, Attack | Tube, Sleep, Affinity | 200 Attack, 10% Affinity, Power Phial, 12 Sleep |
+| Disc, Fire, Attack | Disc, Water, Affinity | Tube, Sleep, Attack | 200 Attack, 10% Affinity, no element |
+| Disc, Dragon, Attack | Disc, Dragon, Attack | Tube, Ice, Attack | 205 Attack, 5% Affinity, 32 Dragon |
+| Disc, Water, Affinity | Disc, Water, Affinity | Tube, Water, Affinity | 190 Attack, 20% Affinity, 35 Water |
+| Disc, Paralysis, Attack | Disc, Paralysis, Affinity | Tube, Paralysis, Attack | 200 Attack, 10% Affinity, 15 Paralysis |
+| Disc, Sleep, Attack | Disc, Poison, Attack | Tube, Sleep, Affinity | 200 Attack, 10% Affinity, 12 Sleep |
 
-*Fig. 3.1C - Artian Crafting Examples*
+Do not mix parts of different rarities. Rarity 6 and 7 Artians are not worth the investment. Use three matching elemental parts for the recommended elemental setup.
 
-Note that you cannot mix and match Parts of differing Rarity. Rarity 6 and 7 Artian weapons are strictly not worth it.
+### 2.2 Reinforcement
 
-Proceeding with the currently optimal pick of 3x element, the weapon is crafted with the stats from the Result tab. After crafting comes Reinforcing. This is done via the “Reinforce/Dismantle Artian Weapons” Menu option at Gemma.
+Reinforce a crafted weapon from Gemma's **Reinforce/Dismantle Artian Weapons** menu.
 
-Pick the Reinforce option and the Weapon you want to gamble on:
+![Artian Hammer reinforcement menu](/wilds/hammer/images/hammer-artian-reinforcement.png)
 
-![Yes. I MODDED TO DO TC FOR YOU.](/wilds/endgame/sets/hammer3.1d.webp)
+*Fig. 2.2A — Reinforcement menu.*
 
-Reinforcement Materials can be obtained by trading with the secondary forge in Azuz. Trade your unneeded Monster Materials and Licenses for Oricalcite.
+Trade unneeded monster materials and licenses at the secondary forge in Azuz for Oricalcite. One roll costs 10 Oricalcite, for a total of 50 across all five rolls.
 
-It takes 10 Oricalcite per roll, for a total of 5 rolls = 50 of those ores.
+![Unknown Artian reinforcement bonuses before rolling](/wilds/hammer/images/hammer-artian-bonus-unknown.png)
 
-![The gamba part](/wilds/endgame/sets/hammer3.1e.webp)
+*Fig. 2.2B — The gambling part.*
 
-This is where the weapons are truly made. Each “Reinforcement” adds 1 of 4 possible rolls on the weapon. These are:
+Each reinforcement adds one of four bonuses:
 
-+5% Affinity; +5 Element/Status (bloated to 50); +5 Raw; +30 Units of Sharpness.
+- +5% Affinity
+- +5 Element or Status (displayed as +50)
+- +5 Raw
+- +30 units of Sharpness
 
-Depending on what you are building for, you may want differing rolls. This guide generally recommends going for a total (this includes the parts used to craft the weapon) 1 Sharpness 2 Attack 2 Element. this continues to be the same for gog however having any mix of the aforementioned 3 will be good. having 1 affinity or no element is fine but you want to have sharpness and attack for it. you want to dodge affinity. getting 1 roll is fine but any more can be better in element or raw. dont fret too much about godrolls just get any mix of attack/ element + Sharpness and youre good.
+For base Artians, aim for a useful combination of Sharpness, Attack, and Element; one Affinity roll is acceptable, but additional rolls are usually better spent elsewhere. A practical target is one Sharpness, two Attack, and two Element rolls. Do not worry about a perfect roll—any sensible combination with Sharpness plus Attack or Element is usable.
 
-![2 Roll off Optimal Roll.](/wilds/endgame/sets/hammer3.1f.webp)
+For Gogma Artian reinforcement, prioritize Attack and the weapon's primary set-bonus skill. Lord's Soul is a bonus, not the first requirement.
 
-for Gog Rolling you want to roll on attack. Dont worry too much about getting Lord’s soul focus on getting the main set bonus skill for any of the builds here.
+![Near-optimal Artian Hammer production and reinforcement rolls](/wilds/hammer/images/hammer-artian-near-optimal.png)
 
-You will likely not have a great result. While the Sharpness and affinity are good,
+*Fig. 2.2C — A usable roll two steps away from optimal.*
 
-If You get a Bad roll, go to the Reinforce/Dismantle Menu and select Dismantle.
+If the result is bad, choose **Dismantle**.
 
-![G stands for Get back Ore](/wilds/endgame/sets/hammer3.1g.webp)
+![Artian Hammer dismantle material return](/wilds/hammer/images/hammer-artian-dismantle.png)
 
-Dismantling an Artian weapon returns the Ore used to Reinforce it back to you. You lose the Parts (2x Disc, 1x Tube) used to craft it, but the Ores are one less worry you need to have.
+*Fig. 2.2D — Dismantling returns reinforcement ore.*
 
-### 3.2 - Meta set
+Dismantling returns the ore used for reinforcement. The two Discs and one Tube used to craft the weapon are lost.
 
-![Hammer Meta Set](/wilds/endgame/sets/hammer3.2.webp)
+## 3. Meta Build
 
-the new Meta build. Check alternative builds for Gore/Non LP.
+![Doshath Guts Hammer meta build](/wilds/hammer/images/hammer-meta-doshath-guts.png)
 
-## 4. Meta Matchup Chart
+*Fig. 3.0A — Doshath Guts meta build.*
 
-![Hunting Horn Matchup Chart (placeholder)](/wilds/endgame/sets/hammer_matchup.webp)
+This is the current primary Hammer build. It combines Lord's Soul, Doshaguma's Might, Second Wind, Thunderous Roar, and Mutual Hostility with Agitator 5, Latent Power 5, Maximum Might 3, Counterstrike 3, Critical Boost 3, Focus 3, and supporting sharpness skills.
 
-this is Hunting Horns MU sheet you can use it until i make one for Hammer.
+Use the standard Hammer game plan: prioritize the head, weave Triple Pound and charge attacks into openings, and use offsets to extend control. Alternative Gore and non-Latent-Power configurations are listed below.
 
-## 5. Alternative builds.
+## 4. Matchup Chart
 
-![Alternative Raw Set](/wilds/endgame/sets/hammer5.webp)
+![Temporary elemental matchup chart](/wilds/hammer/images/hammer-matchups-placeholder.png)
 
-Requirements:
+*Fig. 4.0A — Temporary matchup reference.*
 
-- Alternative Raw set for above.
+The source guide currently uses the Hunting Horn matchup sheet as a temporary elemental reference until a Hammer-specific chart is available. Treat this as a broad element-selection aid rather than Hammer-specific damage optimization.
 
-Gameplan: its same as Normal No LP.
+## 5. Alternative Builds
 
-### 5.1 Scorcher Set.
+### 5.1 Fulgore Guts
 
-![Scorcher Set](/wilds/endgame/sets/hammer5.1.webp)
+![Fulgore Guts alternative Hammer build](/wilds/hammer/images/hammer-alt-fulgore-guts.png)
 
-Requirements:
+An alternative Raw build to the main set. It uses the same standard Hammer game plan and trades the main set's Latent Power package for a Gore-based affinity setup.
 
-- You want something Element weak generally
+### 5.2 Full Scorcher
 
-Gameplan: Heavily focuses on the Triangle combo. dont use big bang or spin with it.
+![Full Scorcher Hammer build](/wilds/hammer/images/hammer-scorcher.png)
 
-### 5.2 ArkFulgore Alt set.
+**Requirement:** Use against monsters with a meaningful elemental weakness.
 
-![ArkFulgore Alt Set](/wilds/endgame/sets/hammer5.2.webp)
+This build focuses heavily on the Triangle/Overhead Smash combo. Avoid Big Bang and Spinning Bludgeon when following its intended game plan.
 
-Requirements:
+### 5.3 ArkFulgore
 
-- You want something Element weak generally
+![ArkFulgore alternative Hammer build](/wilds/hammer/images/hammer-alt-arkfulgore.png)
 
-Gameplan: just a Alternative to the Dahad Version of this build. Uses same hammer. If you dont like EE2, Scan QR code and hit search you should see alternatives.
+**Requirement:** Use against monsters with a meaningful elemental weakness.
+
+This is an alternative to the Jin Dahaad version and uses the same Hammer. If Evade Extender 2 is undesirable, scan the QR code in the image and use the linked builder's search to explore variants.
 
 ## 6. Meme Builds
 
-recommend your own if you have any builds that focus on a different playstyle than the usual.
+There is no established meme build yet. Consider submitting a build if it supports a playstyle outside the standard recommendations.
 
-## 7. Changes throughout Title Updates
+## 7. Changes Across Title Updates
 
-### 7.1 OBT -> Release
+### 7.1 Open Beta to Release
 
-Hammer in OBT was already Pretty great with some Worries that Mighty Charge Might become too overly Centric. Thankfully Capcom let the Actual only optimizer out of his Cell and he buffed Charge 3 and Big Bang letting them actually compete for Damage.
+Hammer was already strong in the Open Beta, though Mighty Charge risked becoming overly centralizing. Release increased Charge 3 and Big Bang damage so they could compete with Mighty Charge routes.
 
-### 7.2 Release -> TU 1 > TU 1.5
+### 7.2 Release to TU1.5
 
-1.5 is HUGE. Buffs across all moves. Multiple Moves now have Big element modifiers on most of our final hits
+TU1.5 brought broad buffs across Hammer's moveset, including larger elemental modifiers on several combo finishers.
 
-### 7.3 TU 1.5 > TU 2
+### 7.3 TU1.5 to TU2
 
-Every Move that has “Upswing” in its name now Can offset. Upswing Charge and Mighty Charge Upswing now get 100 Offset a new move after a successful offset was added Promptly named Follow-up Spin and Follow-up Spinslam.
+Every move with **Upswing** in its name can now offset. Charged Upswing and Mighty Charge Upswing gained 100 offset value. A successful offset also gained the Follow-up Spin and Follow-up Spinslam route.
 
-Charge 3 +10 MV
+- Charge 3: +10 MV
+- Mighty Charge Slam: +10 MV
+- Follow-up Spin: 20 MV, up to five ticks
+- Follow-up Spinslam 1: 50 MV
+- Follow-up Spinslam 2: 210 MV with a 1.5 elemental modifier
 
-MCS +10 MV Follow-up Spin 20 MV can tick up to 5 times Follow-up Spinslam 1 50 MV Follow-up Spinslam 2 210 MV with a 1.5 Element mod.
+## 8. FAQ
 
-## 8. FAQs
+**Why no Slugger or Charge Up?**
 
-**Q: Why no Slugger/Charge Up?**
+Stun modifiers increase how quickly KOs occur, not the total number of KOs. They are more useful for speedrun routing and can be detrimental if all available KOs are exhausted too early.
 
-A: Stun Modifiers only Increase the SPEED of which you get KOs not the Count. this makes them more Oriented towards Speedrunners and such and can Hurt you if you Exhaust all your KOs Early
+**Why not Flayer?**
 
-**Q: What about Flayer, why Don't we have it?**
+Flayer makes wounds appear faster, with Level 2 providing the fastest rate. Hammer primarily attacks the head, while wounds have a per-part cooldown, so it contributes less than it would for weapons that spread damage across several parts.
 
-A: It makes Wounds appear faster. Level 2 makes them appear the fastest, We hit mostly only the Head, Wounds have a Cooldown on a BY PART basis so it's not helping us as much.
+**Which mantle should I use?**
 
-**Q: Why no mantles?**
+Use Frenzy Mantle or Evasion Mantle.
 
-A: Use either Frenzy or Evasion.
+**Why not Partbreaker if it says it increases Focus Strike damage?**
 
-**Q: Why not Partbreaker, it says it increases Focus Strike damage?**
+It currently does not increase Focus Strike damage.
 
-A: It currently does not increase Focus Strike damage.
+**Why do the sets appear to overcap affinity? Frenzy and Antivirus 3 both say 15%.**
 
-**Q: Why do the sets overcap affinity? Frenzy gives 15% and Antivirus 3 gives 15%!**
+Frenzy grants 15% after curing. Antivirus grants 10%; its description is incorrect.
 
-A: Frenzy gives 15% when cured. Antivirus only gives 10%. The description is wrong.
+**How much does Powercharm add?**
 
-**Q: How much does Power Charm add?**
-
-A: Power Charm grants +6 Raw.
+Powercharm grants +6 Raw.
 
 ## 9. Resources
 
-- Wilds Ass, found [here](https://mhwilds.wiki-db.com/sim/?hl=en)
-- Collection of datamines, found [here](https://docs.google.com/document/d/e/2PACX-1vRse5ibKqZTknKomOKtJhAPlX1sRT-UsrMY-OlUwXvzcbq3vIWe1lGOOpZXOw7lTrLNVar6h-jPUr16/pub)
-- Wilds builder, found [here](https://www.mhwildshub.com/builder)
-- Wilds database through Kiranico, found [here](https://mhwilds.kiranico.com/)
+- [Wilds Armor Set Search](https://mhwilds.wiki-db.com/sim/?hl=en)
+- [Wilds datamine collection](https://docs.google.com/document/d/e/2PACX-1vRse5ibKqZTknKomOKtJhAPlX1sRT-UsrMY-OlUwXvzcbq3vIWe1lGOOpZXOw7lTrLNVar6h-jPUr16/pub)
+- [Wilds build planner](https://www.mhwildshub.com/builder)
+- [Wilds database on Kiranico](https://mhwilds.kiranico.com/)
 
 ## 10. Acknowledgements
 
-I would like to thank:
+Thanks to:
 
-- The team behind the Armor Set Search, for the Armor Set Search
-- Sasch for bouncing ideas, testing and verifying data
-- Upgreid for writing and providing the template to this guide
-- Krea for testing and finding obscure but important info
-- Ragna for early set optimizations
-- Hauffen for the Gifs and some of the pictures in the Main Guide
-- dtlnor and the other miners, without whom this would’ve taken several weeks
-- the Wiggler team for being good sport and company
-- MHGH’s Hammer Chat for Their Help.
+- The Armor Set Search team
+- Sasch for testing, verification, and discussion
+- Upgreid for the guide template
+- Krea for testing and finding obscure but important information
+- Ragna for early set optimization
+- Hauffen for GIFs and images used in the main guide
+- dtlnor and the other dataminers
+- The Wiggler team
+- Monster Hunter Gathering Hub's Hammer community
 
 ## 11. Set Archive
 
-**Release Meta Set**
+### 11.1 Release Meta Set
 
-![Release Meta Set](/wilds/endgame/sets/hammer11.1.webp)
+![Release Hammer meta set](/wilds/hammer/images/hammer-release-meta.png)
 
-Requirements:
+**Requirements:**
 
-- Artian Weapon total rolls: 2x Affinity (15% Affinity total), 2x Sharpness
-- 3x Challenger Jewel 3, 5x ANY LEVEL 1 COMFORT OF YOUR CHOICE, 1x Sane Jewel 1, 1x Tenderizer Jewel 1, Exploiter Charm 2.
-- 1x Crit boost 3 + 1x Crit Boost 2 OR 2x Crit Boost 3 Decoration, and 1x Focus 3 Decoration
+- Artian total rolls: 2 Affinity rolls for 15% total Affinity, plus 2 Sharpness rolls
+- 3 Challenger Jewel 3, 5 Level 1 comfort decorations, 1 Sane Jewel 1, 1 Tenderizer Jewel 1, and Exploiter Charm II
+- Either one Critical Boost 3 plus one Critical Boost 2 decoration, or two Critical Boost 3 decorations, plus one Focus 3 decoration
 
-Gameplan: You Can Play This in the Standard Hammer Gameplan You Where you Focus the head and Try to Lock it as Much as Possible.
+**Game plan:** Use the standard Hammer plan—focus the head and lock down the monster as consistently as possible.
 
-Recommended Comfort: Shockproof 1 for MP, Weapon Deco: Focus 3/Handicraft 1 Decoration, Stun/Tremor… Res, Aquatic Mobility 1, Quick Sheathe, Adaptability 1…
+**Recommended comfort:** Shockproof 1 in multiplayer, Focus 3/Handicraft 1 on the weapon, Stun or Tremor Resistance, Aquatic/Oilsilt Mobility 1, Quick Sheathe, and Adaptability 1.
 
-**Release Alternative Build**
+### 11.2 Release Alternative Build
 
-![Release Alternative Build](/wilds/endgame/sets/hammer11.2.webp)
+![Release alternative Hammer build](/wilds/hammer/images/hammer-release-alternative.png)
 
-Due to Popular Demand here is the MM set with 2pc Fulgur.
+This Maximum Might setup uses two pieces of Fulgur equipment.
 
-Requirements:
+**Requirements:**
 
-- Artian Weapon total rolls: 1x Affinity (5% Affinity total), 2x Sharpness
-- 2x Challenger, 1x Antivirus, 2x Tenderizer, 2x Mighty, Exploiter Charm 2.
-- 1x Crit boost 3 + 1x Crit Boost 2 OR 2x Crit Boost 3 Decoration, and 1x Focus 3 Decoration
+- Artian total rolls: 1 Affinity roll for 5% total Affinity, plus 2 Sharpness rolls
+- 2 Challenger, 1 Antivirus, 2 Tenderizer, and 2 Mighty decorations, plus Exploiter Charm II
+- Either one Critical Boost 3 plus one Critical Boost 2 decoration, or two Critical Boost 3 decorations, plus one Focus 3 decoration
 
-Gameplan: You Can Play This in the Standard Hammer Gameplan You Where you Focus the head and Try to Lock it as Much as Possible.
+**Game plan:** Use the standard Hammer plan—focus the head and maintain monster control.
 
-Recommended Comfort: Shockproof 1 for MP, Weapon Deco: Focus 3/Handicraft 1 Decoration, Stun/Tremor… Res, Aquatic Mobility 1, Quick Sheathe, Adaptability 1…
+**Recommended comfort:** Shockproof 1 in multiplayer, Focus 3/Handicraft 1 on the weapon, Stun or Tremor Resistance, Aquatic/Oilsilt Mobility 1, Quick Sheathe, and Adaptability 1.

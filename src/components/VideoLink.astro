@@ -1,4 +1,6 @@
 ---
+import { withBasePath } from '../utils/paths';
+
 interface Props {
 	title: string;
 	href: string;
@@ -11,7 +13,7 @@ const { title, href, description } = Astro.props;
 <aside class="video-link">
 	<span aria-hidden="true">▶</span>
 	<div><strong>{title}</strong><p>{description}</p></div>
-	<a href={href} target="_blank" rel="noreferrer">Watch video <span aria-hidden="true">↗</span></a>
+	<a href={withBasePath(href)} target="_blank" rel="noreferrer">Watch video <span aria-hidden="true">↗</span></a>
 </aside>
 
 <style>

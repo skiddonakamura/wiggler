@@ -1,8 +1,18 @@
 ---
-title: "charge Blade - Progression"
-description: "charge Blade weapon progression for Monster Hunter rise"
+title: "Charge Blade — Progression"
+description: "Charge Blade progression for Monster Hunter Rise: Sunbreak is being prepared."
+tableOfContents: false
+publication:
+  status: draft
+pagefind: false
+sidebar:
+  hidden: true
+head:
+  - tag: meta
+    attrs:
+      name: robots
+      content: noindex, follow
 ---
+This Charge Blade progression page is being prepared.
 
-# charge Blade Progression
-
-Content for charge Blade progression will go here.
+[Open the original guide library](/rise/progression/charge_blade.html) or [browse available Monster Hunter Rise: Sunbreak guides](/rise/).

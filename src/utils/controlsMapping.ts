@@ -1,3 +1,5 @@
+import { getGameControlMapping, type GameAction } from './gameControls.ts';
+
 // Control scheme mappings for Monster Hunter
 // Maps Nintendo Switch controls to their equivalents on other platforms
 // Includes both control names and icon file paths
@@ -259,11 +261,24 @@ export const controlsMap: Record<string, ControlMapping> = {
 	},
 };
 
-/**
- * Get the control mapping for a given switch button
- * @param switchControl - The Nintendo Switch button name
- * @returns The control mapping for all platforms, or undefined if not found
- */
-export function getControlMapping(switchControl: string): ControlMapping | undefined {
-	return controlsMap[switchControl];
+// Imported guides use the original Switch button notation for these actions.
+// Resolve their intent through the game defaults instead of reusing generic PC keys.
+const wildsLegacyActions: Record<string, GameAction> = {
+	X: 'attack_primary',
+	A: 'attack_secondary',
+	B: 'evade',
+	Y: 'sheathe',
+	ZR: 'special_attack',
+	ZL: 'focus_mode',
+	R: 'focus_strike',
+	'X+A': 'attack_primary_secondary',
+	'Left Stick Press': 'slinger_shot',
+};
+
+export function getControlMapping(switchControl: string, game?: string): ControlMapping | undefined {
+	if (game === 'wilds' && Object.hasOwn(wildsLegacyActions, switchControl)) {
+		return getGameControlMapping(game, wildsLegacyActions[switchControl]);
+	}
+
+	return Object.hasOwn(controlsMap, switchControl) ? controlsMap[switchControl] : undefined;
 }

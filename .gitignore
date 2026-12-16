@@ -1,5 +1,7 @@
 # build output
 dist/
+.cache/
+public/_guide-media/
 # generated types
 .astro/
 

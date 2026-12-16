@@ -1,8 +1,18 @@
 ---
-title: "gunlance - Guide"
-description: "gunlance weapon guide for Monster Hunter rise"
+title: "Gunlance — Guide"
+description: "Gunlance guide for Monster Hunter Rise: Sunbreak is being prepared."
+tableOfContents: false
+publication:
+  status: draft
+pagefind: false
+sidebar:
+  hidden: true
+head:
+  - tag: meta
+    attrs:
+      name: robots
+      content: noindex, follow
 ---
+This Gunlance guide page is being prepared.
 
-# gunlance Guide
-
-Content for gunlance guide will go here.
+[Open the original guide library](/rise/guide/gunlance.html) or [browse available Monster Hunter Rise: Sunbreak guides](/rise/).
