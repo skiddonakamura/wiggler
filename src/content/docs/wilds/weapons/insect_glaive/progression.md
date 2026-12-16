@@ -42,7 +42,7 @@ For Kinsect, just choose Mauldrone for the easy KO potential from Kinsect Combo.
 
 Mauldrone → Foebeetle
 
-Mauldrone → Ladytarge 
+Mauldrone → Ladytarge
 
 Mauldrone → Gullshad
 
@@ -54,9 +54,9 @@ August 12th patch has buffed Doshaguma set bonus to no longer be mutually exclus
 
 Come early Chapter 2 you will be able to upgrade Chatacabra’s Glaive with a single Rompopolo claw in order to grab a 150 raw weapon that should make fighting everything until the Iceshard Cliffs relatively easy. Rey Dau’s glaive is another convenient option to grab for more sharpness, and it will scale better into later progression.
 
-You can consider upgrading armor during this chapter if only for a defense stat increase, but once again you should just use whatever pieces you can craft conveniently. Doshaguma 4p is a strong option thanks to the August 12 patch, but you should ignore it if you can’t make it quickly. 
+You can consider upgrading armor during this chapter if only for a defense stat increase, but once again you should just use whatever pieces you can craft conveniently. Doshaguma 4p is a strong option thanks to the August 12 patch, but you should ignore it if you can’t make it quickly.
 
-Once you hit the Iceshard Cliffs you have many other upgrade options too, including Iron Gale II. 
+Once you hit the Iceshard Cliffs you have many other upgrade options too, including Iron Gale II.
 
 ### Chapter 3
 
@@ -68,7 +68,7 @@ Guardian Rathalos glaive is shown primarily since it upgrades well into endgame 
 
 ## High Rank / Main Game
 
-Being free from railroaded storyline hell means the game finally opens up a lot more. There will be some Hunter Rank grinding to do in order to progress in High Rank, however it is quite minimal and can easily be done just by clearing optional missions or fighting some of the additional monsters now present around the maps. 
+Being free from railroaded storyline hell means the game finally opens up a lot more. There will be some Hunter Rank grinding to do in order to progress in High Rank, however it is quite minimal and can easily be done just by clearing optional missions or fighting some of the additional monsters now present around the maps.
 
 Optional missions are important to get done, as many unlock useful things such as passive resource generation, the ability to create multi-monster quests, or upgrades for your palico.
 
@@ -76,11 +76,11 @@ Optional missions are important to get done, as many unlock useful things such a
 
 ![Chapter 4 Insect Glaive progression set](/wilds/insect_glaive/images/insect-glaive-chapter-4.png)
 
-You will have access to HR Guardian gear later in this chapter, but it won’t be shown until next. 
+You will have access to HR Guardian gear later in this chapter, but it won’t be shown until next.
 
 The Attack Jewels only exist to represent the buff that the Odogaron set bonus got on the August 12th patch.
 
-Rathian and Kut-Ku materials are very easily accessible right at the start of high rank, and will allow you to upgrade Rey’s IG and get access to a couple points of Agitator via the chest and charm. There are many other stronger R6 weapons that are accessible within this chapter like Rathalos or Blangonga, but for the meantime Rey’s R5 is the easiest one to access. 
+Rathian and Kut-Ku materials are very easily accessible right at the start of high rank, and will allow you to upgrade Rey’s IG and get access to a couple points of Agitator via the chest and charm. There are many other stronger R6 weapons that are accessible within this chapter like Rathalos or Blangonga, but for the meantime Rey’s R5 is the easiest one to access.
 
 High Rank will also be when you unlock the 2nd (and final) possible Kinsect Upgrade. However, you may choose not to even upgrade the current bug you use as all of the R4 kinsect upgrades outside of Arkmaiden will lose the “Kinsect Boost: Harvest Extract” bonus which is what allows the kinsect to gather up to 3 extracts during charged shots or Rising Spiral Slash.
 
@@ -102,11 +102,11 @@ After hunting High Rank Rey, you’ll be able to finally get some good White sha
 
 You should also be sure to complete the optional quest “As Gatekeeper” if you haven’t done so already in order to obtain your Powercharm to carry in your inventory for a free 6 Attack. If you’ve already done this quest, the Powercharm is likely sitting in your item box buried with other items that share similar icons.
 
-Since you’ve unlocked the High Rank Wyveria map by now, you can also upgrade into HR Ebony Odogaron gear for more Burst levels, more slots, and Earplugs. Be sure to fill out any slots with important skills like Maximum Might or Counterstrike if you have any. 
+Since you’ve unlocked the High Rank Wyveria map by now, you can also upgrade into HR Ebony Odogaron gear for more Burst levels, more slots, and Earplugs. Be sure to fill out any slots with important skills like Maximum Might or Counterstrike if you have any.
 
 As for weapon decorations, Airborne is the easiest one to acquire and is a high priority skill due to it affecting Descending Slash and Rising Spiral Slash (aerial moves themselves are weak.) Any other Attack Boost / Critical Eye can be useful, since you likely have enough sharpness on Rey’s IG and don’t have enough affinity to make proper use of Critical Boost yet. It’s a matter of whatever you acquire.
 
-Later in this chapter you will access Gore Magala and its armor which also has a powerful bonus, but thanks to Odogaron’s bonus being buffed Gore’s armor won’t be shown. Gore armor is still fine to use and will be more relevant in true endgame scenarios with more decorations. 
+Later in this chapter you will access Gore Magala and its armor which also has a powerful bonus, but thanks to Odogaron’s bonus being buffed Gore’s armor won’t be shown. Gore armor is still fine to use and will be more relevant in true endgame scenarios with more decorations.
 
 If you’re looking for a set utilizing Gore and Lagia armor despite longer farming and lack of innate Earplugs, view the “After Zoh/Lagia” set from the next chapter and simply use that with the chest substituted for Blango before Zoh. It will be stronger at baseline, but require more decorations.
 
