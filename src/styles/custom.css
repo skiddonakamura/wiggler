@@ -151,7 +151,7 @@ img {
 }
 
 /* The SnS contributor marks are inline signatures in the source document. */
-.sl-markdown-content img[src*='/wilds/sword_and_shield/images/guide-about-the-author-'] {
+.sl-markdown-content img:is([src*='/wilds/sword_and_shield/images/guide-about-the-author-'], [data-original-src*='/wilds/sword_and_shield/images/guide-about-the-author-']) {
 	display: inline-block;
 	height: 1.4em;
 	margin: 0 0.12em;
@@ -159,11 +159,18 @@ img {
 	width: 1.4em;
 }
 
-.sl-markdown-content p:has(> img[src*='/wilds/sword_and_shield/images/guide-about-the-author-']) {
+.sl-markdown-content p:has(> img:is([src*='/wilds/sword_and_shield/images/guide-about-the-author-'], [data-original-src*='/wilds/sword_and_shield/images/guide-about-the-author-'])) {
 	text-align: inherit;
 }
 
-
+/* Native controls keep demonstrations accessible, paused, and free of autoplay. */
+.sl-markdown-content .guide-video {
+	display: block;
+	max-inline-size: 100%;
+	block-size: auto;
+	margin-inline: auto;
+	background: #151715;
+}
 
 /* Keep standalone data tables compact and centered. */
 table {

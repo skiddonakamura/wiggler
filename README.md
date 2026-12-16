@@ -13,7 +13,7 @@ npm run dev
 
 Open `http://localhost:4321/wiggler/`. Run `npm run build` to generate `dist/`, and `npm run preview` to preview the production build.
 
-`npm ci` installs exactly the committed lockfile. The initial installation needs access to npm and GitHub to download the pinned `ffmpeg-static` build-tool binary. Commit `package.json` and `package-lock.json` together when changing dependencies. Do not run `npm audit fix --force`; framework upgrades need compatibility review.
+`npm ci` installs exactly the committed lockfile, including the pinned `ffmpeg-static` binary used to prepare guide videos. The initial installation needs access to npm and the binary's GitHub release. Commit `package.json` and `package-lock.json` together when changing dependencies. Do not run `npm audit fix --force`; framework upgrades need compatibility review.
 
 ## Validation
 
@@ -26,7 +26,7 @@ npm run check
 npm run verify
 ```
 
-The Node tests cover shared behavior and the output validator. `astro check` checks TypeScript and Astro templates. Build verification checks Astro pages for broken local links and fragments, missing assets, canonical URLs, descriptions, and indexable template placeholders. It does not fetch external sites. The default expected production URL is `https://skiddonakamura.github.io/wiggler/`; set `SITE_URL` when validating an intentionally different deployment.
+The Node tests cover shared behavior and the output validator. `astro check` checks TypeScript and Astro templates. Build verification checks Astro pages for broken local links and fragments, missing assets, canonical URLs, descriptions, indexable template placeholders, and guide media dimensions/loading. It does not fetch external sites. The default expected production URL is `https://skiddonakamura.github.io/wiggler/`; set `SITE_URL` when validating an intentionally different deployment.
 
 Use `npm audit` to review current dependency advisories separately from these deterministic release checks. A dependency advisory is not by itself evidence that the static output is exploitable; assess the affected build or runtime feature.
 
@@ -42,7 +42,9 @@ The scoped overrides in `package.json` keep both math plugins on the same patche
 
 Create a guide with `npm run new-guide -- wilds charge_blade`; see [the guide template](guide-template/README.md) for authoring details. Write content links and image paths relative to the site root, such as `/wilds/weapons/charge_blade/guide/`. The build adds the configured `/wiggler/` prefix. Components should use `withBasePath` from `src/utils/paths.ts` for root-relative URLs.
 
-## Legacy content
+## Media and legacy content
+
+`npm run dev` and `npm run build` prepare responsive images, video clips, and posters automatically. Run `npm run media` to refresh them explicitly after changing source media. Generated files under `public/_guide-media/` and `.cache/` are ignored; keep the original guide media under version control. The first run does the conversion work, and later runs reuse the cache.
 
 Legacy HTML sources remain in Git history. The delivery integration uses Git history to generate a temporary archive under `/legacy/`, preserves old HTML entry points, and redirects migrated routes to their Astro guides. Archived pages are marked `noindex` and excluded from site search. Inherited broken archive links are reported separately by `npm run verify`; they do not block release of the maintained Astro pages. A full Git checkout is required for this compatibility archive, so CI uses `fetch-depth: 0`.
 

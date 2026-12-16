@@ -37,3 +37,11 @@ test('reports inherited archive problems without blocking Astro output', async t
   assert.equal(result.legacyPages, 1);
   assert.equal(result.legacyWarnings.length, 1);
 });
+
+test('checks guide media dimensions and demand loading', async t => {
+  const route = 'wilds/weapons/sword_and_shield/guide/';
+  const directory = await fixture(t, { 'index.html': html('Welcome'), [`${route}index.html`]: html('<img src="/wiggler/demo.webp"><video src="/wiggler/demo.mp4" autoplay></video>').replace(`href="${site}"`, `href="${site}${route}"`), 'demo.webp': '', 'demo.mp4': '' });
+  const result = await auditBuild({ directory, site });
+  assert.equal(result.errors.length, 4);
+  assert.ok(result.errors.some(error => error.includes('no autoplay')));
+});

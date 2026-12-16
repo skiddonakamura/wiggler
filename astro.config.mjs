@@ -8,6 +8,7 @@ import rehypeKatex from 'rehype-katex';
 import { gameConfigs } from './src/utils/siteConfig.ts';
 // Group figure captions during Markdown rendering for both .md and .mdx guides.
 import rehypeFigureCaptions from './src/utils/rehypeFigureCaptions.mjs';
+import rehypeGuideMedia, { guideMediaCacheKey } from './src/utils/rehypeGuideMedia.mjs';
 import rehypeBasePath from './src/utils/rehypeBasePath.mjs';
 import deliveryIntegration from './src/utils/deliveryIntegration.mjs';
 
@@ -25,6 +26,7 @@ export default defineConfig({
 			rehypePlugins: [
 				rehypeKatex,
 				rehypeFigureCaptions,
+				[rehypeGuideMedia, { cacheKey: guideMediaCacheKey() }],
 				[rehypeBasePath, { base }],
 			],
 		}),
