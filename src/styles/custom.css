@@ -1,0 +1,237 @@
+@import 'katex/dist/katex.min.css';
+
+@font-face {
+	font-display: swap;
+	font-family: 'Lato';
+	font-style: normal;
+	font-weight: 400;
+	src: url('/fonts/lato-400.woff2') format('woff2');
+}
+
+@font-face {
+	font-display: swap;
+	font-family: 'Lato';
+	font-style: normal;
+	font-weight: 700;
+	src: url('/fonts/lato-700.woff2') format('woff2');
+}
+
+:root {
+	--sl-color-accent-low: #213c39;
+	--sl-color-accent: #8fd1bd;
+	--sl-color-accent-high: #d6fff1;
+	--sl-color-white: #f5f3ed;
+	--sl-color-gray-1: #ebe8df;
+	--sl-color-gray-2: #c2c0b8;
+	--sl-color-gray-3: #98978f;
+	--sl-color-gray-4: #686963;
+	--sl-color-gray-5: #3e403d;
+	--sl-color-gray-6: #272a28;
+	--sl-color-black: #151715;
+	--sl-font: 'Lato', ui-sans-serif, system-ui, sans-serif;
+}
+
+:root[data-theme='light'] {
+	--sl-color-accent-low: #d9eee6;
+	--sl-color-accent: #276553;
+	--sl-color-accent-high: #163e32;
+	--sl-color-white: #202923;
+	--sl-color-gray-1: #303b34;
+	--sl-color-gray-2: #424e46;
+	--sl-color-gray-3: #59665d;
+	--sl-color-gray-4: #849187;
+	--sl-color-gray-5: #c6d0c8;
+	--sl-color-gray-6: #e9eee8;
+	--sl-color-gray-7: #f1f5ef;
+	--sl-color-black: #fcfdf9;
+}
+
+main {
+	line-height: 1.65;
+}
+
+main :is(h2, h3, h4) {
+	scroll-margin-top: 5rem;
+}
+
+main h2 {
+	border-top: 1px solid var(--sl-color-gray-5);
+	margin-top: 3.25rem;
+	padding-top: 1.25rem;
+}
+
+/* The scheme picker already separates itself from the first section. */
+.sl-markdown-content > control-scheme-switcher ~ h2:first-of-type {
+	border-top: 0;
+	margin-top: 0;
+	padding-top: 1.25rem;
+}
+
+main details {
+	background: var(--sl-color-gray-6);
+	border: 1px solid var(--sl-color-gray-5);
+	border-radius: .55rem;
+	margin: 1.25rem 0;
+	padding: .75rem 1rem;
+}
+
+main details summary {
+	cursor: pointer;
+	font-weight: 700;
+}
+
+/* All schemes are rendered in HTML so the selected controls work without JS. */
+.control-display {
+	display: inline;
+	white-space: nowrap;
+}
+
+.control-key {
+	background: transparent;
+	border: 0;
+	color: var(--sl-color-white);
+	display: none;
+	font-family: var(--sl-font-mono);
+	font-size: inherit;
+	font-weight: 600;
+	line-height: inherit;
+	padding: 0;
+	vertical-align: baseline;
+	white-space: nowrap;
+}
+
+.control-icon {
+	display: inline-block;
+	height: 1.9em;
+	margin: 0;
+	max-inline-size: none;
+	vertical-align: -.5em;
+	width: auto;
+}
+
+:root[data-theme='light'] .control-icon {
+	filter: invert(1);
+}
+
+.control-key--switch,
+.control-key--active {
+	display: inline;
+}
+
+:root[data-control-scheme='playstation'] .control-key:not(.control-key--active),
+:root[data-control-scheme='xbox'] .control-key:not(.control-key--active),
+:root[data-control-scheme='keyboard'] .control-key:not(.control-key--active) {
+	display: none;
+}
+
+:root[data-control-scheme='playstation'] .control-key--playstation:not(.control-key--active),
+:root[data-control-scheme='xbox'] .control-key--xbox:not(.control-key--active),
+:root[data-control-scheme='keyboard'] .control-key--keyboard:not(.control-key--active) {
+	display: inline;
+}
+
+@supports selector(body:has(input:checked)) {
+	body:has(#control-scheme-playstation:checked) .control-key:not(.control-key--active),
+	body:has(#control-scheme-xbox:checked) .control-key:not(.control-key--active),
+	body:has(#control-scheme-keyboard:checked) .control-key:not(.control-key--active) {
+		display: none;
+	}
+
+	body:has(#control-scheme-playstation:checked) .control-key--playstation:not(.control-key--active),
+	body:has(#control-scheme-xbox:checked) .control-key--xbox:not(.control-key--active),
+	body:has(#control-scheme-keyboard:checked) .control-key--keyboard:not(.control-key--active) {
+		display: inline;
+	}
+}
+
+/* Center standalone images. Figure captions are grouped by rehypeFigureCaptions. */
+img {
+	display: block;
+	margin-inline: auto;
+}
+
+/* The SnS contributor marks are inline signatures in the source document. */
+.sl-markdown-content img[src*='/wilds/sword_and_shield/images/guide-about-the-author-'] {
+	display: inline-block;
+	height: 1.4em;
+	margin: 0 0.12em;
+	vertical-align: -0.3em;
+	width: 1.4em;
+}
+
+.sl-markdown-content p:has(> img[src*='/wilds/sword_and_shield/images/guide-about-the-author-']) {
+	text-align: inherit;
+}
+
+
+
+/* Keep standalone data tables compact and centered. */
+table {
+	width: fit-content;
+	max-width: 100%;
+	margin-inline: auto;
+	text-align: center;
+}
+
+/* A source caption beginning with “Fig” becomes a semantic, unified media card. */
+.sl-markdown-content .media-figure {
+	display: flow-root;
+	inline-size: fit-content;
+	max-inline-size: 100%;
+	margin: 1.5rem auto;
+	overflow: hidden;
+	background: var(--sl-color-bg-nav);
+	border: 1px solid var(--sl-color-hairline-light);
+	border-radius: 0.55rem;
+	box-shadow: var(--sl-shadow-sm);
+	text-align: center;
+}
+
+.sl-markdown-content .media-figure > p,
+.sl-markdown-content .media-figure > p > img,
+.sl-markdown-content .media-figure > lite-youtube,
+.sl-markdown-content .media-figure > video,
+.sl-markdown-content .media-figure > iframe {
+	margin: 0;
+}
+
+.sl-markdown-content .media-figure > p > img,
+.sl-markdown-content .media-figure > video,
+.sl-markdown-content .media-figure > iframe,
+.sl-markdown-content .media-figure > lite-youtube {
+	display: block;
+	max-inline-size: 100%;
+}
+
+.sl-markdown-content .media-figure__table-scroll {
+	max-inline-size: 100%;
+	overflow-x: auto;
+}
+
+.sl-markdown-content .media-figure__table-scroll > table {
+	inline-size: 100%;
+	margin: 0;
+}
+
+@media (max-width: 50rem) {
+	.sl-markdown-content .media-figure:has(> .media-figure__table-scroll) {
+		inline-size: 100%;
+	}
+
+	.sl-markdown-content .media-figure__table-scroll > table {
+		min-inline-size: 40rem;
+	}
+}
+
+.sl-markdown-content .media-figure > figcaption {
+	display: block;
+	margin: 0;
+	padding: 0.6rem 0.9rem;
+	border-top: 1px solid var(--sl-color-hairline-light);
+	background: color-mix(in srgb, var(--sl-color-bg-nav) 88%, var(--sl-color-accent-low));
+	color: var(--sl-color-gray-2);
+	font-size: var(--sl-text-sm);
+	font-style: italic;
+	line-height: 1.45;
+	text-align: center;
+}

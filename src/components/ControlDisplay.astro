@@ -1,0 +1,51 @@
+---
+import { resolveControlDisplay } from '../utils/controlDisplay';
+import { controlSchemes, type ControlScheme } from '../utils/controlSchemes';
+import type { GameAction, GameId } from '../utils/gameControls';
+import { stripBasePath } from '../utils/paths';
+
+interface Props {
+	control?: string;
+	game?: GameId;
+	action?: GameAction;
+	scheme?: ControlScheme;
+}
+
+const { control, action, scheme } = Astro.props;
+const game = Astro.props.game ?? stripBasePath(Astro.url.pathname).split('/')[1];
+const input = { control, game, action, scheme };
+const visibleSchemes = scheme ? [scheme] : controlSchemes;
+---
+
+<control-display
+	class="control-display"
+	data-control={control}
+	data-game={game}
+	data-action={action}
+	data-scheme={scheme}
+>{visibleSchemes.map((visibleScheme) => <kbd class={`control-key control-key--${scheme ? 'active' : visibleScheme}`}>{resolveControlDisplay(input, visibleScheme).value}</kbd>)}</control-display>
+
+<script>
+	import { renderControlDisplay } from '../utils/controlDisplay';
+	import {
+		CONTROL_SCHEME_EVENT,
+		type ControlScheme,
+		getStoredControlScheme,
+		isControlScheme,
+	} from '../utils/controlSchemes';
+
+	function renderDisplays(scheme: ControlScheme) {
+		document.querySelectorAll<HTMLElement>('.control-display').forEach((display) => {
+			renderControlDisplay(display, scheme);
+		});
+	}
+
+	renderDisplays(getStoredControlScheme());
+
+	window.addEventListener(CONTROL_SCHEME_EVENT, (event) => {
+		const { detail } = event as CustomEvent<{ scheme?: string }>;
+		if (detail?.scheme && isControlScheme(detail.scheme)) {
+			renderDisplays(detail.scheme);
+		}
+	});
+</script>

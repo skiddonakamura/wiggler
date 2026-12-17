@@ -1,0 +1,285 @@
+---
+title: "Charge Blade - Guide"
+description: "Charge Blade weapon guide for Monster Hunter Wilds"
+publication:
+  status: available
+  version: "1.4.2"
+---
+import ControlSchemeSwitcher from '@components/ControlSchemeSwitcher.astro';
+import ControlDisplay from '@components/ControlDisplay.astro';
+
+<ControlSchemeSwitcher />
+
+![Monster Hunter Wilds Charge Blade guide](/wilds/charge_blade/images/charge_blade_intro.webp)
+
+*TU 4.5 · Guide version 1.4.2*
+
+This guide covers how to play Charge Blade in Monster Hunter Wilds. The progression and endgame builds from the original guide have been split into the neighboring **Progression** and **Endgame** pages.
+
+Questions, corrections, and feedback are welcome in the [Monster Hunter Gathering Hall](https://discord.gg/monsterhunter) Charge Blade channel.
+
+## About the Author
+
+This guide was written by [timmy](https://www.youtube.com/@timbytm) and jerrynt. I love cheat blade!!!
+
+If you prefer a video introduction, [watch timmy's Charge Blade guide](https://youtu.be/BzTNRzOHEpQ). The written guide goes into substantially more detail.
+
+## Introduction to the Weapon
+
+Charge Blade may look complex, but its core loop is straightforward: charge and load your shield, phials, and axe, then spend those resources on your large damage moves.
+
+As in World and Rise, Wilds Charge Blade has two distinct playstyles:
+
+- **Savage Axe**, also known as "Pizza Cutter," uses the axe to slice through monsters with many smaller hits.
+- **SAED** loads phials and releases them together in large explosions.
+
+Savage Axe is generally stronger in Wilds, but either playstyle is viable according to preference.
+
+This weapon is for you if you:
+
+- Like using a shield to block monster attacks.
+- Want to charge up before unloading damage.
+- Enjoy both big and small explosions.
+- ~Feed your superiority complex by playing the "most complex" weapon.~
+
+## Inputs and Basics
+
+### Basic Moves: Sword
+
+- **Weak Slash:** <ControlDisplay game="wilds" action="attack_primary" />
+- **Forward Slash:** <ControlDisplay game="wilds" action="attack_primary" /> + <ControlDisplay game="wilds" action="attack_secondary" /> while unsheathed, or Forward + <ControlDisplay game="wilds" action="attack_primary" /> while sheathed
+- **Fade Slash:** Direction + <ControlDisplay game="wilds" action="attack_secondary" /> after any sword attack or while in Focus Mode
+- **Charged Double Slash:** Hold <ControlDisplay game="wilds" action="attack_secondary" />
+- **Shield Thrust:** <ControlDisplay game="wilds" action="attack_primary" /> + <ControlDisplay game="wilds" action="attack_secondary" /> after any sword attack
+- **Guard:** <ControlDisplay control="ZR" />
+- **Perfect Guard:** Tap <ControlDisplay control="ZR" /> just before an attack
+- **Load Phials:** <ControlDisplay control="ZR" /> + <ControlDisplay game="wilds" action="attack_secondary" />
+- **Elemental Roundslash:** Cancel AED or SAED with <ControlDisplay control="ZR" />
+- **Shield Element Boost:** Load phials, then keep holding <ControlDisplay game="wilds" action="attack_secondary" />
+- **Condensed Element Slash:** Hold <ControlDisplay game="wilds" action="attack_primary" /> after loading phials
+- **Morph Slash:** <ControlDisplay control="ZR" /> + <ControlDisplay game="wilds" action="attack_primary" />
+- **Sheathe:** <ControlDisplay control="Y" />
+- **Dodge:** <ControlDisplay game="wilds" action="evade" />
+- **Focus Mode:** <ControlDisplay control="ZL" />
+- **Focus Strike:** <ControlDisplay control="ZL" /> + <ControlDisplay game="wilds" action="focus_strike" /> on a wound
+
+### Basic Moves: Axe
+
+- **Smash:** <ControlDisplay game="wilds" action="attack_primary" /> while sheathed
+- **Rising Slash:** <ControlDisplay game="wilds" action="attack_primary" />
+- **Dash Slam:** Forward + <ControlDisplay game="wilds" action="attack_primary" />
+- **Lateral Fade / Backstep Slash:** Left, Right, or Back + <ControlDisplay game="wilds" action="attack_primary" /> after any axe attack or while in Focus Mode
+- **Savage Axe Slash:** <ControlDisplay game="wilds" action="attack_primary" /> after a Perfect Guard
+- **Morph Slash:** <ControlDisplay control="ZR" />
+- **Elemental Discharge I:** <ControlDisplay game="wilds" action="attack_secondary" />
+- **Elemental Discharge II:** <ControlDisplay game="wilds" action="attack_secondary" /> after Elemental Discharge I
+- **Amped Elemental Discharge (AED):** <ControlDisplay game="wilds" action="attack_primary" /> + <ControlDisplay game="wilds" action="attack_secondary" /> after Shield Thrust or from neutral in Axe Mode; alternatively, <ControlDisplay game="wilds" action="attack_secondary" /> after Elemental Discharge II
+- **AED Follow-up:** <ControlDisplay game="wilds" action="attack_secondary" /> after AED
+- **Super Amped Elemental Discharge (SAED):** <ControlDisplay game="wilds" action="attack_primary" /> + <ControlDisplay game="wilds" action="attack_secondary" /> after AED, AED Follow-up, or a Guard
+
+### Important Combos
+
+- **Charge and load:** Charged Double Slash → Roundslash → Charged Double Slash → Load Phials: Hold <ControlDisplay game="wilds" action="attack_secondary" /> → <ControlDisplay game="wilds" action="attack_primary" /> → Hold <ControlDisplay game="wilds" action="attack_secondary" /> → <ControlDisplay control="ZR" /> + <ControlDisplay game="wilds" action="attack_secondary" />
+- **Elemental Roundslash:** Weak Slash → Shield Thrust → AED → cancel with <ControlDisplay control="ZR" />
+- **Shield Element Boost:** Load Phials → keep holding <ControlDisplay game="wilds" action="attack_secondary" />
+- **Fast Shield Element Boost:** Weak Slash → Shield Thrust → <ControlDisplay control="ZR" /> + <ControlDisplay game="wilds" action="attack_primary" /> + <ControlDisplay game="wilds" action="attack_secondary" />
+- **SAED route:** Weak Slash → Shield Thrust → AED → SAED
+- **ED chain:** ED I → ED II → Rising Slash
+- **AED chain:** ED I → ED II → AED → AED Follow-up
+- **AED Follow-up loop:** AED → AED Follow-up → Axe Morph Slash → Shield Thrust → repeat
+- **Guard into SAED:** Guard → <ControlDisplay game="wilds" action="attack_primary" /> + <ControlDisplay game="wilds" action="attack_secondary" />
+- **Guard into AED:** Guard → SAED input → cancel with Back + <ControlDisplay game="wilds" action="attack_primary" />
+
+### Important Weapon Stats
+
+![Charge Blade weapon stats](/wilds/charge_blade/images/charge_blade_weapon_stats.webp)
+
+**Attack:** Important for Savage Axe and universal damage; usually called Raw. Wilds can display true values through **Game Settings → Page 3 → Weapon Attack Power Display → Display Without Coefficient**. This guide uses true values.
+
+**Sharpness:** Modifies raw and elemental damage, but does not affect phials. Savage Axe builds should maintain white sharpness for most of a hunt, while SAED does not care about sharpness. Charge Blade consumes one unit of sharpness per input, so Savage Axe uses Handicraft and/or Razor Sharp to manage it.
+
+| Sharpness | Raw modifier | Element modifier |
+|---|---:|---:|
+| White | 1.32 | 1.15 |
+| Blue | 1.20 | 1.0625 |
+| Green | 1.05 | 1.00 |
+| Yellow | 1.00 | 0.75 |
+| Orange | 0.75 | 0.50 |
+| Red | 0.50 | 0.25 |
+
+**Element and Status:** Their importance depends on the set and playstyle.
+
+**Affinity:** Every non-phial hit can crit, making affinity especially important for Savage Axe.
+
+**Defense Bonus:** Additional defense on a weapon is unlikely to materially change damage received and can usually be ignored.
+
+**Slots:** Most fully upgraded weapons have 3-2-1 or 3-3-1 slots. Rarity 6 and 7 Artian weapons have 2-2-2 slots; rarity 8 Artians have 3-3-3.
+
+**Phial Type:** Impact Phials scale with raw, ignore hitzones, and can stun when they hit the head. Element Phials scale with element, use elemental hitzones, and cannot stun.
+
+## Mechanics
+
+Charge Blade revolves around four mechanics: **Phials**, **Shield Charge**, **Power Axe**, and the less-important **Sword Charge**.
+
+Sword attacks and guards generate Sword Energy, shown with a yellow or red outline. Load it with <ControlDisplay control="ZR" /> + <ControlDisplay game="wilds" action="attack_secondary" />. Yellow loads three phials and red loads five. With Load Shells, yellow loads five and red loads five overcharged phials.
+
+![Yellow Charge Blade phials](/wilds/charge_blade/images/charge_blade_phials_yellow.webp)
+*Yellow Sword Energy*
+
+![Red Charge Blade phials](/wilds/charge_blade/images/charge_blade_phials_red.webp)
+*Red Sword Energy*
+
+![Loaded Charge Blade phials](/wilds/charge_blade/images/charge_blade_phials_loaded.webp)
+*Loaded phials*
+
+![Overcharged Charge Blade phials](/wilds/charge_blade/images/charge_blade_phials_overcharged.webp)
+*Overcharged phials*
+
+Too much Sword Energy makes the phials and sharpness bar flash red and causes every sword attack to bounce. Avoid overcharging the sword gauge.
+
+![Charge Blade with too much Sword Energy](/wilds/charge_blade/images/charge_blade_sword_energy_overflow.webp)
+
+### Shield and Sword Charge
+
+Once phials are loaded, store them in the shield by:
+
+- Canceling AED or SAED with <ControlDisplay control="ZR" />.
+- Holding <ControlDisplay game="wilds" action="attack_secondary" /> after loading phials.
+- Pressing <ControlDisplay control="ZR" /> + <ControlDisplay game="wilds" action="attack_primary" /> + <ControlDisplay game="wilds" action="attack_secondary" /> after Shield Thrust.
+
+A charged shield:
+
+- Increases Guard Point strength.
+- Enables SAED.
+- Adds a small phial explosion when guarding.
+- Increases raw damage from all axe attacks by 10%.
+- Increases elemental phial damage by 30%.
+
+Each normal phial adds 24 seconds to Shield Charge, up to 120 seconds. Each overcharged phial adds 12 seconds and raises the maximum duration to 180 seconds.
+
+With a charged shield, hold <ControlDisplay game="wilds" action="attack_primary" /> after loading phials to charge the sword. Sword Charge adds small explosions to sword attacks and prevents them from bouncing, but is optional because sword attacks primarily exist to build phials.
+
+![Charged sword and shield indicators](/wilds/charge_blade/images/charge_blade_charged_indicators.webp)
+
+### Power Axe
+
+Press <ControlDisplay game="wilds" action="attack_primary" /> after a Perfect Guard to activate Power Axe. Holding the attack button during axe swings adds chainsaw-like Savage Axe ticks. Power Axe lasts 120 seconds and should be prioritized for Savage Axe play.
+
+Focus Strike, Power Clash, and mounting can also activate Power Axe.
+
+![Power Axe indicator](/wilds/charge_blade/images/charge_blade_power_axe_indicator.webp)
+
+Power Axe reduces the phial cost of attacks that consume phials, except SAED, by 0.5. AED and AED Follow-up consume half a phial, while ED I and ED II consume none. This makes Power Axe useful for every playstyle.
+
+### Focus Strike
+
+Enter Focus Mode with <ControlDisplay control="ZL" /> and press <ControlDisplay game="wilds" action="focus_strike" /> on a wound to unleash a strong multi-hit axe attack. It also activates or refreshes Power Axe, making it a good mid-hunt refresh. [Watch the Focus Strike](https://youtu.be/4MXcm2Tb2KY).
+
+### Power Clash
+
+Guarding certain monster attacks starts a Power Clash. Mash <ControlDisplay game="wilds" action="attack_primary" /> to win, then activate Savage Axe with <ControlDisplay game="wilds" action="attack_primary" /> or enter AED/SAED with <ControlDisplay game="wilds" action="attack_primary" /> + <ControlDisplay game="wilds" action="attack_secondary" />. [Watch the Power Clash](https://youtu.be/O3JP3WVr9rc).
+
+### Corrupted Mantle
+
+Corrupted Mantle adds a secondary damage instance to most sword and axe attacks, excluding AED, AED Follow-up, SAED, Focus Strike, and Savage Axe ticks. Its long cooldown and limited effect mean it rarely changes standard gameplay, so this guide treats mantles as situational tools primarily relevant to speedrun optimization.
+
+### Sneak Attack
+
+Approach an unaware, grounded monster from behind and follow the prompt to perform Sneak Attack, which deals solid damage and generates Sword Energy.
+
+A common opener is **Sneak Attack → Charged Double Slash → Load Phials → Perfect Guard the roar → Savage Axe Slash**. [Watch the opener](https://youtu.be/S0BC5e4hew0).
+
+## Playstyles, Guards, and Useful Moves
+
+Savage Axe deals many smaller axe hits, while SAED waits for openings to release all phials in one large attack.
+
+### Perfect Guard
+
+In Sword Mode, press <ControlDisplay control="ZR" /> immediately before an attack. Perfect Guard has no knockback, greatly reduced chip damage, and can lead into Savage Axe Slash, AED, or SAED. It is the only guard with consistent practical use in Wilds, so learning its timing is essential.
+
+### Guard Points
+
+Any animation that places the shield in front of the hunter creates a Guard Point:
+
+- Sword Morph Slash
+- Sword Roundslash
+- Elemental Roundslash
+- Shield Element Boost
+- Sword Fade Slash
+- Axe Smash
+
+The shield glows white during the Guard Point window. Since TU2, Guard Points include Perfect Guard detection frames, allowing even short Guard Points such as Shield Element Boost to trigger Perfect Guard. See the [Guard Point playlist](https://www.youtube.com/playlist?list=PL_nKY8iCKBuO8s8w4F544IG6CeVqXSaOT) and [Axe Draw Guard Point](https://youtu.be/uzbHcMZ1pvY).
+
+### SAED Cancel
+
+SAED started from a guard can be canceled into AED with Back + <ControlDisplay game="wilds" action="attack_primary" />. [Watch the SAED cancel](https://youtu.be/zr_GixD4mI4).
+
+## Optimal Damage Rotation
+
+### AED Follow-up Loop
+
+The current bread-and-butter combo for both phial types is:
+
+**AED → AED Follow-up → Axe Morph Slash → Shield Thrust → repeat**
+
+ED I and ED II axe hits and Power Axe ticks received minor nerfs, while AED and AED Follow-up axe hits were buffed. Phials were also buffed, with larger gains for AED and AED Follow-up. Load Shells, Artillery, and Rapid Morph reinforce this loop, which also favors element. [Watch the AED Follow-up loop](https://youtu.be/f6hN9dkTrp4).
+
+### ED Loop — Historical
+
+**ED I → ED II → Rising Slash → repeat**
+
+For raw builds, this loop was 408 MV over 6.4 seconds (about 63.75 MV/s) with Power Axe. It was once the best sustained raw Savage Axe loop, but is no longer the primary recommendation after balance changes. [Watch the ED loop](https://youtu.be/rX_AfFJT8a0).
+
+### AED Loop — Historical
+
+**ED I → ED II → AED → AED Follow-up → repeat**
+
+This loop totaled 563 MV over 10.367 seconds (about 54.3 MV/s) with Power Axe. It traded sustained raw DPS for stronger burst, stun with Impact Phials, and element with Element Phials. It is now superseded by the shorter AED Follow-up loop. [Watch the AED loop](https://youtu.be/7Ncjeib19JU).
+
+### SAED
+
+SAED is Charge Blade's single largest attack, though not always its highest DPS option:
+
+**In Axe Mode: AED → optional AED Follow-up → SAED**, or **Guard → SAED**
+
+With five overcharged phials after AED, SAED has a total element modifier of 70. This makes Element Phial SAED strong against monsters with high elemental weaknesses, though Savage Axe wins most matchups.
+
+SAED cannot be used from neutral in Wilds; it must follow AED or a guard. AED and AED Follow-up increase SAED phial Motion Value. With Power Axe active, AED consumes only half a phial, and that half phial still counts as a full phial for SAED.
+
+- **Impact Phial:** 28/30 overcharged → 38/45 overcharged after AED/AED Follow-up.
+- **Element Phial:** 8/11 overcharged → 10/14 overcharged after AED/AED Follow-up.
+
+[Watch Perfect Guard → SAED](https://youtu.be/b-xC9A9rrLI).
+
+## Advanced Player Tips
+
+### Focus Strike Timing
+
+Use Focus Strike immediately before Power Axe expires to refresh the buff with minimal downtime.
+
+### Might Pill
+
+Might Pills overwrite the effect—but not the timer—of Might Seeds. Take a Seed and then a Pill; when the Pill's 20 seconds end, the Seed applies again. This is useful for stronger Sneak Attack openers.
+
+### Axe Lateral and Fade Slash
+
+Press Back, Left, or Right + <ControlDisplay game="wilds" action="attack_primary" /> after any axe attack to reposition while attacking. This is situational but useful during Savage Axe swings. [Watch Axe movement](https://youtu.be/5_SXoSyb__c).
+
+### Focus Strike Cancel
+
+When a wound break staggers or topples the monster, quickly morph from Focus Strike back to Sword Mode, then use Shield Thrust → AED → AED Follow-up while activating Power Axe. [Watch the Focus Strike cancel](https://youtu.be/BQ4z6pq40Jw).
+
+## Player Skill Benchmarks
+
+- **Inexperienced:** Barely knows the moveset and mechanics and has little or no experience with the weapon.
+- **Intermediate:** Understands the moveset, lands roughly half of their guards, and reliably clears quests in 8–15 minutes.
+- **Advanced:** Can target parts, adjust their plan, land most guards, maintain good spatial awareness, and usually clear without carting in 6–8 minutes.
+- **Expert:** Has strong moveset knowledge, lands nearly every guard, maintains excellent positioning and damage uptime, usually clears in 4–6 minutes, and understands most monster movesets.
+
+## Closing Thoughts
+
+> Charge Blade more like CHEAT blade cuz it's OP af in Wilds xd
+
+> “OP no more, it's mid now.” — jerrynt, April 7, 2025
+
+> “Erm, actually, it's still OP.” — timmy, October 7, 2025

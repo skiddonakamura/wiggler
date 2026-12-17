@@ -1,0 +1,235 @@
+---
+title: "How to: Long Sword - Wilds Edition"
+description: "Long Sword weapon guide for Monster Hunter Wilds"
+publication:
+  status: available
+---
+import ControlSchemeSwitcher from '@components/ControlSchemeSwitcher.astro';
+import ControlDisplay from '@components/ControlDisplay.astro';
+import { YouTube } from 'astro-embed';
+
+<ControlSchemeSwitcher />
+
+Questions, corrections, and feedback are welcome from `@timee_` and `@Mikalya` in the [Monster Hunter Gathering Hall](https://discord.gg/monsterhunter).
+
+## 1. About the Authors
+
+This guide was written by [timmy](https://www.youtube.com/@timbytm) and Mikalya.
+
+## 2. Introduction to the Weapon
+
+Long Sword is a weapon with plenty of mobility, chainable counters, and quick moves that are easily cancellable into each other. While previous games focused more on the counter aspect of the weapon, Wilds Long Sword currently focuses on a single, short damage loop.
+
+This weapon is for you if you:
+
+- Like using counters to deal with monsters
+- Want a weapon with long reach and fluid movement
+- Enjoy using the same two moves over and over again
+- Want very long sword xd
+
+## 3. Inputs and Basics
+
+### Basic moves
+
+- **Step Slash:** <ControlDisplay control="X" />
+- **Thrust:** <ControlDisplay control="A" />
+- **Fade Slash:** <ControlDisplay control="X" /> + <ControlDisplay control="A" />
+- **Spirit Blade I:** <ControlDisplay control="ZR" />
+- **Crimson Slash I:** <ControlDisplay control="X" /> during Red Spirit
+- **Foresight Slash:** <ControlDisplay control="ZR" /> + <ControlDisplay control="A" /> after any attack
+- **Special Sheathe:** <ControlDisplay control="ZR" /> + <ControlDisplay control="B" /> after any attack
+- **Iai Slash:** <ControlDisplay control="X" /> from Special Sheathe
+- **Iai Spirit Slash:** <ControlDisplay control="ZR" /> from Special Sheathe
+- **Spirit Helmbreaker (SHB):** <ControlDisplay control="ZR" /> + <ControlDisplay control="X" />
+- **Spirit Release Slash (SRS):** <ControlDisplay control="ZR" /> after SHB
+- **Sheathe:** <ControlDisplay control="Y" />
+- **Dodge:** <ControlDisplay control="B" />
+- **Focus Mode:** <ControlDisplay control="ZL" />
+- **Focus Strike:** <ControlDisplay control="ZL" /> + <ControlDisplay control="R" /> on a wound
+
+### Important combos
+
+- **Spirit Combo:** Spirit Blade I → Spirit Blade II → Spirit Blade III → Spirit Roundslash: <ControlDisplay control="ZR" /> → <ControlDisplay control="ZR" /> → <ControlDisplay control="ZR" /> → <ControlDisplay control="ZR" />
+- **Foresight Slash → Spirit Roundslash:** <ControlDisplay control="ZR" /> + <ControlDisplay control="A" /> → <ControlDisplay control="ZR" />
+- **Special Sheathe → Iai Spirit Slash:** <ControlDisplay control="ZR" /> + <ControlDisplay control="B" /> → <ControlDisplay control="ZR" />
+- **Foresight Whirl Slash → Spirit Roundslash → Spinning Crimson Slash:** <ControlDisplay control="ZR" /> + <ControlDisplay control="A" /> → <ControlDisplay control="ZR" /> → <ControlDisplay control="ZR" />
+- **Optimal Loop:** Crimson Slash I → Spirit Blade I: <ControlDisplay control="X" /> → <ControlDisplay control="ZR" />
+- **Spirit Helmbreaker → Spirit Release Slash:** <ControlDisplay control="ZR" /> + <ControlDisplay control="X" /> → <ControlDisplay control="ZR" />
+
+You will learn more about these combos in [Section 5](#5-playstyles-counters-and-useful-moves).
+
+![Long Sword weapon stats](/wilds/longsword/images/longsword-weapon-stats.png)
+*Fig. 3.0A — Weapon stats*
+
+**Attack:** Important for all playstyles and universal damage, usually referred to as Raw. Wilds lets us choose between bloat and true values. The option is under Game Settings → Page 3 → Weapon Attack Power Display → Display Without Coefficient. This guide only uses true values.
+
+**Sharpness:** Acts as a modifier for Raw and Elemental Damage. Being a High Rank game, every set wants to maintain white sharpness for the overwhelming majority of a hunt. Long Sword has no built-in sharpness reduction modifiers, so every input consumes one unit of sharpness. Because the optimal combo consumes sharpness quickly, Long Sword uses Master’s Touch to maintain it.
+
+| Sharpness | Raw mod | Element mod |
+|---|---:|---:|
+| White | 1.32 | 1.15 |
+| Blue | 1.2 | 1.0625 |
+| Green | 1.05 | 1 |
+| Yellow | 1 | 0.75 |
+| Orange | 0.75 | 0.5 |
+| Red | 0.5 | 0.25 |
+
+*Fig. 3.0B — Sharpness table*
+
+**Element:** Status and Element are listed here when applicable. Depending on the set, they can be important or not matter at all.
+
+**Affinity:** Every important move in Long Sword’s kit can crit, making this the strongest stat in the current state of the game.
+
+**Defense Bonus:** Because of how the Defense stat scales, additional defense is unlikely to affect damage received. It is negligible at best and safe to ignore.
+
+**Slots:** All maxed-out weapons have either 3-2-1 or 3-3-1 slots. The exceptions are Artian weapons, which always have 2-2-2 at Rarity 6 and 7, and 3-3-3 at Rarity 8.
+
+## 4. Mechanics
+
+Long Sword revolves around two main mechanics: Spirit Gauge and Spirit Levels. Normal attacks generate Spirit Gauge, while Spirit Attacks (<ControlDisplay control="ZR" />) spend it. Attacks that spend Spirit Gauge—usually the Spirit Combo—come with innate Flinch Free.
+
+Some attacks have special interactions with Spirit Gauge. Iai Slash generates 100% of the Spirit Gauge over 15 seconds, while Foresight Slash consumes 100% of the Spirit Gauge to counter. With no gauge present, Foresight Slash does not act as a counter and instead generates 10% gauge.
+
+![White Spirit Level and Spirit Gauge](/wilds/longsword/images/longsword-spirit-white.png)
+*Fig. 4.0A — Spirit Gauge, White Spirit Level*
+
+Landing Spirit Roundslash, countering with Iai Spirit Slash, or breaking a wound with Focus Strike gives you a Spirit Level. The levels progress White → Yellow → Red and grant 2%, 5%, and 10% attack respectively. Red Spirit also changes several attacks:
+
+- **Foresight Slash → Foresight Whirl Slash:** Removes the return slash, but hits twice while moving
+- **Overhead I/II/Crescent Slash → Crimson I/II/III:** Hits 2/2/3 times and has more movement
+- **Spinning Crimson Slash:** Only available at Red and after Roundslash
+- **Spirit Roundslash at Red:** Moves farther, so Spirit Roundslash → Spinning Crimson Slash can cover distance
+
+![Red Spirit Level and Spirit Gauge](/wilds/longsword/images/longsword-spirit-red.png)
+*Fig. 4.0B — Red Spirit*
+
+At Red, the Spirit Gauge works differently. It decays over 50 seconds, and most attacks will not regenerate it. These attacks affect the gauge:
+
+- **Foresight Whirl Slash:** Consumes 16% gauge and recovers 4% per hit when timed successfully
+- **Spirit Roundslash:** Halts decay for five seconds the first time it lands and restores 20%/10%/6% gauge the first three times it lands; this regeneration decay is shared with Spinning Crimson Slash
+- **Iai Spirit Slash:** Restores 20% gauge the first time a successful counter lands
+
+### Focus Mode and Focus Strike
+
+Enter Focus Mode with <ControlDisplay control="ZL" /> and press <ControlDisplay control="R" /> for a small hit. When it hits a wound, it unleashes a strong multi-hit attack. The two follow-up hits after the sword stab can be aimed in Focus Mode to target other wounds. Each wound destroyed by Focus Strike grants a Spirit Level. To maximize Red Gauge uptime, use Focus Strike immediately before dropping from Red to Yellow Spirit.
+
+<YouTube id="5S7sZY_5tXg" />
+*Fig. 4.0C — Focus Strike*
+
+The Corrupted Mantle gives some attacks a weaker secondary hit. For Long Sword, it applies to Overhead I/II, Crescent Slash, Spirit Roundslash, Spinning Crimson Slash, and Crimson Slash I/II/III. Because mantle timers do not reset on Quest End or Quest Start, this guide largely ignores it; it is likely relegated to speedruns.
+
+### Sneak Attack
+
+While a grounded monster has not spotted you and is not engaged in combat, approach it from behind and follow the <ControlDisplay control="A" /> prompt to use Sneak Attack. This reasonably strong attack also grants Spirit Gauge. The standard opener for most monsters is Sneak Attack → Spirit Charge → Spirit Roundslash → Iai Spirit Slash on the roar.
+
+<YouTube id="6Q8ulP7jhto" />
+*Fig. 4.0D — Sneak Attack opener*
+
+## 5. Playstyles, Counters, and Useful Moves
+
+Long Sword has one notable playstyle: Crimson I + Spirit I spam. Reach Red as quickly as possible with counters, then use this loop as much as possible. Counters remain useful for maintaining DPS. Spirit Helmbreaker into Spirit Release Slash is also an option, but its use is more situational.
+
+### Iai Spirit Slash
+
+Pressing <ControlDisplay control="ZR" /> after Special Sheathe uses Iai Spirit Slash (ISS). A successful counter that hits the monster raises the Spirit Level, adds an extra hit of damage, and grants short iframes into hyper armor. You can also Special Sheathe again. Failing the counter prevents this follow-up.
+
+### Iai Slash
+
+Pressing <ControlDisplay control="X" /> after Special Sheathe uses Iai Slash. It has hyper armor at the start and regenerates 100% of the Spirit Gauge over 15 seconds.
+
+### Foresight Slash
+
+Pressing <ControlDisplay control="ZR" /> + <ControlDisplay control="A" /> after most attacks spends the entire Spirit Gauge and some stamina to evade and counter. A successful counter refills the gauge and allows a Spirit Roundslash follow-up. It grants 30% attack and hyper armor for one second after a successful counter.
+
+### Foresight Whirl Slash
+
+Foresight Whirl Slash is only available at Red and works like Foresight Slash. It has no return slash, consumes only 16% gauge, and attacks twice during the evasion. A successful counter can be followed by Spirit Roundslash → Spinning Crimson Slash. It also grants 30% attack and hyper armor for one second after a successful counter.
+
+### Spirit Charge
+
+Holding <ControlDisplay control="ZR" /> after any attack drains stamina to use Spirit Charge. Releasing <ControlDisplay control="ZR" /> uses Spirit Blade I/II/III or Spirit Roundslash depending on charge time. At Red Spirit only, this move grants hyper armor immediately after release.
+
+### Spirit Thrust, Spirit Helmbreaker, and Spirit Release Slash
+
+Pressing <ControlDisplay control="ZR" /> + <ControlDisplay control="X" /> uses Spirit Thrust, which grants hyper armor at the start. Hitting a monster launches you into the air; press <ControlDisplay control="ZR" /> to spend a Spirit Level on Spirit Helmbreaker, then <ControlDisplay control="ZR" /> again to spend another Spirit Level on Spirit Release Slash. SRS has hyper armor throughout its animation. SHB requires at least White Spirit and SRS requires Yellow, though SHB should only be used from Red.
+
+Spamming SHB + SRS while ignoring Crimson spam is a viable alternative. It falls significantly behind with Element, but the difference is rather small when using Raw.
+
+## 6. Optimal Damage Rotation
+
+### Crimson Loop
+
+The highest sustained-DPS combo in Long Sword’s kit. While in Red Spirit, from nearly anything:
+
+**Crimson Slash I → Spirit Blade I → repeat**
+
+The loop is 80 MV and 2.4 element modifier over 1.5 seconds—about 53.3 MV and 1.6 element modifier per second. It requires Red Spirit but has virtually no startup or end lag. Each loop lasts roughly 1.5 seconds, is easy to cancel, and chains into Special Sheathe or Foresight Whirl Slash.
+
+Crimson I moves slightly forward, so adjust accordingly. The left stick moves farther during Crimson I and Spirit I, and Focus Mode can change directions mid-combo.
+
+<YouTube id="t1I29NiGuC8" />
+*Fig. 6.0A — Crimson Loop*
+
+### SHB + SRS
+
+Spirit Helmbreaker into Spirit Release Slash has 420 MV and 7.4 element modifier over six seconds—about 70 MV and 1.23 element modifier per second. It has more burst damage than the Crimson Loop during those six seconds. Once the time required to return from White to Red is included, the Crimson Loop wins over extended DPS windows.
+
+Useful cases include:
+
+- Using Spirit Thrust’s hyper armor to ignore an attack
+- Bursting before the monster leaves the zone
+- Bursting when the monster is about to die or is near capture range
+- Spending Red Spirit before it expires when wounds are available to return to Red quickly
+
+Spirit Release Slash received an approximately 10% Raw damage buff in TU2. It still does not displace the Crimson Loop, but it is no longer niche and should be used frequently when monster openings permit.
+
+## 7. Advanced Player Tips
+
+### Focus Strike
+
+Focus Strike can instantly restore Red Gauge. Ideally, use it immediately before dropping to Yellow for minimum downtime.
+
+<YouTube id="okNlErW_K9E" />
+*Fig. 7.0A — Timed Focus Strike*
+
+### Might Pill
+
+Might Pills overwrite the buff but not the timer of Might Seeds. If you take a seed and then a pill, the seed’s effect resumes after the pill’s 20 seconds expire. This is useful at the start of a hunt for more Sneak Attack damage.
+
+### Counterstrike
+
+Countering, hyper armoring, and taking a hit with knockback proc Counterstrike. At level 3, it grants 25 Raw for 45 seconds. Long Sword can reliably proc it by:
+
+- Using ISS to hyper armor attacks with long or multiple hitboxes
+- Delaying Roundslash after Foresight Slash to hyper armor
+- Taking an attack during Spirit Thrust, Spirit Release Slash, after Spirit Charge, or during Focus Strike
+
+See the [Long Sword Hyper Armor playlist](https://www.youtube.com/playlist?list=PL_nKY8iCKBuM1zXo7N3pJZIiGOir__9O1) for examples.
+
+### Spirit Charge cancels
+
+Spirit Charge is usually only used at the start of a quest after Sneak Attack to gain a Spirit Level during the flinch. It has other uses: after a failed ISS, hold Spirit Charge and immediately use Special Sheathe to bypass part of the normal restriction. Foresight Slash can also cancel Spirit Charge. This is niche, but it enables chained counters in specific situations.
+
+<YouTube id="eSVAQfghWcM" />
+*Fig. 7.0B — ISS Spirit Charge cancel*
+
+<YouTube id="JEcOLsUhOU8" />
+*Fig. 7.0C — Foresight Slash Spirit Charge cancel*
+
+### Spirit Release Slash aiming
+
+Use Focus Mode during the sequence to keep Spirit Release Slash aligned with the intended hitzone.
+
+## 8. Player Skill Benchmarks
+
+**Inexperienced:** Players who barely know the weapon’s moveset, have little understanding of its mechanics and intricacies, and have little or no experience playing it.
+
+**Intermediate:** Players who understand the moveset, can hit about half of their counters, and can reliably clear quests in 8–15 minutes.
+
+**Advanced:** Players who can target parts at will, formulate and change their game plan, hit most counters, maintain good spatial awareness, and usually clear without carting in 6–8 minutes.
+
+**Expert:** Players with a strong understanding of the moveset, nearly perfect counters, great positioning and Red Spirit upkeep, and a general grasp of most monster movesets. They usually clear quests in 4–6 minutes.
+
+## 9. Closing Thoughts
+
+Long Sword is just Dual Blades except one sword and it’s long lmao.

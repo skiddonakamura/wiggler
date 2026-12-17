@@ -1,0 +1,21 @@
+---
+title: Monster Hunter Guides
+description: Community weapon guides, progression builds, endgame sets, and mechanics for Monster Hunter Wilds, Rise, and World.
+publication:
+  status: available
+template: splash
+layout: ../../layouts/SplashLayout.astro
+
+---
+
+import { CardGrid } from '@astrojs/starlight/components';
+import LinkCard from '../../components/LinkCard.astro';
+import WildsLogo from '../../assets/games/wilds_logo.webp';
+import RiseLogo from '../../assets/games/rise_logo.webp';
+import WorldLogo from '../../assets/games/world_logo.webp';
+
+<CardGrid stagger>
+	<LinkCard title="Monster Hunter Wilds" href="/wilds/" img={WildsLogo} priority />
+	<LinkCard title="Monster Hunter Rise: Sunbreak" href="/rise/" img={RiseLogo} />
+	<LinkCard title="Monster Hunter World: Iceborne" href="/world/" img={WorldLogo} />
+</CardGrid>

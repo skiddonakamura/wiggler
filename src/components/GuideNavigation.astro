@@ -1,0 +1,274 @@
+---
+import { getCollection } from 'astro:content';
+import { withBasePath } from '../utils/paths';
+import {
+	gameConfigs,
+	gameOverviewHrefs,
+	getGuideHref,
+	getLegacyGuideHref,
+	parseGameOverviewPath,
+	parseWeaponPagePath,
+	sectionConfigBySlug,
+	weaponConfigBySlug,
+	type GameSlug,
+	type SectionSlug,
+	type WeaponSlug,
+} from '../utils/siteConfig';
+import {
+	buildGuideAvailability,
+	getAvailableGuideHref,
+	getAvailableSections,
+	getAvailableWeapons,
+} from '../utils/guideAvailability';
+
+interface Props {
+	variant: 'sidebar' | 'tabs';
+}
+
+const { variant } = Astro.props;
+const guideRoute = parseWeaponPagePath(Astro.url.pathname);
+const overviewGame = parseGameOverviewPath(Astro.url.pathname);
+const availability = buildGuideAvailability(await getCollection('docs'));
+const currentGame = guideRoute?.game ?? overviewGame ?? gameConfigs[0].slug;
+const availableWeapons = getAvailableWeapons(availability, currentGame);
+const currentWeapon = guideRoute?.weapon ?? availableWeapons[0];
+const currentSection = guideRoute?.section ?? 'guide';
+const availableSections = currentWeapon ? getAvailableSections(availability, currentGame, currentWeapon) : [];
+const currentGameInfo = gameConfigs.find((game) => game.slug === currentGame)!;
+
+function gameHref(game: GameSlug) {
+	return guideRoute && currentWeapon
+		? getAvailableGuideHref(availability, game, currentWeapon, currentSection)
+		: gameOverviewHrefs[game];
+}
+
+function weaponHref(weapon: WeaponSlug) {
+	return getAvailableGuideHref(availability, currentGame, weapon, currentSection);
+}
+
+function sectionHref(section: SectionSlug) {
+	return currentWeapon ? getGuideHref(currentGame, currentWeapon, section) : gameOverviewHrefs[currentGame];
+}
+---
+
+{
+	variant === 'sidebar' ? (
+		<nav class="guide-navigation guide-navigation--sidebar" aria-label="Guide navigation">
+			<section class="navigation-group">
+				<p class="navigation-label">Game</p>
+				<div class="game-list" aria-label="Games">
+					{gameConfigs.map((game) => (
+						<a
+							class="game-chip"
+							href={withBasePath(gameHref(game.slug))}
+							aria-current={game.slug === currentGame ? 'page' : undefined}
+						>
+							{game.navLabel}
+						</a>
+					))}
+				</div>
+			</section>
+
+			<section class="navigation-group">
+				<p class="navigation-label">Available weapons — {availableWeapons.length}</p>
+				{availableWeapons.length > 0 ? (
+					<nav class="weapon-list" aria-label={`${currentGameInfo.label} weapons`}>
+						{availableWeapons.map((weaponSlug) => {
+							const weapon = weaponConfigBySlug[weaponSlug];
+							return (
+								<a
+									class="weapon-link"
+									href={withBasePath(weaponHref(weapon.slug))}
+									aria-current={guideRoute?.weapon === weapon.slug ? 'page' : undefined}
+								>
+									<span class="weapon-glyph" aria-hidden="true">{weapon.glyph}</span>
+									<span>{weapon.label}</span>
+								</a>
+							);
+						})}
+					</nav>
+				) : <p>These guides are being prepared.</p>}
+				<a class="legacy-library-link" href={withBasePath(getLegacyGuideHref(currentGame))}>Original guide library</a>
+			</section>
+		</nav>
+	) : availableSections.length > 0 && (
+		<nav class="guide-navigation guide-navigation--tabs" aria-label="Guide sections">
+			<div class="section-tabs">
+				{availableSections.map((sectionSlug) => {
+					const section = sectionConfigBySlug[sectionSlug];
+					return (
+						<a
+							class="section-tab"
+							href={withBasePath(sectionHref(section.slug))}
+							aria-current={section.slug === currentSection ? 'page' : undefined}
+						>
+							{section.tabLabel}
+						</a>
+					);
+				})}
+			</div>
+		</nav>
+	)
+}
+
+<style>
+	.guide-navigation {
+		--guide-navigation-border: color-mix(in srgb, var(--sl-color-gray-4), transparent 38%);
+	}
+
+	.navigation-group + .navigation-group {
+		border-top: 1px solid var(--guide-navigation-border);
+		margin-top: 1rem;
+		padding-top: 1rem;
+	}
+
+	.navigation-label {
+		color: var(--sl-color-gray-3);
+		font-family: var(--sl-font-mono);
+		font-size: var(--sl-text-xs);
+		letter-spacing: 0.1em;
+		margin: 0 0 0.55rem;
+		text-transform: uppercase;
+	}
+
+	.legacy-library-link {
+		display: inline-block;
+		font-size: var(--sl-text-sm);
+		margin-top: 1rem;
+	}
+
+	.game-list {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.4rem;
+	}
+
+	.game-chip {
+		background: var(--sl-color-gray-6);
+		border: 1px solid var(--sl-color-gray-5);
+		border-radius: 999px;
+		color: var(--sl-color-gray-2);
+		font-size: var(--sl-text-sm);
+		line-height: 1.15;
+		padding: 0.45rem 0.75rem;
+		text-decoration: none;
+		transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease;
+	}
+
+	.game-chip:hover {
+		border-color: var(--sl-color-gray-3);
+		color: var(--sl-color-white);
+	}
+
+	.game-chip[aria-current='page'] {
+		background: var(--sl-color-accent-low);
+		border-color: var(--sl-color-accent);
+		color: var(--sl-color-white);
+	}
+
+	.weapon-list {
+		display: grid;
+		gap: 0.1rem;
+	}
+
+	.weapon-link {
+		align-items: center;
+		border-radius: 0.4rem;
+		color: var(--sl-color-gray-2);
+		display: flex;
+		font-size: var(--sl-text-sm);
+		gap: 0.65rem;
+		line-height: 1.25;
+		padding: 0.5rem 0.55rem;
+		text-decoration: none;
+		transition: background-color 150ms ease, color 150ms ease;
+	}
+
+	.weapon-link:hover {
+		background: var(--sl-color-gray-6);
+		color: var(--sl-color-white);
+	}
+
+	.weapon-link[aria-current='page'] {
+		background: var(--sl-color-accent-low);
+		color: var(--sl-color-white);
+	}
+
+	.weapon-glyph {
+		align-items: center;
+		background: var(--sl-color-gray-6);
+		border-radius: 0.28rem;
+		color: var(--sl-color-gray-3);
+		display: inline-flex;
+		flex: 0 0 2.15rem;
+		font-family: var(--sl-font-mono);
+		font-size: 0.58rem;
+		height: 1.55rem;
+		justify-content: center;
+		line-height: 1;
+	}
+
+	.weapon-link[aria-current='page'] .weapon-glyph {
+		background: var(--sl-color-accent);
+		color: var(--sl-color-black);
+	}
+
+	.game-chip:focus-visible,
+	.weapon-link:focus-visible,
+	.section-tab:focus-visible {
+		outline: 2px solid var(--sl-color-accent-high);
+		outline-offset: 2px;
+	}
+
+	.guide-navigation--tabs {
+		background: var(--sl-color-bg);
+		border-bottom: 1px solid var(--guide-navigation-border);
+		margin: -0.5rem calc(-1 * var(--sl-content-pad-x, 1rem)) 1.35rem;
+		padding: 0 var(--sl-content-pad-x, 1rem);
+		position: sticky;
+		top: calc(var(--sl-nav-height) + var(--sl-mobile-toc-height));
+		z-index: var(--sl-z-index-toc);
+	}
+
+	.section-tabs {
+		display: flex;
+		overflow-x: auto;
+		scrollbar-width: none;
+	}
+
+	.section-tabs::-webkit-scrollbar {
+		display: none;
+	}
+
+	.section-tab {
+		border-bottom: 2px solid transparent;
+		color: var(--sl-color-gray-3);
+		font-size: var(--sl-text-sm);
+		line-height: 1.2;
+		padding: 0.8rem 0.85rem 0.72rem;
+		text-decoration: none;
+		white-space: nowrap;
+	}
+
+	.section-tab:hover {
+		color: var(--sl-color-white);
+	}
+
+	.section-tab[aria-current='page'] {
+		border-color: var(--sl-color-accent);
+		color: var(--sl-color-white);
+	}
+
+	@media (min-width: 50rem) {
+		.guide-navigation--tabs {
+			top: var(--sl-nav-height);
+		}
+	}
+
+	@media (prefers-reduced-motion: reduce) {
+		.game-chip,
+		.weapon-link {
+			transition: none;
+		}
+	}
+</style>
