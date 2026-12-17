@@ -8,8 +8,11 @@
     "npm": ">=9.6.5"
   },
   "scripts": {
+    "predev": "node scripts/prepare-media.mjs",
     "dev": "astro dev",
     "start": "npm run dev",
+    "media": "node scripts/prepare-media.mjs",
+    "prebuild": "node scripts/prepare-media.mjs",
     "build": "astro build",
     "preview": "astro preview",
     "check": "astro check",

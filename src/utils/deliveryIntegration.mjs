@@ -1,5 +1,5 @@
 import { execFileSync } from 'node:child_process';
-import { readFile, readdir, mkdir, writeFile } from 'node:fs/promises';
+import { readFile, readdir, mkdir, writeFile, rm } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -128,7 +128,17 @@ export default function deliveryIntegration() {
 					await writeFile(destination, bytes);
 				}
 
-				logger.info(`Preserved ${files.length} archive files and ${redirects} legacy routes.`);
+				const manifest = JSON.parse(await readFile(path.join(root, '.cache/guide-media.json'), 'utf8'));
+				const html = (await Promise.all((await walk(out)).filter((file) => file.endsWith('.html')).map((file) => readFile(file, 'utf8')))).join('\n');
+				let removedBytes = 0;
+				for (const [url, asset] of Object.entries(manifest.images)) {
+					// Keep source animations in the repository, but do not ship unused 20 MB copies.
+					if (asset.kind === 'video' && !html.includes(url)) {
+						await rm(path.join(out, url.slice(1)), { force: true });
+						removedBytes += asset.originalBytes;
+					}
+				}
+				logger.info(`Preserved ${files.length} archive files and ${redirects} legacy routes; omitted ${(removedBytes / 1e6).toFixed(1)} MB of replaced animations.`);
 			},
 		},
 	};

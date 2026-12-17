@@ -112,7 +112,7 @@ export async function auditBuild({ directory = 'dist', site = defaultSite } = {}
       }
     }
 
-    for (const { tag, attrs } of document.elements) {
+    for (const { tag, attrs, inMain } of document.elements) {
       if (tag === 'a') checkUrl(attrs.href, 'link', true);
       if (['img', 'script', 'iframe', 'video', 'audio', 'source', 'track'].includes(tag)) checkUrl(attrs.src, 'asset');
       if (tag === 'video') checkUrl(attrs.poster, 'video poster');
@@ -120,7 +120,14 @@ export async function auditBuild({ directory = 'dist', site = defaultSite } = {}
       if ((tag === 'img' || tag === 'source') && attrs.srcset && !attrs.srcset.startsWith('data:')) {
         for (const candidate of attrs.srcset.split(',')) checkUrl(candidate.trim().split(/\s+/)[0], 'srcset asset');
       }
-
+      const guideMedia = inMain && /\/weapons\//.test(current.pathname) && !document.legacy && !document.redirect;
+      if (guideMedia && (tag === 'img' || tag === 'video') && !attrs.class?.split(/\s+/).includes('control-icon')) {
+        if (!(Number(attrs.width) > 0 && Number(attrs.height) > 0)) report(file, document, `${tag} needs intrinsic width and height: ${attrs.src ?? attrs.poster}`);
+        if (tag === 'img' && attrs.loading !== 'lazy' && attrs.fetchpriority !== 'high') report(file, document, `guide image is not lazy loaded: ${attrs.src}`);
+        if (tag === 'video' && (!('controls' in attrs) || attrs.preload !== 'none' || !attrs.poster || 'autoplay' in attrs)) {
+          report(file, document, 'guide video needs controls, preload="none", a poster, and no autoplay');
+        }
+      }
     }
   }
   return { errors: [...new Set(errors)], legacyWarnings: [...new Set(legacyWarnings)], pages: documents.size, legacyPages, redirects };
