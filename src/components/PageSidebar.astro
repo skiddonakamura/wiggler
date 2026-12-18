@@ -1,0 +1,34 @@
+---
+// Keeps Starlight's right sidebar ("On this page") and adds quick links to the
+// latest game's Endgame Sets underneath it. Only published guides are listed.
+import { getCollection } from 'astro:content';
+import Default from '@astrojs/starlight/components/PageSidebar.astro';
+import { buildGuideAvailability, getAvailableSections, getAvailableWeapons } from '../utils/guideAvailability';
+import { withBasePath } from '../utils/paths';
+import { getGuideHref, latestGame, weaponConfigBySlug } from '../utils/siteConfig';
+
+const availability = buildGuideAvailability(await getCollection('docs'));
+const weapons = getAvailableWeapons(availability, latestGame.slug)
+	.filter((weapon) => getAvailableSections(availability, latestGame.slug, weapon).includes('endgame'))
+	.map((weapon) => ({ ...weaponConfigBySlug[weapon], href: getGuideHref(latestGame.slug, weapon, 'endgame') }));
+const { pathname } = Astro.url;
+---
+
+<Default><slot /></Default>
+
+{weapons.length > 0 && (
+	<nav class="latest-endgame" aria-label="Latest endgame sets">
+		<p class="group">Latest endgame sets</p>
+		<p class="game">{latestGame.label}</p>
+		<ul>
+			{weapons.map((weapon) => (
+				<li>
+					<a href={weapon.href} aria-current={pathname === weapon.href ? 'page' : undefined}>
+						<img class="weapon-icon" src={withBasePath(`/weapon-icons/${weapon.slug}.webp`)} alt="" width="24" height="24" />
+						<span>{weapon.label}</span>
+					</a>
+				</li>
+			))}
+		</ul>
+	</nav>
+)}
