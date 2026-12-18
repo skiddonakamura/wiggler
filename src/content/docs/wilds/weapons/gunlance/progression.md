@@ -18,13 +18,21 @@ For any questions, comments, and general feedback: contact @tokendoor at [Monste
 
 ## 1. When to Use Progression Builds
 
+<div class="source-indent">
+
 Whether you are new to Wilds, new to Gunlance, or new to Monster Hunter or already have experience and simply wish to pick up a new weapon, feel stuck or behind in progression, or want to learn some Gunlance tips, this brief guide serves to transition you from the beginning of low rank to endgame as effectively and smoothly as possible.
 
 This is not a mandatory step-by-step walkthrough, merely build recommendations, so do not feel pressured to farm every set along the way. Feel free to make adjustments and setbuild as you see fit.
 
+</div>
+
 ### 1.1 &#42;Disclaimer&#42;
 
+<div class="source-indent">
+
 Progression builds will <strong>not</strong> take into account RNG decorations or Talismans until entering late Post-Game Progression and are designed to be utilized with as little reliance on RNG farming as possible. However, feel free to deviate from the builds as you see fit with whatever decorations you wish should they drop.
+
+</div>
 
 <em>&#42;Potentially minor story spoilers&#42; </em><del>if you care</del>
 
@@ -74,7 +82,11 @@ Finally, time for another major upgrade to the base set. After hunting Guardian 
 
 ## 3. Early Post-Game Progression
 
+<div class="source-indent">
+
 Congratulations Hunter! You’ve made it to High Rank. From here on out, builds are updated at certain hunter rank checkpoints rather than story chapters. Builds will still be designed <em>without</em> RNG decorations or talismans in mind, but feel free to slot whatever decorations you want at your convenience.
+
+</div>
 
 ### 3.1 HR 9
 
@@ -98,13 +110,21 @@ With the conclusion of Base Game story content, you gain access to tempered tick
 
 ## 4. Late Post-Game Progression
 
+<div class="source-indent">
+
 At this point in progression, you should have a sizable number of decorations to supplement your build and Artian materials to create element matching Gunlances for a variety of matchups to help you challenge the more difficult Title Update monsters. Subsequent builds will incorporate recommended RNG decorations, though if you do not have them then fill to the extent possible or make adjustments as you see fit.
 
+</div>
+
 ### 4.1 HR 51
+
+<div class="source-indent">
 
 With the introduction of Title Updates 1 and 2, High Rank Zoh Shia, Arch-Tempered Rey Dau, and Arch-Tempered Uth Duna are the first set of endgame Title Update monsters to unlock, bringing with them significantly more skill and slot efficient armor pieces and useful bonuses.
 
 While Gunlance typically does not favor building for affinity (shells/wyrmstake explosions do not crit), AT Rey pieces are simply too efficient that slightly shifting focus to make use of wyrmstake tick criticals in addition to stacking raw puts it ahead of Odogaron set. More important, however, is that combining AT Rey and AT Duna pieces provides the group bonus <strong>Lord’s Soul</strong> granting a 5% increase to base raw attack in exchange for -5% defense in addition to cart protection from a single attack when above a certain health threshold. The attack and defense bonuses flip upon the group skill triggering.
+
+</div>
 
 Zoh-Rey-Duna carries with it Agitator 5, Burst 3, and Earplugs 2 (drop one point of Burst for EP3 in strong roar matchups). Additionally, it includes <strong>Lord’s Soul</strong> with 2p Rey and 2p Zoh set bonuses as extra. Argenesis is crafted from Artian materials (do not bother with lower than rarity 8 Artians) and possess the best weapon deco slots and stats after reinforcements in the game putting them above craftable Gunlances. (see [here](https://docs.google.com/document/d/1vAn8fTDPXB4OZg6GEKXOuDjB22NCiCMhx70OMauzX70/edit#heading=h.pcixhwdez6ap) for more info on Artians).
 

@@ -9,15 +9,19 @@ publication:
 
 ## 1. When to Use Progression Builds
 
+<div class="source-indent">
+
 This progression Guide is aimed at players who are new to the franchise, feel overwhelmed by all the options and choices the game offers, and those who are just looking for a refresher or need some pointers for what to look out for during progression.
 
 The Sets themselves aim to support you, from the start of the game all the way until the Endgame. From there, you should be in a great spot to follow the Endgame sets, available on the [endgame page](/wilds/weapons/hammer/endgame/).
 
 Do note that the entirety of this guide consists mainly of Spoilers! Proceed at your own digression.
 
+</div>
+
 ## 2. Story Progression Guide
 
-#### Chapter 1
+### Chapter 1
 
 Monster Hunter Wilds Progression has an extremely railroaded Low Rank Story, that consists of a total of 20 hunts. Most of the sets don’t really do a whole lot of anything, usually providing, at best, a higher defense stat.
 
@@ -31,7 +35,7 @@ Once you unlock the Doshaguma hunt, its set becomes available. The 4 Piece Set b
 
 This should easily bring you into Chapter 2.
 
-#### Chapter 2
+### Chapter 2
 
 After the Rey hunt in early chapter 2, Hope Hammer 3 becomes craftable as an upgrade. 2 hunts later, Hirabami is unlocked. As previously noted, the main purpose of this set is having more than 5 defense.
 
@@ -39,7 +43,7 @@ After the Rey hunt in early chapter 2, Hope Hammer 3 becomes craftable as an upg
 
 Fig. 2.2A - Chapter 2 Prog Set
 
-#### Chapter 3
+### Chapter 3
 
 The second hunt in Chapter 3, and we finally unlock a set with actual skills on it.
 
@@ -55,7 +59,7 @@ Fig. 2.3A - Final LR Set
 
 ## 3. Early Post-Game Progression Guide
 
-#### Chapter 4:
+### Chapter 4:
 
 After the Junky chicken hunt, we leave the railroad and finally get to do our thing. Of the monsters that now unlock, the biggest ones are the two Raths.
 
@@ -73,7 +77,7 @@ After doing them, you should be well on your way to Hunter Rank 40, which is the
 
 ## 4. Late Post-Game Progression Guide
 
-#### HR30+:
+### HR30+:
 
 This set is basically 1 piece off the Meta set. This can and wil take you through all content with ease and all of the pieces here made are GOOD and used in numerous sets so dont fear about grinding them.
 

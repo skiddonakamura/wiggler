@@ -15,17 +15,27 @@ publication:
 
 That’s how we make the dough.
 
+<div class="source-indent">
+
 Wilds Hunting Horn has brought a huge number of mechanical changes to the hunting horn (as usual). It’s probably the most satisfying iteration of the horn to play that we’ve had in a very, very long time, combining the mathematical complexity of Sunbreak’s iteration with even more depth than the World version of the weapon. Wilds Hunting Horn repurposed previous bubble-type songs from World/Iceborne and turned them into a fully fledged mechanic by way of making Echo Bubbles - an idea borrowed from Sunbreak’s Bead of Resonance, though it was implemented quite differently mathematically.  **We’re also the only weapon to truly make use of the weapon swap mechanic by way of buff swapping or “backup horning”** - using a horn that has a different set of buffs to augment your main horn without incurring the weapon swap penalty.
 
 While there is some doom and gloom for the future to be had as is the usual case with Hunting Horns (in this case, our sharpness/elemental scaling is much like Gunlance in older games and won’t scale well into Master Rank), at this point in time Horn is experiencing something of a renaissance. It benefits from an interesting elemental meta, an interesting raw selection with two compelling choices, many equally strong armor sets revolving around one core, and some of the highest status application in the entire game.
 
 Compared to any previous iteration, it’s safe to say that Horn is finally in a place where its damage output is in line with its complexity. We’ve experienced an astonishing improvement over the past four Title Updates. We even have a comprehensible core combo loop now! While the neutral kit and Performance Beat need a lot more love to be viable, there’s no doubt in my mind that this will be considered one of the most fun weapons in the Wilds roster and the strongest version of the Hunting Horn to exist to date.
 
+</div>
+
 **What’s New in TU4.5?**
+
+<div class="source-indent">
 
 AT Arkveld didn’t really successfully move the needle for us, which is perfectly fine. The fact that we had such a crazy step up in damage with Udra, Gog, and the Challenger Charm III from AT Jin meant we were due for a little bit of a boring patch. Unfortunately that boring patch just so happens to be the big finale of Wilds until the expansion, which will probably be sometime late this year or early next year.
 
+</div>
+
 So. We have sidegrades. And we have a LOT of them.
+
+<div class="source-indent">
 
 Too many for me to make actual sets for, in fact, and I’ve had to do more number crunching than ever before thanks to a combination of Echo Waves magnetizing to bad WEX hitzones on occasion, Convert Element and Flayer being complicated, and trying to figure out just how much comfort is too little comfort. In the end, I’ve settled on recommending two sets for each style: One with lots of 1-slots that will keep players comfortable, and one with 2-piece AT Arkveld that takes away every crutch you can think of and forces you to play well in exchange for a conditional 2% DPS increase and never needing a potion again. The less you tend to think about your set, the less likely it is you’ll squeeze out that last 2% - and that’s fine, that only amounts to a swing or two.
 
@@ -38,6 +48,8 @@ This is actually a very healthy armor sandbox, despite it all feeling a little s
 The ONLY exception to the above is Dragon Artian. Convert Element 3 grants +18 Dragon element against any monster that deals elemental damage, which means that the 4 Gog set (which already hit element cap on swings) won’t really benefit outside of Echo Waves, but the 4 Odo set gets better by leaps and bounds. It won’t tilt any matchups towards Dragon with that alone, but it’s a respectable boost against some of the most dangerous matchups in the game, including Gogmazios, Zoh Shia, and AT Arkveld itself.
 
 So now we’re in the waiting room for the expansion. It will probably be a year. I’ll be taking a breather from heavy theorycrafting work so I’m refreshed and ready whenever it drops. It’s been quite the Wild[s] ride and I’m grateful you all tolerated my ramblings. Don’t worry, I’m not quitting Monster Hunter - far from it! I might even start a YouTube channel for theorycrafting and Horn related content - I’ll link it here if I do. Be nice to each other in the meantime, and happy hunting!
+
+</div>
 
 - Upgreid
 
@@ -416,7 +428,11 @@ Original Text:
 
 Title Update 1 has freed us from the grasp of the Artian horn somewhat and brought a little variety and additional mathematical spice to Water and Raw sets. Both are healing horns, which should also help healing bubble enthusiasts as they should have a much, MUCH stronger alternative available in Zoh Shia. Thankfully, both look and sound great! The TU brings with it a little bit of armor variety as well. While the Zoh Shia set bonus is slightly disappointing, the horn has been anything but. Despite using the objectively inferior Echo Wave Blunt, its unique skill Whiteflame Torrent allows it to stand alongside the best in raw matchups. Mizutsune brings a strong and craftable contender with a unique interaction between its armor and weapons, and is our first ever set to reach 100% affinity with no issue.
 
+<div class="source-indent">
+
 The base game Gore Magala set meta is as strong and healthy as ever, and is projected to get some very minor improvements once AT Rey Dau drops.
+
+</div>
 
 ### 7.2 TU 1.5 - AT Rey Dau
 
@@ -426,9 +442,13 @@ After a short era of variety, everything goes back to cookie cutter.
 
 Original Text:
 
+<div class="source-indent">
+
 ….AAAAND AT Rey Dau absolutely killed it. A marginal damage improvement with additional comfort in the form of Guts paired with a re-assessment of Agitator’s uptime on several monsters prompted a shift in the meta. Water returns to the Artian hellscape (I’m so sorry) and everything transitions fully to the GoRey template. The new Lord’s Soul group skill from AT monsters gives 5% raw that is largely responsible for this change. If Guts is procced, you will lose the 5% bonus, but the time saved by not carting is already well worth it. Pair with Moxie for an additional “get out of jail” card - you won’t lose Guts the first time you almost cart! Every set is now hitting 75% affinity regularly and hits 100% affinity for about half the hunt. Not bad.
 
 This set unfortunately comes with Evade Extender, which will mess up our positioning.  **Don’t expect to get used to it as we’ll be dropping the arms as soon as a reasonable alternative is available from another AT Apex monster.** Here’s to hoping we get good AT armor to replace it soon or we’ll be getting used to janky long rolls.
+
+</div>
 
 ### 7.3 TU 2 - Lagiacrus & Seregios
 
@@ -440,6 +460,8 @@ Armor variety finally arrives, although it revolves around Lord’s Soul.
 
 Original Text:
 
+<div class="source-indent">
+
 Mechanically, TU2 didn’t bring much to the Hunting Horn other than consistency changes, an increased focus on the Focus Strike mechanic (it’s *very* strong now), and a LOT of armor flexibility, which I’ll elaborate on in the guide. However, the impact of the Street Fighter collab update (I’ll just call it TU 1.5) is still being felt - raw has an increased emphasis now, and there is zero reason to ever play more than one Echo Wave in a row now because Encore and Performance got enormous buffs. Echo Bubble placement got buffed by a whopping 50%, and Focus Strike’s individual hits during the minigame, the final strike, and the number of inputs you can make all got massive buffs as well. In TU2, you can even put down an Echo Bubble if you get the timing right, and it won’t consume your charges (a free 45 motion value)! It’s now a serious contender for the highest damage output available to Horn. If you see a wound, take it!
 
 Seregios brings a novelty playstyle armor set (they can’t all be winners), and this is easily one of the best Crit Draw sets I’ve ever seen. Take a look at the Forbidden Tome of Crit Draw if you want more details on that! Sadly it doesn’t leave enough room for Affinity skills and so it can’t keep up with regular Horn playstyle sets. The horn itself is covered in some smelly garbage for some reason. Sure, it gets access to purple sharpness, but it’s on a weapon that doesn’t care much for sharpness to begin with, and to add insult to injury that purple sharpness requires a dodge and only grants 6 hits. I’d rather take Attack Up (L) and sharpness restoration, but alas, it doesn’t have those either. It’s a cool layered horn, though. To the bin it goes.
@@ -448,11 +470,15 @@ Lagiacrus, the star of this TU, has a much better showing overall. In terms of a
 
 What’s next? AT Uth Duna, of course! Some of the pieces are pretty terrible, but others are going to shake things up in a fun way for us. While there will be one meta core for a while, it’ll come in many flavors to keep us interested over the long wait for Title Update 3 with the announced buffs. This is a good thing, since it means you can tune the set to suit your own needs and preferences. The downside is that I won’t be able to list them all (though I’ll try and point out the most interesting variants). See you with updated sets in a couple weeks!
 
+</div>
+
 ### 7.4 TU 2.5- AT Uth Duna
 
 Uth Duna doesn’t do much, but the buffs sure do!
 
 Original Text:
+
+<div class="source-indent">
 
 The long-awaited buffs have arrived, and while I personally found them to be slightly off the mark (I would have liked to see buffs to swings, Performance Beat, and Echo Wave scaling for better move variety), the implications of the changes they **did** make for the weapon as a whole are nothing short of staggering. Horn has finally been given a counter with hyper armor in the form of a buff to Wild’s lackluster hilt stab, immediately taking the move from zero to hero. Hilt stab can now be triggered out of a roll, Encore, or Special Performance. For the latter two options, it allows us to stay in place rather than forcing us to roll to cancel the long animations. That means more Max Might uptime, the ability to use Counterstrike, and the ability to queue certain songs faster than ever before. Both Hilt Stab and Echo Bubble placing can chop **up to 70 frames** off of the recovery of Resounding Melody, and 45 frames off of Encore’s recovery. That’s 1.17 seconds and .75 seconds respectively, which is a pretty huge chunk of time in a combo to sit there doing no damage. Hilt Stab takes about 65 frames, so it is **always faster to interrupt Resounding Melody with a Hilt Stab** rather than letting the animation finish. Our Echo Wave spam capabilities have become so fast that we actually have to worry about running out of bubble charges. Hunting Horn actually having a burst damage combo… what a time to be alive. Focus Strike got consistency changes so it no longer misses that final attack all the time (finally)! It’s still our best option and lets our bubble charges refresh so we can keep the damage loop going, so use it when you can.
 
@@ -463,6 +489,8 @@ Random talismans are here, and for the most part from the scale of “Was that a
 The advent of a counter also means that Counterstrike and Latent Power sets are no longer restricted to the realm of Offset horning. Those who are skilled enough to bait Hilt Stab counters from monsters by placing bubbles or performing (or, if you’re like me, those *unskilled* enough to reliably eat shit without carting) will enjoy a second armor set to explore. LP/CS sets will require RNG talismans to set up for now, unlike Agi/Wex sets.
 
 Thanks to Bubbly Dance buffs, Mizu is now markedly less bad with the requirement to use four armor pieces removed. While it isn’t a meta option, it’s not as far behind as it once was. The same can be said for Ebony Odogaron’s Burst Boost - still not the best option on the table because the pieces suck, but no longer terrible (the set bonus in isolation is actually pretty competitive with Guts). There might be some meat on those bones in TU3 when AT Nu Udra brings the possibility of a Guts set with Burst and Counterstrike pieces built in.
+
+</div>
 
 ### 7.5 TU 3.0 - Omega Planetes
 
@@ -475,11 +503,15 @@ A wave of hazard / Come ride heroes ride
 
 Full Text:
 
+<div class="source-indent">
+
 **Not much.** Omega Planetes didn’t make much of a dent in the Horn meta, but AT Nu Udra’s armor will shift our primary build paradigm to pure raw stacking. We’re shifting to raw stacking because so much of our current core damage loop can’t crit at all, so if Capcom ever decides to buff the part of the moveset that *is* allowed to crit, we’ll shift back to crit sets.
 
 The Omega pieces are very efficient, so there are some sets that are roughly on par with the current meta sets and do ever so slightly better in multiplayer if they can reliably activate Omega Resonance. These sets will only be an improvement after AT Nu Udra drops anyway.
 
 QuA, a well-known Japanese runner I highly recommend watching, has already adopted an Odo/AT setup similar to the one we’ll be shifting to, but I am holding off on that until AT Nu Udra to minimize the amount of times I’ll have to update the meta document in the coming days. You may find small updates taking place to this guide to alter progression for a smoother transition to Odo/AT raw stacking in the meantime and as the calculator is updated to better account for certain skills. Please look forward to that over the next few weeks!
+
+</div>
 
 ### 7.6 TU 3.5 - AT Nu Udra
 
@@ -491,6 +523,8 @@ Bottom text
 
 Full Text:
 
+<div class="source-indent">
+
 In this half of the TU we finally take the long-theorized leap and jump into raw stacking. Since a good portion of our moves don’t crit, there’s a lot of incentive to just go all-in on raw. Raw-centric sets tend to have far fewer activation conditions or have a lot of activation conditions that go hand in hand with one another. They’re up more reliably than Latent Power and just about as strong as Weakness Exploit for us. Since consistency is key to hunt speed, it goes to reason that raw stacking would make our hunts reliably faster even if they were even on paper - sometimes you get stuck with LP activating just before a monster leaves the area.
 
 However, we never had any truly efficient pieces for raw that allowed us to give it a go without sacrificing some core skills, and any set bonus that wasn’t Guts and provided raw was  had bad efficiency, terrible raw bonuses or restrictive conditions, and low defense to boot. Thanks to our tentacled friend, we no longer need to make compromises. With two points of Counterstrike and 2 flexible 3-slots, the AT Nu Udra chest has a firm, suckered grip on the Wilds meta at the moment. The economy on it is a sight to behold and it manages to find its way onto our meta set as well as optimal setups for LP/CS and Wex/Agi (which have all been cut because they’re less reliable, less comfortable, and are weaker).
@@ -498,6 +532,8 @@ However, we never had any truly efficient pieces for raw that allowed us to give
 It’s even powerful enough to bring some weird pieces up. Odogaron set and Omega set both have pretty significant drawbacks (bad defense and bad economy on Odo and a multiplayer-only set bonus on Omega) and yet both find themselves in the meta set due to how absurd the chest piece is.
 
 AT Nu Udra’s chest is so ridiculously efficient that I’m frankly scared of what AT Jin may bring to the table in TU4. Agitator and Weakness Exploit are the primary skills on Jin armor, so our odds look good. Fingers crossed we get something truly icy spicy.
+
+</div>
 
 ### 7.7 TU 4.0 - Gogmazios & AT Jin Dahaad
 
@@ -507,12 +543,16 @@ AT Jin was *not* ready for the gift exchange.
 
 Full Text:
 
+<div class="source-indent">
+
 Well, that was unexpected. Sit down and get comfortable, it’s going to be a long TU summary.<br>
 All the changes amount to a **13% damage increase** over Title Update 3 on Artians alone, which were already well ahead of many of the craftable horns. If you look at the vast majority of craftable horns, that damage increase skyrockets to well over 20% all due to the efficiency of the Artian Element songlist at pumping out damage. The skill bloat has ballooned to ludicrous levels not seen in the series’s history outside late-game Sunbreak and Frontier, and frankly, we’re running out of raw to stack.
 
 Of course, we should blame Gog. Gogmazios bonus is so strong on horn that **just the 2 piece** in conjunction with Burst and Element Boost decos is enough element to hit the freshly-raised element cap on regular swings when Agitator is active. As if that weren’t enough, it grants access to multiple set bonuses (including two extremely key raw stacking bonuses) on the armor. This opens up build avenues with up to 4 unique set bonuses to play around with on top of Lord’s Soul.
 
 Oh, you thought that was strong? Even that pales in comparison to Gogma Artians (or Gogmartians). **There is zero contest - it’s all Gog now**. For comparison to something we know, a Gogmartian is like taking the TU3-dominating  **G. Resounding Galahad**, then giving it:
+
+</div>
 
 - Elemental waves,
 
@@ -528,11 +568,15 @@ Oh, you thought that was strong? Even that pales in comparison to Gogma Artians 
 
 So maybe (just maybe) they’re a little broken. But now that the meta’s opened up with so many armor choices, which ones are the best things to take?
 
+<div class="source-indent">
+
 Let’s start with raw, since it’s the simplest to understand. Raw has fallen from grace significantly in this TU, going from an eye-watering 10 matchups to 2 matchups where it’s the dominant option and 5 matchups where it’s a viable alternative to element (but still generally loses). Raw Artian is an Offset horn, which normally would be a disadvantage, but this translates to additional raw thanks to using 4-piece Doshaguma’s Might. It’s an incredible 25 base raw value whenever you successfully trigger an Offset and lasts for 3 minutes (refreshable), meaning that an average player basically only needs to nail a counter 2-4 times per hunt to maintain 100% uptime. You don’t even need to land it! Easy peasy.
 
 Status is as irrelevant to endgame as ever, and it utilizes the same set as raw. It’s very fun on lower-tier monsters that don’t have ultra high status resistances.
 
 Now for the really interesting stuff. For elemental hunting horn, Gogmartians lead to three distinct options. All of these options are within 1-4% of each other, which amounts to a couple swings or a bubble drop in either direction. For those wondering, OmeGuts is dead since these other set skills are just more reliable overall and can stack with Gogma armor.
+
+</div>
 
 The first is old and familiar by now - **Raw Stacking**. This set uses Odo’s 18-raw bonus to full effect, amassing over 370 raw with most skills active. It hits like a truck and has the least impact on playstyle, requiring you to do literally nothing at all.
 

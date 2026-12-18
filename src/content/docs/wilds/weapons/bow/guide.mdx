@@ -8,6 +8,7 @@ publication:
 ---
 import ControlSchemeSwitcher from '@components/ControlSchemeSwitcher.astro';
 import ControlDisplay from '@components/ControlDisplay.astro';
+import BowCombo from '@components/BowCombo.astro';
 import ControlCombo from '@components/ControlCombo.astro';
 
 > [Source](https://mhwildsbow.com/) · Tidus69 · TU4.5
@@ -104,9 +105,10 @@ If you dodge through an attack, your counter frames <strong>nullify the attack c
 
 The amount of stamina and Trick Arrow gauge you get back depends on your <strong>dodge timing</strong>. By default, the counter window lasts <strong>14 frames</strong>.
 
-Perfect counter Counter
-
-Frames 1–7 Frames 8–14
+<div class="bow-counter">
+<span><strong>Perfect counter</strong> Frames 1–7</span>
+<span><strong>Counter</strong> Frames 8–14</span>
+</div>
 
 For more information about Discerning Dodge evade frames, [click here](https://mhwildsbow.com/#stamina).
 
@@ -244,85 +246,155 @@ It was briefly relevant at launch, but got nerfed and is now <strong>never used<
 
 <strong>Note:</strong> Focus Strike looks like a Dragon Piercer, but it's a separate attack and doesn't inherit its properties.
 
-## Reading the combo comparisons
-
-Each pair lists Close Range / Power first and Pierce second. [Open the interactive combo helper](https://mhwildsbow.com/#combos).
-
 ## Advanced Combos
 
 If you want a quick video overview of combo optimization, watch this video: [Bow combo optimization](https://www.youtube.com/watch?v=LWDhcFlNvTs&t=174s)
 
-Below are the most commonly used combos. For each one, the table shows its duration, total motion value (MV) and elemental motion value (eMV), and the resulting <strong>MV/s</strong> and <strong>eMV/s</strong>. A motion value is the base strength of an attack, before any outside factors.
+Below are the most commonly used combos. For each one, the comparison shows its duration, total motion value (MV) and elemental motion value (eMV), and the resulting <strong>MV/s</strong> and <strong>eMV/s</strong>. A motion value is the base strength of an attack, before any outside factors.
 
 The best combo choices are the <strong>same for every coating</strong>. Two things to keep in mind: <strong>Close Range</strong> and <strong>Power</strong> Coatings add a <strong>raw modifier</strong> that isn’t included in these numbers, and with <strong>Pierce</strong>, Thousand Dragons combos deal <strong>much more elemental damage</strong>.
 
-<b>CS</b> Charged Shot <b>PS</b> Power Shot <b>PV</b> Power Volley <b>TD</b> Thousand Dragons
+<div class="bow-comparisons">
+<div class="bow-legend" id="reading-the-combo-comparisons">
+<span><b class="bow-step">CS</b> Charged Shot</span>
+<span><b class="bow-step">PS</b> Power Shot</span>
+<span><b class="bow-step">PV</b> Power Volley</span>
+<span><b class="bow-step finisher">TD</b> Thousand Dragons</span>
+</div>
 
-Ramp up combo
+[Open the interactive combo helper](https://mhwildsbow.com/#combos)
+
+Select a combo to see the demonstration and notes.
+
+<fieldset class="bow-switch">
+<legend>Coating type</legend>
+<label><input type="radio" name="bow-coating" value="close" checked /> Close Range / Power</label>
+<label><input type="radio" name="bow-coating" value="pierce" /> Pierce</label>
+</fieldset>
+
+<section class="bow-card">
+
+### Ramp up combo
 
 The best way to ramp up is a [Discerning Dodge](https://mhwildsbow.com/#basics/discerning-dodge) that counters an attack (see [Bow Basics](https://mhwildsbow.com/#basics)). When that isn’t an option, you have to <strong>ramp up manually</strong>: that’s what these combos are for.
 
-3.72s · Reload → CS1 → CS2 → PS3 → PV3 · MV/s 50.9 / 79.5 · eMV/s 3.2 / 3.1 · MV 189.5 / 295.7 · eMV 11.8 / 11.7 · Stamina 6.6/s · Coatings 1.1/s
+<BowCombo seconds={3.72} steps={['Reload', 'CS1', 'CS2', 'PS3', 'PV3']}
+  close={{mvRate: 50.9, elementRate: 3.2, mv: 189.5, element: 11.8}}
+  pierce={{mvRate: 79.5, elementRate: 3.1, mv: 295.7, element: 11.7}}
+  stamina={6.6} coatings={1.1}>
 
 <video class="guide-video" width="1280" height="720" controls playsinline preload="none" src="/wilds/bow/images/bow-ramp_cs1_cs2.mp4" poster="/wilds/bow/images/bow-ramp_cs1_cs2_poster.jpg" aria-label="Reload &gt; CS1 &gt; CS2 &gt; PS3 &gt; PV3 clip"></video>
 
 The most basic ramp-up combo. It’s <strong>flexible</strong>: you can move during the first 2 shots.
 
-3.75s · Reload → CS1 → Dash → CS2 → PS3 → PV3 · MV/s 50.5 / 78.9 · eMV/s 3.1 / 3.1 · MV 189.5 / 295.7 · eMV 11.8 / 11.7 · Stamina 11.1/s · Coatings 1.1/s
+</BowCombo>
+
+<BowCombo seconds={3.75} steps={['Reload', 'CS1', 'Dash', 'CS2', 'PS3', 'PV3']}
+  close={{mvRate: 50.5, elementRate: 3.1, mv: 189.5, element: 11.8}}
+  pierce={{mvRate: 78.9, elementRate: 3.1, mv: 295.7, element: 11.7}}
+  stamina={11.1} coatings={1.1}>
 
 <video class="guide-video" width="1280" height="720" controls playsinline preload="none" src="/wilds/bow/images/bow-ramp_cs1_dash.mp4" poster="/wilds/bow/images/bow-ramp_cs1_dash_poster.jpg" aria-label="Reload &gt; CS1 &gt; Dash &gt; CS2 &gt; PS3 &gt; PV3 clip"></video>
 
 This variation lets you <strong>reposition</strong> better, but consumes more <strong>stamina</strong>.
 
-3.48s · Reload → CS2 → PS3 → PV3 · MV/s 51.6 / 81.2 · eMV/s 3.3 / 3.2 · MV 179.5 / 282.5 · eMV 11.4 / 11.2 · Stamina 6.7/s · Coatings 0.9/s
+</BowCombo>
+
+<BowCombo seconds={3.48} steps={['Reload', 'CS2', 'PS3', 'PV3']}
+  close={{mvRate: 51.6, elementRate: 3.3, mv: 179.5, element: 11.4}}
+  pierce={{mvRate: 81.2, elementRate: 3.2, mv: 282.5, element: 11.2}}
+  stamina={6.7} coatings={0.9}>
 
 <video class="guide-video" width="1280" height="720" controls playsinline preload="none" src="/wilds/bow/images/bow-ramp_cs2.mp4" poster="/wilds/bow/images/bow-ramp_cs2_poster.jpg" aria-label="Reload &gt; CS2 &gt; PS3 &gt; PV3 clip"></video>
 
 The <strong>fastest</strong> ramp-up combo. Holding your charge while standing still charges faster, so you can skip the first shot and open with a Charged Shot 2. The catch: you have to <strong>stay stationary</strong>, so you can’t reposition during it.
 
-Dash dance combos
+</BowCombo>
+
+</section>
+
+<section class="bow-card">
+
+### Dash dance combos
 
 The [dash dance](https://mhwildsbow.com/#basics/max-charge) is the Bow’s <strong>bread and butter</strong> combo. It’s also very <strong>flexible</strong>: depending on the opening, you can adjust it to fit the window better.
 
-3.27s · Dash → CS3 → PS3 → PV3 (Dash Dance) · MV/s 59.2 / 94.6 · eMV/s 4.0 / 3.9 · MV 193.5 / 308.9 · eMV 13.0 / 12.9 · Stamina 14.6/s · Coatings 0.9/s
+<BowCombo seconds={3.27} steps={['Dash', 'CS3', 'PS3', 'PV3']}
+  close={{mvRate: 59.2, elementRate: 4.0, mv: 193.5, element: 13.0}}
+  pierce={{mvRate: 94.6, elementRate: 3.9, mv: 308.9, element: 12.9}}
+  stamina={14.6} coatings={0.9}>
 
 <video class="guide-video" width="1280" height="720" controls playsinline preload="none" src="/wilds/bow/images/bow-dd_full.mp4" poster="/wilds/bow/images/bow-dd_full_poster.jpg" aria-label="Dash &gt; CS3 &gt; PS3 &gt; PV3 &gt; *Dash Dance clip"></video>
 
 The Bow’s most <strong>classic DPS combo</strong>. Apart from the Thousand Dragons combos, it’s one of the highest DPS combos available, and it’s highly flexible.
 
-3.03s · Dash → PS3 → PV3 · MV/s 51.9 / 82.3 · eMV/s 3.3 / 3.1 · MV 157.5 / 249.5 · eMV 10.0 / 9.5 · Stamina 13.7/s · Coatings 0.7/s
+</BowCombo>
+
+<BowCombo seconds={3.03} steps={['Dash', 'PS3', 'PV3']}
+  close={{mvRate: 51.9, elementRate: 3.3, mv: 157.5, element: 10.0}}
+  pierce={{mvRate: 82.3, elementRate: 3.1, mv: 249.5, element: 9.5}}
+  stamina={13.7} coatings={0.7}>
 
 <video class="guide-video" width="1280" height="720" controls playsinline preload="none" src="/wilds/bow/images/bow-dd_ps_pv.mp4" poster="/wilds/bow/images/bow-dd_ps_pv_poster.jpg" aria-label="Dash &gt; PS3 &gt; PV3 clip"></video>
 
 A dash dance that <strong>skips the Charged Shot</strong>. It’s only slightly faster, with slightly lower DPS. Use it when an opening is just a bit too short for the full dash dance.
 
-1.90s · Dash → CS3 → PS3 · MV/s 52.1 / 86.0 · eMV/s 3.7 / 3.7 · MV 99.0 / 163.4 · eMV 7.0 / 7.1 · Stamina 18.5/s · Coatings 1.1/s
+</BowCombo>
+
+<BowCombo seconds={1.90} steps={['Dash', 'CS3', 'PS3']}
+  close={{mvRate: 52.1, elementRate: 3.7, mv: 99.0, element: 7.0}}
+  pierce={{mvRate: 86.0, elementRate: 3.7, mv: 163.4, element: 7.1}}
+  stamina={18.5} coatings={1.1}>
 
 <video class="guide-video" width="1280" height="720" controls playsinline preload="none" src="/wilds/bow/images/bow-dd_cs_ps.mp4" poster="/wilds/bow/images/bow-dd_cs_ps_poster.jpg" aria-label="Dash &gt; CS3 &gt; PS3 clip"></video>
 
 A much <strong>shorter</strong> variation that skips the Power Volley, for short openings. The DPS is fairly high, but the repeated dashes and Charged Shots burn through a lot more <strong>stamina</strong> and <strong>coatings</strong>.
 
-1.01s · Dash → CS3 · MV/s 35.7 / 58.9 · eMV/s 3.0 / 3.0 · MV 36.0 / 59.4 · eMV 3.0 / 5.7 · Stamina 21.7/s · Coatings 1.0/s
+</BowCombo>
+
+<BowCombo seconds={1.01} steps={['Dash', 'CS3']}
+  close={{mvRate: 35.7, elementRate: 3.0, mv: 36.0, element: 3.0}}
+  pierce={{mvRate: 58.9, elementRate: 3.0, mv: 59.4, element: 5.7}}
+  stamina={21.7} coatings={1.0}>
 
 <video class="guide-video" width="1280" height="720" controls playsinline preload="none" src="/wilds/bow/images/bow-dd_cs_only.mp4" poster="/wilds/bow/images/bow-dd_cs_only_poster.jpg" aria-label="Dash &gt; CS3 clip"></video>
 
 Common with beginners: dashing and using only Charged Shots. It feels safe, but it’s <strong>very costly</strong> on stamina and coatings, and the DPS is very low. The first step to improving on Bow is to <strong>avoid this as much as possible</strong>.
 
-TD combos
+</BowCombo>
+
+</section>
+
+<section class="bow-card">
+
+### TD combos
 
 [Thousand Dragons](https://mhwildsbow.com/#focus-mode/thousand-dragons) is best used as a <strong>combo extender</strong>. It can be difficult to use because it needs strict <strong>positioning, distance and timing</strong>, but when you work it in correctly, it gives you the <strong>highest DPS combos</strong>.
 
-5.62s · Dash → CS3 → PS3 → PV3 → TD · MV/s 61.2 / 100.8 · eMV/s 2.8 / 4.1 · MV 343.5 / 566.3 · eMV 16.0 / 22.9 · Stamina 9.1/s · Coatings 0.7/s
+<BowCombo seconds={5.62} steps={['Dash', 'CS3', 'PS3', 'PV3', 'TD']}
+  close={{mvRate: 61.2, elementRate: 2.8, mv: 343.5, element: 16.0}}
+  pierce={{mvRate: 100.8, elementRate: 4.1, mv: 566.3, element: 22.9}}
+  stamina={9.1} coatings={0.7}>
 
 <video class="guide-video" width="1280" height="720" controls playsinline preload="none" src="/wilds/bow/images/bow-td_full.mp4" poster="/wilds/bow/images/bow-td_full_poster.jpg" aria-label="Dash &gt; CS3 &gt; PS3 &gt; PV3 &gt; TD clip"></video>
 
 The <strong>longest combo</strong> available on Bow. It’s very long, but its DPS is <strong>incredibly high</strong>.
 
-4.32s · Dash → CS3 → PS3 → TD · MV/s 57.7 / 97.5 · eMV/s 2.3 / 4.0 · MV 249.0 / 420.8 · eMV 10.0 / 17.2 · Stamina 10.1/s · Coatings 0.7/s
+</BowCombo>
+
+<BowCombo seconds={4.32} steps={['Dash', 'CS3', 'PS3', 'TD']}
+  close={{mvRate: 57.7, elementRate: 2.3, mv: 249.0, element: 10.0}}
+  pierce={{mvRate: 97.5, elementRate: 4.0, mv: 420.8, element: 17.2}}
+  stamina={10.1} coatings={0.7}>
 
 <video class="guide-video" width="1280" height="720" controls playsinline preload="none" src="/wilds/bow/images/bow-td_cs_ps.mp4" poster="/wilds/bow/images/bow-td_cs_ps_poster.jpg" aria-label="Dash &gt; CS3 &gt; PS3 &gt; TD clip"></video>
 
 This combo <strong>replaces the Power Volley with Thousand Dragons</strong>. Its DPS is similar to a dash dance. Use it for openings slightly longer than one dash dance, but <strong>too short for two</strong>.
+
+</BowCombo>
+
+</section>
+</div>
 
 ## Additional Information
 
@@ -476,7 +548,7 @@ The barrier lasts until it absorbs 75 damage or for 2:20. On a permanently enrag
 
 ![Set Bonus and Group Skills](/wilds/bow/images/bow-set_bonus.webp) **Rathalos’s Flare (2/4p) · Scorcher**
 
-Uncommonly adds a tick of fire damage while attacking: <strong>Fire hitzone × 0.6 + 20</strong> in High Rank (× 1.2 + 40 with 4 pieces). Scales with Fire Attack and other element multipliers.
+Uncommonly adds a tick of fire damage while attacking: <strong>$\text{Fire hitzone} \times 0.6 + 20$</strong> in High Rank ($\times 1.2 + 40$ with 4 pieces). Scales with Fire Attack and other element multipliers.
 
 <strong>Note:</strong> Scorcher is a <strong>skill critical</strong>: it only triggers on attacks tagged as skill critical. On Bow, that’s almost every attack. The exception is <strong>Pierce</strong>: its Power Shots and Power Volley can’t trigger Scorcher.
 

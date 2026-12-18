@@ -21,7 +21,8 @@ Welcome to the MH Wilds Charge Blade Endgame Build Guide! Please feel free to co
 Armor Skill Priority
 
 <table>
-<tr><th>1</th><th>2/4 Piece Gogmazios</th><th>20%+2 ele/30%+4 ele is too big, too good to ignore considering Charge Blade is officially an elemental weapon.</th></tr>
+<tr><th scope="col">Priority</th><th scope="col">Skill</th><th scope="col">Reasoning</th></tr>
+<tr><td>1</td><td>2/4 Piece Gogmazios</td><td>20%+2 ele/30%+4 ele is too big, too good to ignore considering Charge Blade is officially an elemental weapon.</td></tr>
 <tr><td>1</td><td>4 Piece Gore + Antivirus 3</td><td rowspan="2">These skills provide both raw and affinity, 2 important skills for Charge Blade.</td></tr>
 <tr><td>1</td><td>Agitator 5</td></tr>
 <tr><td>1</td><td>Burst 1</td><td>+8/6 Raw/Ele for 3 seconds after hitting a monster 5 times. Very efficient 1 point skill.</td></tr>
@@ -37,7 +38,8 @@ Fig.2.1A - Offensive Armor Skill Priority
 Weapon Skill Priority
 
 <table>
-<tr><th>1</th><th>Element Atk 3</th><th>Mandatory for all element builds, and Charge Blade loves element.</th></tr>
+<tr><th scope="col">Priority</th><th scope="col">Skill</th><th scope="col">Reasoning</th></tr>
+<tr><td>1</td><td>Element Atk 3</td><td>Mandatory for all element builds, and Charge Blade loves element.</td></tr>
 <tr><td>1</td><td>Sharpness Skills</td><td>Savage Axe uses quite a bit of sharpness. 70-100 hits is the recommended amount.</td></tr>
 <tr><td>1</td><td>Load Shells 2</td><td>Lets you overcharge phials with red, good for comfort and damage.</td></tr>
 <tr><td>1</td><td>Artillery 3</td><td>Impact Phials only.</td></tr>
@@ -303,9 +305,9 @@ TU2 added Seregios and Lagiacrus, along with some balance changes.
 
 - List of balance changes for CB [here](https://mhchargeblade.net/mhws/guide/). TLDR is that Savaxe got slightly weaker, while phials got stronger. SAED phials are further buffed when used after AED/AEDF.
 
-- Savaxe is still king lmao
+  - Savaxe is still king lmao
 
-- <del>Ele </del><del>Savaxe</del><del> will prefer AED -&gt; AEDF even more than before</del>
+  - <del>Ele </del><del>Savaxe</del><del> will prefer AED -&gt; AEDF even more than before</del>
 
 AT Uth update added new armor.
 

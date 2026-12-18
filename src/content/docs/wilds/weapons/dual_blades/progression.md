@@ -24,7 +24,11 @@ After defeating Chatacabra and saving Y’sai, the hunter will return to Base Ca
 
 <strong>[Build Link](https://www.mathhunter.ca/dualblades.html?id=hopedaggersi;;;;;;;;;leatherheadgear;leathervest;chainmailgloves;leatherbelt;leatherpants;?;0;?;0;?;0;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;;;;;;;;;?)</strong>
 
+<div class="source-indent">
+
 The first armour set to equip is a gathering set. The goal is to get Mystery Bones to build a better weapon and armour. <em>Geologist</em> and <em>Botanist</em> offer extra items from their respective nodes.
+
+</div>
 
 <em>Botanist </em>Lv 1
 
@@ -54,11 +58,15 @@ The first armour set to equip is a gathering set. The goal is to get Mystery Bon
 
 - 1 extra item from Mining Outcrop nodes
 
+<div class="source-indent">
+
 The ideal combination right now is <em>Botanist </em>Lv 4 and <em>Geologist </em>Lv 1. Special and Mining Outcrop nodes are not currently important, and <em>Botanist </em>Lv 3 and 4 will come in handy when gathering from insect nodes like Godbugs or mushroom nodes like Mandragora, Nitroshroom, or Devil’s Blight. Whenever gathering out in the world, make sure to have this equipped.
 
 Mystery Bones can be found at Bonepile nodes in Area 1 in the lower area of the map. If hunters are having trouble finding the nodes, consult the map.
 
 The hunter can use the Portable BBQ Grill from their item menu to cook some Meat for 150 max Health Points, 250 max Stamina gauge, and +2 Raw Attack power.
+
+</div>
 
 <strong>Hunt the Quematrice</strong>
 
@@ -82,7 +90,11 @@ The optimal early set is a mix of Bone and Chatacabra pieces. The Bone pieces of
 
 - x 1.5 of consumable duration
 
+<div class="source-indent">
+
 Demondrugs last an incredibly long time and can last multiple quests, so having a build with <em>Item Prolonger</em> saved is useful for that alone. The hunter currently does not have easy access to Might Seeds at this point in the story, so this mechanic is right now irrelevant. Armor Seeds can be discovered in the Windward Plains if the hunter is interested.
+
+</div>
 
 To explain Sharpness Multipliers, Hope Blade II has Green Sharpness (x 1.05) and Bone Hatchets I has Yellow Sharpness (x 1.00). The differences are not very significant right now but to give a short explanation, Hope Blade II has 100 Raw Attack power, whereas Bone Hatchets I has 110 Raw Attack power. In other words, we can view the former as having 105 strength (100 Raw x 1.05 Green Sharpness) and the latter as having 110 strength (110 Raw x 1.00 Yellow Sharpness). The math is ultimately more complicated than this but for now, this is a good layman’s evaluation. On top of being stronger, Bone Hatchet I’s Yellow Sharpness lasts on average around 311 hits in comparison to Hope Daggers II’s 242 hits of Green Sharpness. The hunter always wants to be at the weapon’s highest tier of Sharpness.
 
@@ -214,7 +226,11 @@ A Geology Charm I Talisman can be forged from Balahara materials. Alternatively,
 
 <strong>[Build Link](https://www.mathhunter.ca/dualblades.html?id=doshafastflayersi;;;;;;;;;congahelm;congamail;chatacabravambraces;doshagumacoil;congagreaves;itemprolonger;1;?;0;?;0;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;;;;;;;;;?)</strong>
 
+<div class="source-indent">
+
 The Extension Charm I is made via Chatacabra and Ceratonoth materials. By swapping to Conga Greaves, the hunter is able to max out both <em>Item Prolonger </em>and <em>Mushroomancer</em>!
+
+</div>
 
 <strong>Hunt the Rompopolo</strong>
 
@@ -250,11 +266,19 @@ To explain how Element works, it is a separate damage source that is totalled to
 
 - +20 Raw Attack when health is full
 
+<div class="source-indent">
+
 For now, the Duna Wildgreaves is best-in-slot. Take note that not all of Uth Duna’s armour is available right now.
+
+</div>
 
 As for the talisman, it is dependent on if <em>Springy Kushala Cuisine </em>is still active. If it is, Defense Charm I is better. Otherwise, use Blessing Charm I. <em>Divine Blessing</em> and <em>Defender Meal (Hi)</em> do not stack, and the latter is better. The <em>Divine Blessing</em> skill is better on average than increasing Defense.
 
+<div class="source-indent">
+
 When ready, continue with the story progression to save the young girl.
+
+</div>
 
 Chapter 2 - 2: The Eye of the Storm
 
@@ -290,7 +314,11 @@ The Foray Charm I talisman offers <em>Foray</em>, an unusual skill that should n
 
 - +15 Raw Attack and +20% Affinity
 
+<div class="source-indent">
+
 Affinity is used to activate Critical hits. Up till now, hunters have been using weapons with no or negative Affinity, which activated negative Critical hits. When a critical hit occurs, Raw Attack power is increased by x1.25. The Palico is able to cause Paralysis via the Felyne Barina Needle mentioned earlier, and is also now able to equip F Rompopolo Blaster to deal Poison. Poison lasts longer and deals damage, and is the ideal choice.
+
+</div>
 
 Chapter 2 - 3: Hopes of Home
 
@@ -346,7 +374,11 @@ The last thing worth mentioning is the Group Skill <em>Lord’s Favor</em>. This
 
 <strong>[Build Link](https://www.mathhunter.ca/dualblades.html?id=uthngarpatui;;;;;;;;;reysandhelm;reysandmail;nerscyllavambraces;bonecoil;nerscyllagreaves;foray;1;?;0;?;0;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;;;;;;;;;?)</strong>
 
+<div class="source-indent">
+
 The Nerscylla armour introduces the skill <em>Ambush</em>, which on a successful Sneak Attack will activate a 30 second long buff. Many of the Assignment quests start with the monster already engaged with the hunter. To activate, wear the Ghillie Mantle and Sneak Attack! This skill when at Lv 2 is more important than <em>Peak Performance </em>Lv 1.
+
+</div>
 
 <em>Ambush</em>  Lv 1
 
@@ -388,7 +420,11 @@ Following the quest, new Talismans can be crafted and older ones can be upgraded
 
 The Geologist Charm I can be upgraded and the hunter can now fully enjoy gathering in the wild.
 
+<div class="source-indent">
+
 From here on out, equipment may have decoration slots. The only one for certain the hunter has is a Shockproof Jewel I as it is given to the hunter. Whenever the hunter can, they should take advantage of the empty slots in the templates with the decorations they have in their possession. The hunter is also given a Rocksteady Mantle. This is a new tool that when worn, the hunter can withstand any attack without flinching or being knocked over. As good as this sounds, it can also be quite dangerous as attacks that do continuous hits will eat the hunter’s health bar. For now, hunters should have it on their sets.
+
+</div>
 
 ### Chapter 3 - 1: The Faithful Keepers
 
@@ -400,11 +436,15 @@ From here on out, equipment may have decoration slots. The only one for certain 
 
 <strong>[Build Link](https://www.mathhunter.ca/dualblades.html?id=uthngarpatui;;;;;;;;;reysandhelm;reysandmail;nerscyllavambraces;hirabamicoil;nerscyllagreaves;evadewindow;1;?;0;?;0;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;;;;;;;;;?)</strong>
 
+<div class="source-indent">
+
 Before continuing the story, make sure to change the Foray Charm I to Evasion Charm I. As cool as <em>Foray </em>is, Poison rarely activates from Palico Status hits. Demon Boost Mode activation consistency is more important. Secondly, the Palico can also get F Ajarakan Staff to deal Blast damage. Blast is the more consistent damage dealer when compared to Poison.
 
 The story progresses to the Ruins of Wyveria. Immediately, the hunter is put up against Doshaguma &#91;???&#93;. The hunter can explore the ruins for materials, but Gemma has not updated her forge yet. After Doshaguma &#91;???&#93; is defeated, the hunter may forge and upgrade some new weapons. Go gather from Bonepile nodes for 2 Tough Guardian Bones and Mining Outcrop nodes for 1 Lightcrystal.
 
 Guardian monsters drop a material called Nourishing Extract. It can be mixed with Demondrug or Armorskin to create Mega versions. Neither stack with their ordinary versions. Demondrug adds +5 Raw Attack, whereas Mega Demondrug adds +7 Raw Attack. If the hunter wishes to conserve consumables, they can still use the hunting preparation set with Nitroshrooms. Otherwise, Mega Demondrug is the better consumable.
+
+</div>
 
 <strong>Slay the Rathalos &#91;???&#93; and Repel the Guardian Arkveld</strong>
 
@@ -428,7 +468,11 @@ Chapter 3 - 2: Nothing Frozen, Nothing Gained
 
 <strong>[Build Link](https://www.mathhunter.ca/dualblades.html?id=twinalbirathsi;;;;;;;;;grathaloshelm;dunawildmail;grathalosvambraces;grathaloscoil;grathalosgreaves;evadewindow;1;?;0;?;0;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;;;;;;;;;?)</strong>
 
+<div class="source-indent">
+
 Lots of new skills to talk about here. Before talking to Olivia, it is a wise idea to farm Guardian Rathalos for its weapon and armour. First, <em>Weakness Exploit</em> is one of Monster Hunter’s strongest skills. In Monster Hunter Wilds, it was rebalanced due to being too strong. If a hunter lands a hit on a Raw hit zone of the correlating move (for Dual Blades, always Sever) of 45 and above, the hit will receive an Affinity boost. Another boost occurs if the Hit Zone has a Wound.
+
+</div>
 
 <em>Weakness Exploit </em>Lv 1
 
@@ -464,21 +508,33 @@ Lots of new skills to talk about here. Before talking to Olivia, it is a wise id
 
 - x 1.15 Element on Critical hits for Dual Blades
 
+<div class="source-indent">
+
 <em>Master’s Touch</em> adds a unique modifier to natural Sharpness. If the hunter lands a Critical hit, it has a 80% chance of not losing any Sharpness.
+
+</div>
 
 Lastly, the <em>Rathalos’s Flare </em>Set Bonus Skill. This skill was revised in Title Update 4, and is now very strong. It creates small explosions based on certain attacks used. <em>Rathalos’s Flare </em>should trigger about 2 times every Sixfold → Blade Dance.
 
 <em>Rathalos’s Flare: Scorcher I</em>
 
-- 20 + (<strong>Fire hit zone</strong> x (0.24 x Fire Element boosts))
+- $$
+  20 + (\textbf{Fire hit zone} \times (0.24 \times \text{Fire Element boosts}))
+  $$
 
 <em>Rathalos’s Flare: Scorcher II</em>
 
-- 40 + (<strong>Fire hit zone</strong> x (0.6 x Fire Element boosts))
+- $$
+  40 + (\textbf{Fire hit zone} \times (0.6 \times \text{Fire Element boosts}))
+  $$
 
 When ready, go talk to Olivia in the Iceshard Cliffs and she will take the hunter and expeditioners to Rove. Soon, an encounter with the final Apex Jin Dahaad occurs.
 
+<div class="source-indent">
+
 After the encounter, the hunter and expeditioners arrive in Suja, Peaks of Accord, and are invited for a Village Meal. The <em>Colorful Suja Cuisine </em>grants 150 max Health Points, 250 max Stamina gauge, +5 Raw Attack power, +10 Defense, +10 to all Elemental Resistances, the Food Skills <em>Exploiter Meal</em>, <em>Insurance Meal</em>, <em>Caprice Meal (Hi)</em>, and two other random Food Skills.
+
+</div>
 
 Tasheen will help the investigation continue back in the Ruins of Wyveria.
 
@@ -618,7 +674,11 @@ New monsters can be discovered out on the field. These monsters include: Gypcero
 
 Chapter 4 - 2: Lurking Shadows
 
+<div class="source-indent">
+
 Talk to Fabius. A new area named the Wounded Hollow opens up, and the hunter will encounter a Frenzied Nerscylla.
+
+</div>
 
 <strong>Hunt the Frenzied Nerscylla</strong>
 
@@ -644,7 +704,11 @@ A short detour; Cobb offers the quest “Secure Wounded Hollow” that when comp
 
 <strong>[Build Link](https://www.mathhunter.ca/dualblades.html?id=twinflamesi;;;;;;;;;rathaloshelmalpha;rathalosmailalpha;taliothvambracesalpha;rathaloscoilalpha;rathalosgreavesalpha;flayer;1;?;0;?;0;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;;;;0;0;0;0;0;?)</strong>
 
+<div class="source-indent">
+
 Gemma also updates her Talisman selection. The Raw set wants Challenger Charm I, while the Fire and Ice sets want Chain Charm I.
+
+</div>
 
 Lastly, talking to Tetsuzan will open up the Grand Hub. This area was added in Title Update 1. The hunter can participate in Barrel Bowling, the Arena, and eat at the Canteen. When possible, the hunter should prioritize eating <em>Hot Azuz Cuisine</em>. The <em>Hot Azuz Cuisine </em>grants 150 max Health Points, 250 max Stamina gauge, +5 Raw Attack power, +10 Defense, +10 to all Elemental Resistances, the Food Skills <em>Carver Meal</em>, <em>Insurance Meal</em>, <em>Tumbler Meal (Hi)</em>, and two other random Food Skills.<em> Tumbler Meal (Hi) </em>is important to Dual Blades as they grant pseudo <em>Evade Window </em>Lv 3.
 
@@ -722,7 +786,11 @@ Extra Mission 1: Spirit in the Moonlight
 
 <strong>[Build Link](https://www.mathhunter.ca/dualblades.html?id=blangosaii;;;;;;;;;gebonyhelmalpha;rathalosmailalpha;gebonybracesalpha;rathaloscoilalpha;blangogreavesalpha;counterstrike;2;?;0;?;0;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;;;;0;0;0;0;0;?)</strong>
 
+<div class="source-indent">
+
 Title Update 1 introduces Mizutsune to the monster roster. It comes with Morning Dawn I and Mizutsune Greaves. For now, only the weapon is relevant. Morning Dawn I is an absurdly strong weapon at this point in the game. It has White Sharpness, which is a major boost. It claims the majority of the matchups. On top of being strong, it also has <em>Slicked Blade</em>, which boosts Affinity when certain conditions are met.
+
+</div>
 
 Once the hunter reaches Hunter Rank 40, they can see Olivia in Wyveria to continue the story. After a quest, they can talk to Nata in Azuz. From there, the hunter will have their rematch with Jin Dahaad.
 
@@ -788,7 +856,11 @@ Extra Mission 2: Trembling Blue Currents
 
 <strong>[Build Link](https://www.mathhunter.ca/dualblades.html?id=kutkupairii;;;;;;;;;gebonyhelmalpha;rathalosmailalpha;gebonybracesalpha;rathaloscoilalpha;blangogreavesalpha;counterstrike;2;?;0;?;0;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;;;;0;0;0;0;0;?)</strong>
 
+<div class="source-indent">
+
 The hunter can communicate with Erik in Scarlet Forest to begin the investigation of an agitated Rathalos, leading into a Lagiacrus sighting. Once completed, the hunter gains access to the Lagiacrus weapon tree and armour. The Lagiacrus Dual Blades are the strongest forgable Dual Blades in the game, and make Thunder finally relevant. It has the odd skill, <em>Convert Thunder Resistance</em>, which increases Element based on the hunter’s Thunder Res. The Lagiacrus Greaves also replace the Blango Greaves.
+
+</div>
 
 Extra Mission 3: Clear with a Chance of Sandstorm
 
@@ -800,7 +872,11 @@ Extra Mission 3: Clear with a Chance of Sandstorm
 
 <strong>[Build Link](https://www.mathhunter.ca/dualblades.html?id=twinacrusi;;;;;;;;;gebonyhelmalpha;rathalosmailalpha;gebonybracesalpha;rathaloscoilalpha;lagiacrusgreavesalpha;thunderresistance;2;?;0;?;0;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;;;;0;0;0;0;0;?)</strong>
 
+<div class="source-indent">
+
 Neby in Kunafa seeks help with a mysterious monster who is discovered later by the hunter to be a Seregios. Like Lagiacrus, the hunter gains access to the Seregios equipment once it is defeated. The set uses Thunder Charm II which boosts Thunder Res, and therefore increases Element via <em>Convert Thunder Resistance</em>. Building Thunder Res is important for the Lagiacrus weapons.
+
+</div>
 
 <strong>Slay the Arkveld</strong>
 
@@ -810,7 +886,11 @@ Neby in Kunafa seeks help with a mysterious monster who is discovered later by t
 
 <strong>[Build Link](https://www.mathhunter.ca/dualblades.html?id=twinacrusi;;;;;;;;;gebonyhelmalpha;rathalosmailalpha;gebonybracesalpha;rathaloscoilalpha;lagiacrusgreavesalpha;counterstrike;2;?;0;?;0;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;?;;;;0;0;0;0;0;?)</strong>
 
+<div class="source-indent">
+
 Talking to Nata in the Base Camp in Windward Plains will continue the story. Arkveld is resistant to most Elements, and the current strongest Dual Blades against it is Twin Acrus I. Due to the resistance, swapping out the Thunder Charm II for Counter Charm II is advised.
+
+</div>
 
 From here, the game’s Hunter Rank cap is completely unlocked. The game becomes wide open and lots of new content becomes available. Vio, the Wyvernian in Suja who runs the Melding Pot, now offers certain specific decorations and improves the hunter’s set building capabilities. If the hunter has not been doing it till now, decorations are another type of equipable gear that takes advantage of the slots built into armour. Higher-level tempered monsters are released, offering access to new gear and Talisman upgrades. A new Extra Mission can be accessed via Rove in Iceshard Cliffs.
 
@@ -840,7 +920,11 @@ Extra Mission 5: Invader from the Stars
 
 Once the Nerscylla Clone is defeated, the hunter may talk to Omega to begin the follow-up quest. Be wary — this fight is no joke. It can be done now, but hunters can return to this later if it is too intimidating. SOS Alessa, Mina, and Kai for a significantly easier time. Make sure to have Levin Acrus in the primary weapon slot and Wyvern Lovers in the secondary weapon slot. Levin Acrus only needs one Razor Sharp &#91;1&#93; for Sharpness upkeep. Two Bolt Jewel &#91;1&#93; should fill the other slots.
 
+<div class="source-indent">
+
 Whether the hunter chooses to defeat Omega Planetes or not, they may continue the story by talking with Werner in Suja.
+
+</div>
 
 Chapter 6 - 2: A First Cry
 

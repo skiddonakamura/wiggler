@@ -306,11 +306,11 @@ test('ranged alternatives and item modifiers apply to the intended buttons', () 
 	assert.equal(bindingFor('rise', 'bow_charge_shoot', 'keyboard'), undefined);
 });
 
-test('all 801 guide displays resolve across four schemes including nested button artwork', () => {
+test('all 840 guide displays resolve across four schemes including nested button artwork', () => {
 	const counts = {
 		greatsword: 14, longsword: 53, sword_and_shield: 258, dual_blades: 50,
 		hammer: 45, hunting_horn: 38, lance: 22, gunlance: 39, switch_axe: 69,
-		charge_blade: 67, insect_glaive: 77, light_bowgun: 30, heavy_bowgun: 22, bow: 17,
+		charge_blade: 106, insect_glaive: 77, light_bowgun: 30, heavy_bowgun: 22, bow: 17,
 	};
 	for (const [weapon, count] of Object.entries(counts)) {
 		const guide = readGuide(weapon);

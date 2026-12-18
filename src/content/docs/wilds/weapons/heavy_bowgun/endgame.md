@@ -10,9 +10,13 @@ publication:
 
 ## 1. Build Guide Assumptions
 
+<div class="source-indent source-justify">
+
 This chapter of the guide assumes that you have, at a minimum, made it to HR100+ and completed the builds in Chapter 2. By this point, you should have at least a basic understanding of HBG’s mechanics and kit, as well as the ability to grind for any gear pieces or decos you may be missing.
 
 All builds in this guide will assume the use of the Village food buff (+5 raw), as well as the Powercharm (+6 raw, acquired by completing the “As Gatekeepers” Optional Quest from Rex in Suja.) Builds also assume the use of Mega Demondrug (+7 raw), Might Seed (+10 raw), and Demon Powder (+10 raw). Despite this assumption, builds will function without these buffs unless specifically stated. All builds assume the use of Corrupted Mantle when available.
+
+</div>
 
 ### 1.1 Skill Priority
 
@@ -88,7 +92,11 @@ Figure 1.1.3B, Wyvernblast Armor Skill Priority Table
 
 ### 1.2 RNG Talismans
 
+<div class="source-indent source-justify">
+
 To upgrade from a craftable charm, an RNG talisman must gain a useful weapon skill for free while keeping the same armor skills (e.g. Tetrad Shot 1 + Agitator 1 + lvl 3 armor slot) or gain enough equivalent points of useful weapon skills to outweigh the loss of one point of an armor skill (e.g. Rapid Fire Up + Agitator 1 + lvl 1 weapon slot). Optimal charms will be listed in the Meta Build Guide section, but that exact charm is often not the only way to construct the same set. For example, a point of Agitator is typically interchangeable with a point of Burst and occasionally a point of Maximum Might or Coalescence. Because of this, there are too many possible talismans to list every useful combination, so you’ll have to use your best judgment based on what you have in your box. Use the skill priority section above as reference, and when in doubt, put your talismans into the [set searcher](https://mhwilds.wiki-db.com/sim/) and let it do the thinking for you.
+
+</div>
 
 ## 2. Elemental Bowguns
 
@@ -96,7 +104,11 @@ In Wilds, armor and weapon skills have been split. This means that armor sets fo
 
 ### 2.1 Craftable Bowguns
 
+<div class="source-indent source-justify">
+
 The subsections in this section cover the best craftable Bowgun options for each element. Each of the guns are all well within 1-2% damage to each other so just use whatever looks best to you has other ammos you want. Decos are somewhat negotiable, but you should at a minimum be prioritizing:
+
+</div>
 
 - Element Attack 3
 
@@ -172,7 +184,11 @@ The CC craftable option as this has access to Sleep ammo
 
 <strong>Pending rewrite for Gogmartians.</strong>
 
+<div class="source-indent source-justify">
+
 Artian weapons are the strongest option currently available for elemental builds in Wilds due to their potential for high stats combined with unrivaled slot economy. Artian weapons have to be forged using special parts, and have an RNG element in the form of reinforcement. While this may seem daunting at first, there are strategies that can be applied to make this a fairly simple process. This section will explain how to gather the materials and efficiently craft optimal Artian HBGs for each element.
+
+</div>
 
 #### 2.2.1 Forging Artian Weapons
 
@@ -180,7 +196,11 @@ Artian weapons are the strongest option currently available for elemental builds
 
 Figure 2.2.1A, the Artian Forging Interface
 
+<div class="source-indent source-justify">
+
 Artian weapons are forged at Gemma using parts obtained from hunting Tempered Monsters, of which there are four types:
+
+</div>
 
 - Tubes
 
@@ -270,21 +290,21 @@ Figure 2.2.3A, “God Roll” Artian HBG
 
 Because Artian reinforcements are determined when the weapon is forged and not when the weapon is reinforced, this allows for a simple strategy to maximize return of your time, Artian parts and reinforcement materials:
 
-- Save the game.
-
-- Forge an Artian HBG using useless parts, these include status, Affinity infusion, or dragon parts.
-
-- Reinforce the Artian you crafted.
-
-- If the reinforcement bonuses rolled aren’t usable, dismantle the weapon and repeat from Step 1.
-
-- If the reinforcement bonuses rolled are usable for a build, return to the title menu without saving and then craft an Artian HBG using 3 parts with the desired element and Attack infusions, and then reinforce it.
+1. Save the game.
+2. Forge an Artian HBG using useless parts, these include status, Affinity infusion, or dragon parts.
+3. Reinforce the Artian you crafted.
+   - If the reinforcement bonuses rolled aren’t usable, dismantle the weapon and repeat from Step 1.
+   - If the reinforcement bonuses rolled are usable for a build, return to the title menu without saving and then craft an Artian HBG using 3 parts with the desired element and Attack infusions, and then reinforce it.
 
 By repeating this process, you can quickly craft Artian weapons for each element.
 
 #### 2.2.4 Artian Decos
 
+<div class="source-indent">
+
 Because they have 3-3-3 deco slots, Artian weapons have better skill economy than any currently craftable Bowguns. This subsection offers a few different deco setups that can be employed depending on which decos you have available.
+
+</div>
 
 ![2.2.4 Artian Decos](/wilds/heavy_bowgun/images/hbg-1b0750f34401.png)
 
@@ -304,7 +324,11 @@ Figure 2.2.4C, Tetrad 3 setup
 
 ![3.1 Hybrid Elemental + Wyvernblast](/wilds/heavy_bowgun/images/hbg-c5b1c37d2f3f.png)
 
+<div class="source-indent">
+
 Figure 3.1A, “Cheap” (any SAB2 charm) Hybrid Build
+
+</div>
 
 ![3.1 Hybrid Elemental + Wyvernblast](/wilds/heavy_bowgun/images/hbg-6f7461f45d54.png)
 
@@ -312,11 +336,15 @@ Figure 3.1B, God Charm Hybrid Build
 
 <strong>Attack Focus is a minor optimization for this specific build. </strong>Run 2x capEX with para, sleep, and blast. Run 1x capEX with element. Use Crit Ele/KO instead of Crit Ele/Precise with Blast (God build cannot make this adjustment). If you don’t want to spec a whole new set of Artians for this, <strong>you’ll be completely fine with your Ele Focus Gogmartians.</strong>
 
+<div class="source-indent source-justify">
+
 Wyvernblast has significantly higher damage peaks than element but is significantly weaker when out of gauge, so why not use both to cover their respective weaknesses? Simply shoot Elemental ammo until an opening (such as a CC or topple), then use Wyvernblast for easy damage. It’s not a particularly lossy hybridization, either; Element can afford to give up Offensive Guard and Ballistics in order to fit the mandatory Artillery 3 and Special Ammo Boost 2, though <em>any</em> RNG Special Ammo Boost talisman is required at a minimum. And Wyvernblast is usually stuck relying on low uptime, mediocre, unreliable DPS skills like Peak Performance (without 4pc Gog shield), Adrenaline Rush, and Counterstrike, so it doesn’t mind replacing those with armor skills to buff element instead.
 
 This build has ascended to the top of the meta due to its high damage peaks combined with its consistent baseline output. Having a reliable fallback ammo makes an otherwise brutally difficult Wyvernblast playstyle far more approachable.
 
 This build is particularly effective versus Uth Duna  as Wyvernblast’s damage gets heavily reduced by its veil, which Thunder ammo easily destroys. Against most other monsters, you’d rather just stay in Wyvernblast as much as possible, using Elemental ammo only when you are out of gauge and there are no wounds to focus strike.
+
+</div>
 
 ### 3.2 Pure Spread
 
@@ -324,9 +352,13 @@ This build is particularly effective versus Uth Duna  as Wyvernblast’s damage 
 
 ![3.2 Pure Spread](/wilds/heavy_bowgun/images/hbg-d0bf481615aa.png)Figure 3.2B, God Charm Spread Build
 
+<div class="source-indent source-justify">
+
 <strong>Eat for Azuz Meal (Tumbler Hi). </strong>This acts as 3 additional points of evade window.
 
 Spread is a powerful and reliable Raw ammo. Bladescale Loading is so powerful that Seregios gun is still the weapon of choice, even over the absurdly overstatted Gogartians. Although it still cannot beat Elemental in most matchups, it is still a viable choice and saves some hassle from material collection and mid-hunt ammo crafting. <br /><br />        This build plays very differently from other ammos as it is a very mobile playstyle that tries to mimic dash dancing. You would shoot &gt; hop to effectively gain infinite ammo due to the Gun’s innate skill of Evade reload. This is also the only ammo and playstyle that loves the Evasion mantle compared to the other ammos.
+
+</div>
 
 ### 3.3 Pure Elemental
 
@@ -334,9 +366,13 @@ Spread is a powerful and reliable Raw ammo. Bladescale Loading is so powerful th
 
 ![3.3 Pure Elemental](/wilds/heavy_bowgun/images/hbg-7a65329dd060.png)Figure 3.3B, God Charm Elemental Build
 
+<div class="source-indent source-justify">
+
 Elemental ammo is a strong choice against a large portion of the roster. The addition of Gogmazios’s ridiculously overtuned armor has only further cemented Elemental Ammo’s dominance in  the Wilds meta, and its access to Mutual Hostility’s one-shot protection makes it extremely easy and forgiving to use as well. However, building for pure element is only optimal against monsters too small to hit with Wyvernblast (e.g. Chatacabra) or Gravios (who dies before even running out of Dragon ammo).
 
 For the god charm version, there is a variation with an Attack Boost 2 + Tetrad Shot 1 + Agitator 1 + lvl 1 weapon slot that can run Attack Boost 5 instead of Offensive Guard. Gun decos are Attack Boost 3 + Opener/Ele Attack + Crit Ele/Ele Attack. Run the remaining point of Ele Attack in the talisman’s 1-slot. This will outperform the Offensive Guard setup if you get less than 1 perfect guard per minute.
+
+</div>
 
 ### 3.4 Wyvernblast
 
@@ -344,11 +380,15 @@ For the god charm version, there is a variation with an Attack Boost 2 + Tetrad 
 
 ![3.4 Wyvernblast](/wilds/heavy_bowgun/images/hbg-76c8493c5ca8.png)Figure 3.4B, God Charm Wyvernblast Build
 
+<div class="source-indent source-justify">
+
 Wyvernblast is incredibly high dps with proper execution, capable of trouncing Spread against Arkveld and is a genuine meta contender in a whole host of matchups. Simultaneously, however, it is by far the most difficult playstyle HBG has in Wilds, demanding precise positioning, knowledge of specific monster wounding mechanics, aggressive rolling, avoiding power clashes when on high gauge, good timing for perfect guards (as passive blocking isn’t an option), and consistently perfect focus strike aim, all while your character is forced to crouch in place. The sets above accordingly include a bit of extra comfort to make the playstyle more approachable. The maximum damage build will be included in the Alternative Builds section. The mantle used is <strong>Corrupted Mantle; </strong>Peak Performance can be quickly restored after the HP drain is cured by firing Recovery Ammo at your feet.
 
 Para on the gun is unfortunately quite important, given how immobile and vulnerable Wyvernblast leaves the player. Recharge your gauge with charged Ignition Mode focus strikes. If you run out of gauge, use your choice of Spread/Normal/Pierce (listed in order of descending strength), and be sure to change your ammo powder accordingly.
 
 Evade Window 2 is intended to be used with Tumbler Meal (Azuz meal) for effective Evade Window 5; the God Charm build forgoes this, but if desired, points of Counterstrike can be dropped. In fact, this build has no way of reliably activating Counterstrike aside from getting hit, as Wyvernblast is mutually exclusive with Wyverncounter. But the reality is that unless you play perfectly, Counterstrike will have 40%+ uptime, which more than justifies its inclusion on the build over “reliable” skills like Adrenaline Rush or 2pc Jin.
+
+</div>
 
 ## 4. Alternative Builds
 
@@ -368,11 +408,19 @@ Figure 4.2 Craftable Max Damage Wyvernblast
 
 ![4.2 Wyvernblast Max Damage](/wilds/heavy_bowgun/images/hbg-411e27f11009.png)Figure 4.2B God Charm Max Damage Wyvernblast
 
+<div class="source-indent source-justify">
+
 Compared to the build in Section 3.2, this build forgoes Evade Extender, trades 3pts Counterstrike for 5pts Adrenaline Rush, and uses 4pc Xu Wu instead of 4pc Odo. This is the right build for you if you: like the steak cooking minigame and remember to actually eat said steaks,  clear hunts in 3 minutes of combat (or for fights with phase transitions to rebuff), don’t need Evade Extender, roll aggressively for Adrenaline Rush procs, and fish for Power Clashes at just the right time for maximum gauge regen. If any of these don’t apply to you, or if you find yourself getting hit more than once per hunt, the Counterstrike 3 version in Section 3.3 will perform better.
+
+</div>
 
 ## 5. Budget Builds
 
+<div class="source-indent source-justify">
+
 Don’t have your optimal Gog rolls yet but still want to use your shiny new Gogma Artians? This is the section for you! Upgrading Capacity Boost to Ammo Boost EX should be a priority when rolling reinforcements but isn’t strictly necessary for the builds to function.
+
+</div>
 
 Pre-Gog builds can be found in an archived TU3 doc [here](https://docs.google.com/document/d/1-aLZwjVJueooNxcNaik9ne04O6WyRr1hAshw78BtpjA/edit?tab=t.vof5xsf6m7dq#heading=h.3gkelzcv3405).
 
@@ -382,7 +430,11 @@ Pre-Gog builds can be found in an archived TU3 doc [here](https://docs.google.co
 
 Figure 5.1 Budget Elemental
 
+<div class="source-indent source-justify">
+
 Every 3rd roll, every 4th Hop, or some combination thereof will afflict the player with Bubbleblight, which results in a “free” coalescence proc every 30 seconds. Make sure to get Bubbleblight on yourself every 30 seconds or so to maximize Coalescence uptime. The empty Lvl3 slots can be used for your choice of Earplugs/Evade extender for comfort or Latent Power/Counterstrike for more damage.
+
+</div>
 
 ### 5.2 Budget Wyvernblast
 
@@ -390,7 +442,11 @@ Every 3rd roll, every 4th Hop, or some combination thereof will afflict the play
 
 Figure 5.2 Budget Wyvernblast
 
+<div class="source-indent source-justify">
+
 Due to its low cost, this build is ideal for players looking to try out Wyvernblast without committing hundreds of Gog rolls for set bonuses. Gravios HBG can also be used pre-Gogma.
+
+</div>
 
 ## 6. Meta Matchup Chart
 

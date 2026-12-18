@@ -84,9 +84,13 @@ Wide ≥ Normal &gt;&gt; Long
 
 ### 2.2 Best Gunlances
 
+<div class="source-indent">
+
 All the best Gunlances have something in common, they all have level 3 shelling. Elemental Gunlances are much better than status ones, though raw is still the most important.
 
 Gogma Artians even at lowest attack rolls outclass all craftables. Match the element to the monster’s elemental weakness.
+
+</div>
 
 - <strong>Normal: </strong>Argenesis / Gogma (Auguring Omen)
 
@@ -96,11 +100,15 @@ Gogma Artians even at lowest attack rolls outclass all craftables. Match the ele
 
 #### 2.2.1 Artian Rolls
 
+<div class="source-indent">
+
 <strong>The best rolls are </strong><strong>3 attack infusions and 5 attack rolls or 4 attack/1 sharpness</strong>. While wyrmstake ticks aren’t affected by sharpness, frequent Burst Fire quickly eats sharpness which eats into Wyrmstake Full Blast damage. If using more Burst Fire loops, then 1 Sharpness roll may be worth considering.
 
 I’d recommend just settling for good enough (3-4 attack rolls), it just isn’t worth the headache. 1/1024 chance to roll 5 attack and 2/204 chance for 4 attack + anything.
 
 Gogma Artians provide large power creep with the benefit of upgrading existing Artian rolls to II, III, and EX levels and providing set and group skill bonuses. Gogmas also allow rerolling reinforcement rolls as well as the group/set skill bonuses.
+
+</div>
 
 Reinforcements are limited to 2 per level but not category (i.e. 2 atk EX, 2 sharp EX, 1 atk III). Ideal rolls are unchanged from base Artians.
 
@@ -120,7 +128,11 @@ Reinforcements are limited to 2 per level but not category (i.e. 2 atk EX, 2 sha
 
 - <strong>Long</strong> = Dragon, Thunder, Water
 
+<div class="source-indent">
+
 Raw only receives level 2 Shelling Power.
+
+</div>
 
 After Gogma Artian upgrade, shelling type is determined by Focus type <strong>regardless</strong> of original element or status.
 
@@ -139,9 +151,13 @@ Affinity Focus being stuck with a -10 raw penalty and <strong>Long</strong> shel
 
 ## 3. Meta Builds
 
+<div class="source-indent">
+
 Due to the abundance of build variations centered around Gogma Artian roll bonuses the following builds section is organized first by Gogma rolled set/group bonuses, then ideal charm and alternative craftable charm variations.
 
 If an ideal-charm build variation does not have an accompanying craftable charm variation, then the craftable charm variation was omitted by reason of having the same identical pieces as the ideal-charm variation.
+
+</div>
 
 For builds that are <strong>less reliant</strong> on Gogma rng, see <strong>[Alternative Builds](https://docs.google.com/document/d/1vAn8fTDPXB4OZg6GEKXOuDjB22NCiCMhx70OMauzX70/edit#heading=h.4x5lqg4di9n9)</strong>. For a full <strong>non-Gogma</strong> set, see [HR 100 (pre-Gogmazios)](https://docs.google.com/document/d/1vAn8fTDPXB4OZg6GEKXOuDjB22NCiCMhx70OMauzX70/edit#heading=h.8goypidw07v8) build in <em>Progression Guide</em>.
 

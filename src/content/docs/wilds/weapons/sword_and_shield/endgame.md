@@ -225,7 +225,7 @@ The uptime from Sunbreak was 30s pre-cure, 60s post-cure on average across a hun
 
 Because in Wilds we now have Antivirus and increased MVs, we can calculate a new theoretical uptime:
 
-- 30s x 0.7 x 0.85 = 17s
+- $30\,\mathrm{s} \times 0.7 \times 0.85 = 17\,\mathrm{s}$
 - 17s down and 60s up is about 78% uptime.
 
 For the uptime, we will use a slightly more conservative (and nicer to work with) estimate of 70%.
@@ -302,29 +302,29 @@ For Scorcher:
 
 - Level 1:
 
-- Average ele value is 14 (round to 15). We deal 20 fixed + 0.6(15) = 29 on average every 7 seconds.
-- This increases DPS by 4.14
+  - Average ele value is 14 (round to 15). We deal $20\,\text{fixed} + 0.6(15) = 29$ on average every 7 seconds.
+  - This increases DPS by 4.14
 
 - Level 2:
 
-- Average ele value is 14 (round to 15). We deal 40 fixed + 1.2(15) = 58 on average every 7 seconds. This increases DPS by 8.29.
+  - Average ele value is 14 (round to 15). We deal $40\,\text{fixed} + 1.2(15) = 58$ on average every 7 seconds. This increases DPS by 8.29.
 
 For Whiteflame + Scorcher
 
 - Level 1:
 
-- 60 fixed + 0.7(15) = 70.5 on average every 7 seconds.
-- This increases DPS by 10.1
+  - $60\,\text{fixed} + 0.7(15) = 70.5$ on average every 7 seconds.
+  - This increases DPS by 10.1
 
 - Level 2:
 
-- 80 fixed + 1.4(15) = 101 on average every 7 seconds. This increases DPS by 14.4.
+  - $80\,\text{fixed} + 1.4(15) = 101$ on average every 7 seconds. This increases DPS by 14.4.
 
 The nice thing about the internal cooldown of Whiteflame/Scorcher is that it doesn’t matter what you do in those 2.5 seconds or so. You could be not attacking and Whiteflame will still operate as per usual. Hence, the actual DPS contribution of Whiteflame is going to be similar regardless of your actual damage output, unless you’re doing something wrong (aka not hitting the monster once every 3 seconds for the majority of the fight).
 
 Let’s take an endgame hunt like Arch Tempered Rey Dau, Arch Tempered Nu Udra, etc. The typical HP of these bad boys is around 45k (it varies quite a bit). Let’s say you can clear one of these in 10 minutes (which is a pretty good result).
 
-The DPS to clear around 45k HP in 10 minutes is about 45000 / 600 = 75 DPS.
+The DPS to clear around 45k HP in 10 minutes is about $45000 / 600 = 75\,\mathrm{DPS}$.
 
 If we assume that Whiteflame/Scorcher remains similar regardless of your actual damage output (barring extreme cases), then:
 
@@ -375,7 +375,7 @@ Now, status math is rather complicated, involving recursive calculation to be ab
 
 Flayer status math is a bit different from conventional status math.
 
-Flayer status buildup is calculated as raw \* 1.25 \* MV/100 \* raw HZV / 100 \* critical strike multiplier (if critical hit).
+Flayer status buildup is calculated as $\text{raw} \ast 1.25 \ast \mathrm{MV}/100 \ast \text{raw HZV} / 100 \ast \text{critical strike multiplier}\allowbreak\ \text{(if critical hit)}$.
 
 Notably, this ignores:
 
@@ -410,7 +410,7 @@ It is a status, meaning that it gets exponentially harder to proc the explosion 
 
 The average proc damage done to the average dragon hitzone is 156 damage (I combed through every dragon eHZV on kiranico/robomeche so that you don’t have to).
 
-The status buildup per hit is calculated in a similar manner to Flayer: raw \* MV/100 \* raw HZV / 100 \* critical strike multiplier (if critical hit) \* level multiplier (1.1 / 1.15 / 1.2)
+The status buildup per hit is calculated in a similar manner to Flayer: $\text{raw} \ast \mathrm{MV}/100 \ast \text{raw HZV} / 100 \ast \text{critical strike multiplier}\allowbreak\ \text{(if critical hit)} \ast \text{level multiplier}\allowbreak\ \text{(1.1 / 1.15 / 1.2)}$
 
 Notably, this ignores:
 
@@ -523,8 +523,8 @@ If you’re fast and lucky (maybe you land some hard hitting attacks and proc it
 
 So, to calculate uptime for the two edge case above:
 
-- For the unlucky edge case: 20s up / (30 down + 20 up + 20 activate) = 28% uptime
-- For the lucky edge case: 20s up / (30 down + 20 up + 6 activate) = 35% uptime
+- For the unlucky edge case: $20\,\text{s up}\,/\,(30\,\text{down} + 20\,\text{up} + 20\,\text{activate}) = 28\%\,\text{uptime}$
+- For the lucky edge case: $20\,\text{s up}\,/\,(30\,\text{down} + 20\,\text{up} + 6\,\text{activate}) = 35\%\,\text{uptime}$
 
 Generally if we say it takes about 10s to activate, then it’s about 30 - 33%.
 
@@ -534,9 +534,9 @@ This range is negligible in practice.
 
 For calculations, I think it’s quite safe to assume 30% uptime.
 
-That’s about 4.5% effective affinity for the 2pc set. In contrast, Gore 2pc gives 25% \* 0.7 = 17.5% effective affinity for the 2pc. We can see that the effective affinity bonus for Azure Bolt is actually quite small.
+That’s about 4.5% effective affinity for the 2pc set. In contrast, Gore 2pc gives $25\% \ast 0.7 = 17.5\%$ effective affinity for the 2pc. We can see that the effective affinity bonus for Azure Bolt is actually quite small.
 
-As for the damage contribution of the explosion, it’s about 45 flat damage per 60s or so. That’s 45/60 = 0.75 DPS bonus.
+As for the damage contribution of the explosion, it’s about 45 flat damage per 60s or so. That’s $45/60 = 0.75\,\mathrm{DPS}$ bonus.
 
 Compared to Whiteflame, which can contribute upwards of 10+ bonus DPS, Azure Bolt’s DPS bonus is mostly negligible.
 
@@ -675,11 +675,19 @@ We DO however assume the Power Charm, obtained by doing the Double Ajarakan Aren
 
 ![Sword and Shield Kyrie Verd - Scorcher 2 Jin 2 Gore 2 Lord Soul Build](/wilds/sword_and_shield/images/endgame-kyrie-verd-scorcher-2-jin-2-gore-2-lord-soul-build-1.webp)
 
+<div class="source-indent">
+
 **Armor: Sororal α / Dahaad γ / G. Rathalos β+ / Dahaad γ / Rathalos β+**
+
+</div>
 
 **Charm: Weakness exploit 3 or** **[God Charm](#33-charms)** **(God Charm is better). IF you use God Charm, replace 2 Latent Power with 2 Wex. If you still don’t have lvl5 Wex, replace Flayer with Wex.**
 
+<div class="source-indent">
+
 **Weapon: Kyrie Verd (Gogmazios Artian)**
+
+</div>
 
 - **Elemental**
 - **3x Attack Infusion**
@@ -693,12 +701,20 @@ We DO however assume the Power Charm, obtained by doing the Double Ajarakan Aren
 - **Offensive Guard 3 // Element Attack 1**
 - **Master’s Touch**
 
+<div class="source-indent">
+
 **If you happen to have a godcharm here is the skill list instead**
+
+</div>
 
 - **Crit Boost 4, Master’s Touch, Offensive guard //** **element atk** **1, Critical eye 3**
 - **Crit Boost 3, Master’s Touch, Offensive guard //** **element atk** **1, Attack Boost 4**
 
+<div class="source-indent">
+
 **These two mathematically have the same DPS but the critical eye one is slightly better due to more affinity to upkeep Master’s touch**
+
+</div>
 
 **[Build Link](https://mhwilds.wiki-db.com/sim/#skills=Maximum%20Might%20Lv3%2CWeakness%20Exploit%20Lv5%2CAgitator%20Lv5%2CBurst%20Lv1%2CScorcher%20I%2CBlack%20Eclipse%20I%2CGuts%20(Tenacity)%2CAntivirus%20Lv3%2CBinding%20Counter%20I%2CFlayer%20Lv1%2COffensive%20Guard%20Lv3%2CWater%20Attack%20Lv1%2CMaster's%20Touch%20Lv1%2CLatent%20Power%20Lv2%2CCritical%20Boost%20Lv3&s=1&e=1&v=10&g=13&w=LV3-3-3%20Slot%20Weapon&ws=&d=0&rf=-100&rw=-100&rt=-100&ri=-100&rd=-100&l=200&wgs=Lord's%20Soul&wss=Gore%20Magala's%20Tyranny)** **Effective Raw: 538.37 DPS: 225.15**
 
@@ -721,11 +737,15 @@ Scorcher works regardless of elemental matchup. Most of the damage is fixed dama
 
 ![Sword and Shield Kyrie Verd - Odo 2 Jin 2 Gore 2 Lord Soul Build](/wilds/sword_and_shield/images/endgame-kyrie-verd-odo-2-jin-2-gore-2-lord-soul-build-1.webp)
 
+<div class="source-indent">
+
 **Armor: G. Ebony β+ / Dahaad γ / G. Ebony β+ / Dahaad γ / Gore β**
 
 **Charm: Weakness Exploit 3 (This set can’t run god charm)**
 
 **Weapon: Kyrie Verd (Gogmazios Artian)**
+
+</div>
 
 - **Elemental**
 - **3x Attack Infusion**
@@ -770,11 +790,15 @@ And thanks to AnneBotan for helping out with this iteration of the many more lin
 
 ![Sword and Shield B With Gore/Any](/wilds/sword_and_shield/images/endgame-with-gore-any-1.webp)
 
+<div class="source-indent">
+
 **Armor: Sororal α / Dahaad γ / Arkveld γ / Dahaad γ / Dahaad γ**
 
 **Charm: Latent Power 3 or** **[God Charm (God Charm is better)](#33-charms)**
 
 **Weapon: Kyrie Verd (Gogmazios Artian)**
+
+</div>
 
 - **Elemental**
 - **3x Attack Infusion**
@@ -788,18 +812,30 @@ And thanks to AnneBotan for helping out with this iteration of the many more lin
 - **Offensive Guard 3 // Element Attack 1**
 - **Master’s Touch**
 
+<div class="source-indent">
+
 **If you happen to have a godcharm here is the skill list instead**
+
+</div>
 
 - **Crit Boost 4, Master’s Touch, Offensive guard //** **element atk** **1, Critical eye 3**
 - **Crit Boost 3, Master’s Touch, Offensive guard //** **element atk** **1, Attack Boost 4**
 
+<div class="source-indent">
+
 **These two mathematically have the same DPS but the critical eye one is slightly better due to more affinity to upkeep Master’s touch**
+
+</div>
 
 **[Build Link](https://mhwilds.wiki-db.com/sim/#skills=Weakness%20Exploit%20Lv5%2CMaximum%20Might%20Lv3%2CGuts%20(Tenacity)%2COffensive%20Guard%20Lv3%2CMaster's%20Touch%20Lv1%2CAgitator%20Lv5%2CBurst%20Lv1%2CBlack%20Eclipse%20I%2CAntivirus%20Lv3%2CFlayer%20Lv2%2CBinding%20Counter%20I%2CCritical%20Boost%20Lv3%2CIce%20Attack%20Lv1%2CLatent%20Power%20Lv3&s=1&e=1&v=10&g=13&w=LV3-3-3%20Slot%20Weapon&ws=&d=0&rf=-100&rw=-100&rt=-100&ri=-100&rd=-100&l=200&wss=Gore%20Magala's%20Tyranny)**
 
 This is the cheapest 1% way to get gore magala in your set now. Before in TU4 it wasn’t possible without many compromises. We have come quite a long way from absolutely no Gore in 1% to some gore now.
 
+<div class="source-indent">
+
 Sororal armor is unlocked from doing Nadia’s sidequest chain where you have to kill 5 frenzied monsters. Then you do a Solo (No multiplayer) 9⭐-5 Tempered Gore Magala that is 2-Player scaled (100k hp) because Nadia is with you. Have fun with getting the armor. It is very fashionable and a very solid alternative sidegrade to Gore in many situations. (Also for future reference your support hunter will always scale up the monster HP as if you are doing multiplayer regardless and they do around 30-50 DPS, Nadia is around 60DPS)
+
+</div>
 
 This build works best with a godcharm with Wex. If you have a godcharm with Burst use Ark Y helm and Sororal Legs.
 
@@ -807,11 +843,15 @@ This build works best with a godcharm with Wex. If you have a godcharm with Burs
 
 ![Sword and Shield Kyrie Verd - Poverty Build (no Weapon Skill)](/wilds/sword_and_shield/images/endgame-kyrie-verd-poverty-build-no-weapon-skill-1.webp)
 
+<div class="source-indent">
+
 **Armor: G. Rathalos β+ / Dahaad γ / G. Rathalos β+ / Dahaad γ / Arkveld γ**
 
 **Charm: Weakness exploit 3 or** **[God Charm](#33-charms)**
 
 **Weapon: Kyrie Verd (Gogmazios Artian)**
+
+</div>
 
 - **Elemental**
 - **3x Attack Infusion**
@@ -825,20 +865,68 @@ This build works best with a godcharm with Wex. If you have a godcharm with Burs
 - **Offensive Guard 3 // Element Attack 1**
 - **Master’s Touch**
 
+<div class="source-indent">
+
 **If you happen to have a godcharm here is the skill list instead**
+
+</div>
 
 - **Crit Boost 4, Master’s Touch, Offensive guard //** **element atk** **1, Critical eye 3**
 - **Crit Boost 3, Master’s Touch, Offensive guard //** **element atk** **1, Attack Boost 4**
 
+<div class="source-indent">
+
 **These two mathematically have the same DPS but the critical eye one is slightly better due to more affinity to upkeep Master’s touch**
+
+</div>
 
 **[Build Link](https://mhwilds.wiki-db.com/sim/#skills=Weakness%20Exploit%20Lv5%2CMaximum%20Might%20Lv3%2CAgitator%20Lv5%2CBurst%20Lv1%2CGuts%20(Tenacity)%2COffensive%20Guard%20Lv3%2CWater%20Attack%20Lv1%2CCritical%20Boost%20Lv3%2CMaster's%20Touch%20Lv1%2CScorcher%20I%2CBinding%20Counter%20I%2CLatent%20Power%20Lv3%2CFlayer%20Lv2&s=1&e=1&v=10&g=13&w=LV3-3-3%20Slot%20Weapon&ws=&d=0&rf=-100&rw=-100&rt=-100&ri=-100&rd=-100&l=200)** **Effective Raw: 521.97 DPS: 223.36**
 
 This is an interim build if you’re not lucky enough to roll Gore Magala’s Tyranny // Lord’s Soul. Compared to the above Scorcher build, this build is missing 2% damage.
 
+<div class="source-indent">
+
 This build demonstrates that you can still achieve competitive damage even without rolling Gore Magala’s Tyranny and Lord’s Soul together. And somehow even better with AT Ark armor!
 
 The god rolls possible for Gogmazios Artian weapons are nice to think about, but for the most part, one good roll on either the Armor Set Skill or Group Set Skill will suffice, and you should only try to roll for both if you really want an endgame grind goal.
+
+</div>
+
+#### 3.2.5 Kyrie Verd - Poverty Build PRO MAX (no comfy allowed)
+
+![Kyrie Verd Poverty Build PRO MAX with Weakness Exploit 3](/wilds/sword_and_shield/images/endgame-kyrie-verd-poverty-pro-max.png)
+
+<div class="source-indent">
+
+**Armor: Sororal / Dahaad γ / Sororal / Dahaad γ / Dahaad γ**
+
+**Charm: Weakness exploit 3 (You can’t have godcharm with this)**
+
+**Weapon: Kyrie Verd (Gogmazios Artian)**
+
+</div>
+
+- **Elemental**
+- **3x Attack Infusion**
+- **Element Focus**
+- **2x Attack Boost EX // 2x Attack Boost III // Sharpness Boost EX**
+- **No Armor Set Skill // Group Set Skill**
+
+**Decorations:**
+
+- **Critical Boost 3**
+- **Offensive Guard 3 // Element Attack 1**
+- **Master’s Touch**
+
+[Build Link](<https://mhwilds.wiki-db.com/sim/#skills=Antivirus%20Lv3%2CWeakness%20Exploit%20Lv5%2CMaximum%20Might%20Lv3%2CBurst%20Lv1%2CCritical%20Boost%20Lv3%2CThunder%20Attack%20Lv1%2CMaster's%20Touch%20Lv1%2COffensive%20Guard%20Lv3%2CBlack%20Eclipse%20II&s=1&e=1&v=10&g=13&w=LV3-3-3%20Slot%20Weapon&ws=&d=0&rf=-100&rw=-100&rt=-100&ri=-100&rd=-100&l=200>) · [Original set](https://docs.google.com/document/d/1AUrozQQ77v71PAN-HkXdCjHSzC4QM0zFlDmT6RhEZSM/edit?tab=t.v9khlcyeftgz#heading=h.thvfhuzbizth)
+
+Sorry for not working on this build for so long. It has been withheld from publishing it for a long while now due to me just forgetting about it ever…since TU4.5 launched….. - PokerDew
+
+<div class="source-indent">
+
+This build is great for having gore magala 2P in the build at any means possible, objectively the best poverty version, but least comfortable, the DPS difference of this build and the Poverty above is negligible, they are practically the same DPS, just the usual argument of less overall affinity to feed Master’s Touch tradeoff for some 1 slots or none at all for better sharpness economy.
+
+</div>
 
 ### 3.3 Charms
 
@@ -881,11 +969,15 @@ Mfw most of these is now made by Fox our newest collaborator, per usual these bu
 
 ![Sword and Shield The After Gog, Gog (Anti Gog Phase 3)](/wilds/sword_and_shield/images/endgame-the-after-gog-gog-anti-gog-phase-3-1.webp)
 
+<div class="source-indent">
+
 **Armor: Sororal A / Gogmazios A / Dahaad Y / Gogmazios A / Arkvulcan Y**
 
 **Charm: Weakness exploit 3 (Preferably, Critical Element 3 - Burst 1/Weakness Exploit 1 godcharm)**
 
 **Weapon: Kyrie Verd (Gogmazios Artian)**
+
+</div>
 
 - **Dragon**
 - **3x Attack Infusion**
@@ -903,6 +995,8 @@ Mfw most of these is now made by Fox our newest collaborator, per usual these bu
 
 Welcome to the start of Fox’s anti monster emporium. This is the single moment where Charge Master gets a moment to shine, the entire focus behind this build is taking advantage of Phase 3 Gog’s ridiculous elemental hitzone values. 55 Dragon when in gaseous form, 65 when in red nova. Build plays just like usual, use lateral and chop positioning to spam ECC as much as possible for big dps spikes. Gog is predictable enough and has so many openings that this is an easy thing to accomplish.
 
+<div class="source-indent">
+
 Your Nova opening will look like the following in order to squeeze out as much dps as possible in the small opening
 
 **Lateral Combo &gt; ECC &gt; Rising Slash &gt; Lateral Combo &gt; ECC &gt; Rising Slash &gt; Lateral Combo &gt; Reaper &gt; ECC**
@@ -910,6 +1004,8 @@ Your Nova opening will look like the following in order to squeeze out as much d
 For Phase 1, you can either use the Gorecher meta set with a fire sns, which will be slightly better. Or this same build but with the following Gogma Artian and weapon decos.
 
 **Weapon: Kyrie Verd (Gogmazios Artian)**
+
+</div>
 
 - **Fire**
 - **3x Attack Infusion**
@@ -923,17 +1019,25 @@ For Phase 1, you can either use the Gorecher meta set with a fire sns, which wil
 - **Critical Eye 3**
 - **Razer Sharp 3 // Handicraft 1**
 
+<div class="source-indent">
+
 Isn’t it funny how you need to kill lots of Gog to grind Gog faster lmao. and not like any interim build will give you any better performance than your meta or poverty build by the way ONLY THIS BUILD is better than the rest for Gogma and only on 3rd phase hitzones -PokerDew
+
+</div>
 
 ### 5.2 We got Bad Blood (Anti AT Nu Udra)
 
 ![Sword and Shield We got Bad Blood (Anti AT Nu Udra)](/wilds/sword_and_shield/images/endgame-we-got-bad-blood-anti-at-nu-udra-1.webp)
+
+<div class="source-indent">
 
 **Armor: Udra B / Udra Y / Udra Y / Udra Y / Sororal A**
 
 **Charm: Weakness Exploit 3 or God Charm (Highly Preferred)**
 
 **Weapon: Kyrie Verd (Gogmazios Artian)**
+
+</div>
 
 - **Water**
 - **3x Attack Infusion**
@@ -949,19 +1053,27 @@ Isn’t it funny how you need to kill lots of Gog to grind Gog faster lmao. and 
 
 **[Build Link](https://mhwilds.wiki-db.com/sim/?hl=en#skills=Resentment%20Lv5%2CWeakness%20Exploit%20Lv5%2CCritical%20Boost%20Lv4%2CCounterstrike%20Lv3%2CCritical%20Eye%20Lv3%2COffensive%20Guard%20Lv3%2CMaximum%20Might%20Lv3%2CAntivirus%20Lv3%2CBurst%20Lv2%2CAmbush%20Lv1%2CStamina%20Surge%20Lv1%2CPartbreaker%20Lv1%2CMaster's%20Touch%20Lv1%2CWater%20Attack%20Lv1%2CBad%20Blood%20II%2CGuts%20(Tenacity)%2CBlack%20Eclipse%20I&s=1&e=1&v=10&g=13&w=LV3-3-3%20Slot%20Weapon&ws=&d=0&rf=-100&rw=-100&rt=-100&ri=-100&rd=-100&l=200&wss=Gore%20Magala's%20Tyranny)** **Effective Raw:** **565.78** **DPS: 249.93**
 
+<div class="source-indent">
+
 This is probably simultaneously the situationally strongest SNS build in the game, while being the most annoying to use in any capacity. For this build there are two lines of thought, you can either use a cold drink and not take the oilwell heat DOT, this gives you ~80% Resentment and Bad blood uptime using his fire aura DOT to proc it. Or you can run without one to bump that uptime to ~95-100%, note that either way you will be constantly taking damage throughout the fight so I wouldn't use this build unless you're very confident in your ability to both not get hit, and weave max pots into your attacks.
 
 Bad Blood is where quite a bit of a dps increase is, doing 85% of a hitzones value as damage every 2 seconds while resentment is active. - Fox
 
+</div>
+
 ### 5.3 Phat Fish Near You (Anti Uth Duna)
 
 ![Sword and Shield Phat Fish Near You (Anti Uth Duna)](/wilds/sword_and_shield/images/endgame-phat-fish-near-you-anti-uth-duna-1.webp)
+
+<div class="source-indent">
 
 **Armor: Arkvulcan Y / Sororal A / Gogmazios A / Dahaad Y / Gogmazios A**
 
 **Charm: Weakness Exploit 3 or** **[God Charm](#33-charms)** **(Highly Preferred)**
 
 **Weapon: Kyrie Verd (Gogmazios Artian)**
+
+</div>
 
 - **Thunder**
 - **3x Attack Infusion**
@@ -981,17 +1093,25 @@ Simple in practice, chop dodge the flops when Duna is veiled into ECC using the 
 
 ![Sword and Shield Phat Fish Near You (Anti Uth Duna) 2](/wilds/sword_and_shield/images/endgame-phat-fish-near-you-anti-uth-duna-2.webp)
 
+<div class="source-indent">
+
 I will never forget this peak ever again 🥀🥀🥀. 2nd aerial slam hitboxes, which you can’t offset btw lmao. hyperarmor it while eating a lot of HP is the only way to do so (or idk be smart and use flash pods) [(Video Link)](https://streamable.com/d5qrso) or even smarter and just backhop it 4head. -PokerDew
+
+</div>
 
 ### 5.4 PLAYING PLD IN MHWILDS???? - Anti Omega Planetes (Enmity Grabber)
 
 ![Sword and Shield PLAYING PLD IN MHWILDS???? - Anti Omega Planetes (Enmity Grabber)](/wilds/sword_and_shield/images/endgame-playing-pld-in-mhwilds-anti-omega-planetes-enmity-grabber-1.webp)
+
+<div class="source-indent">
 
 **Armor: Dahaad Y / Dahaad Y / Gogmazios A / Sororal A / Gogmazios A**
 
 **Charm: Burst 3 or Razer Sharp/Agi** **[God Charm](#33-charms)** **(Highly Preferred)**
 
 **Weapon: Kyrie Verd (Gogmazios Artian)**
+
+</div>
 
 - **Thunder**
 - **3x Attack Infusion**
@@ -1009,7 +1129,11 @@ I will never forget this peak ever again 🥀🥀🥀. 2nd aerial slam hitboxes,
 
 Omega has a really weird head hitzone being a 45 Sharp/ 25 Thunder split. This results in perhaps the weirdest dps skew in the game in terms of point efficiency. Attack plan is simple, hit head, PG the lasers using that Guard Up 1 to proc OFG. If you’re going to be attacking back legs instead of enmity grabbing, then use Gorecher with a Thunder Gog weapon instead.
 
+<div class="source-indent">
+
 Don’t worry about the Razor Sharp, as long as you sharpen in between each area transition and in the bubble right after the Nercylla clone you shouldn’t drop out of white. - Fox
+
+</div>
 
 ![Sword and Shield PLAYING PLD IN MHWILDS???? - Anti Omega Planetes (Enmity Grabber) 2](/wilds/sword_and_shield/images/endgame-playing-pld-in-mhwilds-anti-omega-planetes-enmity-grabber-2.webp)
 
@@ -1019,11 +1143,15 @@ Wait, I don't recall fighting Omega like this. Who's doing this?????
 
 ![Sword and Shield Eclipse Passed (Anti Gore Magala)](/wilds/sword_and_shield/images/endgame-eclipse-passed-anti-gore-magala-1.webp)
 
+<div class="source-indent">
+
 **Armor: G. Rathalos B+ / Dahaad Y / G. Rathalos B+ / Dahaad Y / Rathalos B+**
 
 **Charm: Weakness Exploit 3 or** **[God Charm](#33-charms)** **(Highly Preferred)**
 
 **Weapon: Kyrie Verd (Gogmazios Artian)**
+
+</div>
 
 - **Fire**
 - **3x Attack Infusion**
@@ -1045,11 +1173,15 @@ The principle behind this is it’s just Gorecher, but you’re dropping the Gor
 
 ![Sword and Shield The Ever-Rejuvenating, Zoh Shia](/wilds/sword_and_shield/images/endgame-the-ever-rejuvenating-zoh-shia-1.webp)
 
+<div class="source-indent">
+
 **Armor: Zoh Shia β / Zoh Shia β / Dahaad γ / Gore β / Dahaad γ**
 
 **Charm: Weakness exploit 3 (Can’t use godcharm)**
 
 **Weapon: Kyrie Verd (Gogmazios Artian)**
+
+</div>
 
 - **Elemental**
 - **3x Attack Infusion**
@@ -1065,11 +1197,15 @@ The principle behind this is it’s just Gorecher, but you’re dropping the Gor
 
 **[Build Link](https://mhwilds.wiki-db.com/sim/showpb/ChFOdW1pbm91cyBDcm93biDOshISTnVtaW5vdXMgU2hyb3VkIM6yGhVEYWhhYWQgU2hhcmRicmFjZXMgzrMiDEdvcmUgQ29pbCDOsSoWRGFoYWFkIFNoYXJkZ3JlYXZlcyDOszIUQ2hhbGxlbmdlciBDaGFybSBJSUlCE0xWMy0zLTMgU2xvdCBXZWFwb26CARkKFUdvcmUgTWFnYWxhJ3MgVHlyYW5ueRABggEPCgtMb3JkJ3MgU291bBABShMKD0NoYWluIEpld2VsIFszXRABShoKFkNyaXRpY2FsIEpld2VsIElJSSBbM10QAUoaChZHdWFyZGlhbiBKZXdlbCBJSUkgWzNdEAFKFQoRTWFzdGVyeSBKZXdlbCBbM10QAUoUChBNaWdodHkgSmV3ZWwgWzJdEANKEgoOU2FuZSBKZXdlbCBbMV0QAkoYChRUZW5kZXJpemVyIEpld2VsIFszXRAC?hl=en)** **Effective Raw: 507.95 DPS: 201.2**
 
+<div class="source-indent">
+
 At this point PokerDew made up new names for a cooler looking Zoh Shia 2 set. It’s the same set with like, Tiny touch of 1 slot improvement towards recovery speed so the effects of Zoh Shia will activate sooner.
 
 You may think the DPS is tad bit low but rest assured these numbers as per above in the meta set stated it can fluctuate a lot in a real game, In real hunts most casual can get around 50-70 DPS and for more skilled player 100+ DPS so don’t sweat over it too much.
 
 The cooler name is actually a reference to a certain mermaid in the Cray universe lol - PokerDew
+
+</div>
 
 ### 5.7 The Pinnacle of Wide-Range Build feat.DPS [God Charm]
 
@@ -1079,13 +1215,21 @@ ALSO THERE'S A NORMAL NO GODCHARM NO GORE/SOUL VERSION IN THE FOOTNOTES REEEEEEE
 
 ![Sword and Shield The Pinnacle of Wide-Range Build feat.DPS [God Charm]](/wilds/sword_and_shield/images/endgame-the-pinnacle-of-wide-range-build-feat-dps-god-charm-1.webp)
 
+<div class="source-indent">
+
 **Armor: Arkveld γ / Dahaad γ / G. Arkveld β / Dahaad γ / Gore magala β**
 
 **Charm: Master’s Touch 1 Wide Range 4 or Wide Range 2-4 with relevant 1 slots and skills (Or Friendship V charm by dropping Shockproof or 1 Antivirus)**
 
+</div>
+
 **Decos: Burst x1, Maximum Might x3, Weakness Exploit x3, Wide-Range x1, Free Meal x3, Antivirus x2, Speed eating x2**
 
+<div class="source-indent">
+
 **Weapons: Kyrie Verd (Gogmazios Artian)**
+
+</div>
 
 - **Elemental**
 - **3x Attack Infusion**
@@ -1101,7 +1245,11 @@ ALSO THERE'S A NORMAL NO GODCHARM NO GORE/SOUL VERSION IN THE FOOTNOTES REEEEEEE
 
 **[Build Link](https://mhwilds.wiki-db.com/sim/#skills=Maximum%20Might%20Lv3%2CWeakness%20Exploit%20Lv5%2CAgitator%20Lv5%2CBurst%20Lv1%2CGuts%20%28Tenacity%29%2CCritical%20Boost%20Lv3%2COffensive%20Guard%20Lv3%2CMaster%27s%20Touch%20Lv1%2CWide-Range%20Lv5%2CFree%20Meal%20Lv3%2CBlack%20Eclipse%20I%2CSpeed%20Eating%20Lv2%2CShock%20Absorber%20Lv1%2CAntivirus%20Lv3%2CBinding%20Counter%20I&s=1&e=1&v=10&g=13&w=LV3-3-3%20Slot%20Weapon&ws=&d=0&rf=-100&rw=-100&rt=-100&ri=-100&rd=-100&l=200&wgs=Lord%27s%20Soul&wss=Gore%20Magala%27s%20Tyranny)** **Effective Raw: 522.72 DPS: 206.88**
 
+<div class="source-indent">
+
 If you don’t have a good charm. Use Friendship V Charm and drop Shockproof or 1 level of Antivirus. Don’t go lower than 2 Antivirus.
+
+</div>
 
 Also courtesy of Dave, [Here](https://mhwilds.wiki-db.com/sim/?hl=en#skills=Weakness%20Exploit%20Lv5%2CMaximum%20Might%20Lv3%2CBurst%20Lv1%2CShock%20Absorber%20Lv1%2CWide-Range%20Lv5%2CFree%20Meal%20Lv3%2CGuts%20(Tenacity)%2CScorcher%20I%2CSpeed%20Eating%20Lv2%2CBinding%20Counter%20I%2CCritical%20Boost%20Lv3%2COffensive%20Guard%20Lv3%2CWater%20Attack%20Lv1%2CMaster's%20Touch%20Lv1%2CAgitator%20Lv5&s=1&e=1&v=10&g=13&w=LV3-3-3%20Slot%20Weapon&ws=&d=0&rf=-100&rw=-100&rt=-100&ri=-100&rd=-100&l=200) is another Wide range build without Gog weapon rng and doesn’t require a godcharm. You do lose some speed eating. (27/06/2025 Amendment, I make it even better now -PokerDew)
 
@@ -1115,9 +1263,13 @@ Also Since Scorcher is only like around 5% of our DPS and it ruin the 1 slot Eco
 
 (Dont ask what the weird deco setup is its weird trying to force armor set searcher to get the exact decos alright)
 
+<div class="source-indent">
+
 **Armor: G. Rathalos β+ / Gogmazios β / G. Rathalos β+ / G. Rathalos β+ / Gogmazios α**
 
 **Charm:** **[God Charm](#33-charms)** **with Master’s Touch or Offensive Guard**
+
+</div>
 
 **Weapon: Blazing Mikal**
 
@@ -1128,24 +1280,36 @@ Also Since Scorcher is only like around 5% of our DPS and it ruin the 1 slot Eco
 
 **[Build Link](https://mhwilds.wiki-db.com/sim/?hl=en#skills=Weakness%20Exploit%20Lv5%2CBurst%20Lv1%2CMaximum%20Might%20Lv3%2CAntivirus%20Lv3%2COffensive%20Guard%20Lv3%2CShock%20Absorber%20Lv1%2CMaster's%20Touch%20Lv1%2CScorcher%20II%2CMutual%20Hostility%20I%2CAgitator%20Lv5%2CCritical%20Boost%20Lv3&s=1&e=1&v=10&g=13&w=LV3-2-1%20Slot%20Weapon&ws=&d=0&rf=-100&rw=-100&rt=-100&ri=-100&rd=-100&l=200)** **Effective Raw and DPS: Depending on your skill level.**
 
+<div class="source-indent">
+
 Ever found that you were stuck in Iron ELO in Monster Hunter and you need that OP build that can carry you straight to Challenger Speedrunner rank?
 
 Have you ever needed to play Monster Hunter with only one hand for some reason?
 
 Do you feel like the new Arch Tempered monsters, Savage Omega and other endgame challenges are leaving you behind?
 
+</div>
+
 Fear no more, because Whiteflame Scorcher will raise your hunting performance level to that of the pros. Results guaranteed within 30 days or… well you don’t get any money back, but it’s a build that scales extremely hard with your skill, or rather, your lack of it.
 
 The average proc damage of Whiteflame + Scorcher 4 is about 100 damage give and take. This occurs every 6 - 8 seconds. As long as you’re putting in the bare minimum of effort and hitting the monster every 3 - 4 seconds, you will at least have a guaranteed DPS of 14 on top of your own DPS.
 
+<div class="source-indent">
+
 If you’ve been using a DPS meter:
+
+</div>
 
 - If your DPS is around 35 or below with TU3 meta builds (aka killing AT Nu Udra in &gt; 22 minutes): this build will outperform whatever is in the main section. This build is hence good for players who are new to SnS and don’t want to or can’t craft Gogma Artian weapons, or casual players.
 - If your DPS is 40 or higher, this build won’t outperform the typical Scorcher 2 or Scorcher 4 build. The better you are, the more damage you’ll be missing out when using Whiteflame Scorcher vs the conventional meta sets, but it’s not a massive amount (5 - 10%).
 
+<div class="source-indent">
+
 A god charm with either Master’s Touch or Offensive Guard is highly recommended for Blazing Mikal, since it doesn’t have as many weapon decoration slots compared to Artian weapons.
 
 If you don’t have a God charm, don’t fret though, because you can still use the build with a craftable charm. Use the Latent Power charm instead. The weapon decorations to use would be Master’s Touch and Critical Boost, forgoing Offensive Guard.
+
+</div>
 
 ![Sword and Shield [Whiteflame + Scorcher 4] DOINB DAMAGE HACK? 怪物猎人 400 DPS 24 MIN 3](/wilds/sword_and_shield/images/endgame-whiteflame-scorcher-4-doinb-damage-hack-400-dps-24-min-3.webp)
 
@@ -1165,9 +1329,13 @@ Fig 5.3.A - BK’s VERY assuring words endorsing this set.
 
 **[Build Link No.3](https://mhwilds.wiki-db.com/sim/#skills=Maximum%20Might%20Lv3%2CWeakness%20Exploit%20Lv5%2CAgitator%20Lv5%2CBurst%20Lv1%2CGuts%20(Tenacity)%2CBinding%20Counter%20I%2CProtein%20Fiend%20I%2CBlack%20Eclipse%20I%2CAntivirus%20Lv3%2CSpeed%20Eating%20Lv2&s=1&e=1&v=10&g=13&w=&ws=&d=0&rf=-100&rw=-100&rt=-100&ri=-100&rd=-100&l=200&wgs=Lord's%20Soul&wss=Gore%20Magala's%20Tyranny)** **XuWu 2 Odo 2 Gog 2 &lt;- If you have Odogaron as your Weapon active skills**
 
+<div class="source-indent">
+
 **Charms: Please go look at the build link but some sets need and don't need it. [the god charm]**
 
 **Weapons: Kyrie Veld (Gogmazios Artian)**
+
+</div>
 
 - **Elemental**
 - **3x Attack Infusion**
@@ -1181,10 +1349,16 @@ Fig 5.3.A - BK’s VERY assuring words endorsing this set.
 - **Offensive Guard 3 // Element attack 1**
 - **Master’s Touch**
 
+<div class="source-indent">
+
 **If you happen to have a godcharm here is the skill list instead**
+
+</div>
 
 - **Crit Boost 4, Master’s Touch, Offensive guard //** **element atk** **1, Critical eye 3**
 - **Crit Boost 3, Master’s Touch, Offensive guard //** **element atk** **1, Attack Boost 4**
+
+<div class="source-indent">
 
 **These two mathematically have the same DPS but the critical eye one is slightly better due to more affinity to upkeep Master’s touch**
 
@@ -1192,29 +1366,51 @@ Fig 5.3.A - BK’s VERY assuring words endorsing this set.
 
 This set is the reason why the TU4 guide was delayed. Thank you TDS\_Judaulul for making us spend more time working on the guides. His YT apology video will be linked [here](https://youtu.be/sb_9ku4X_E4).
 
+</div>
+
 By the way, this set performs very similarly to the current non-Scorcher meta set, in case you have doubts on Xu Wu Vigor.
+
+<div class="source-indent">
 
 For how to use this build first off, Xu Wu set bonus or Protein fiend has a duration of 3 minutes. Assuming you carry around 5 well-done steak that is 15 mins worth of Protein fiend uptime.
 
+</div>
+
 Only start eating Steak as soon as you are in a fight and try to keep track of 3 mins in your head. You can use the meal countdown timer to help track the time.
+
+<div class="source-indent">
 
 Consuming rare steak also works for the set bonus. You can carry up to 10 rare steaks, so in total that means 15 steaks and 45 whole minutes of uptime!
 
 This set is in no way a really that comfortable way to play this game, however for speedrunner it may open you up with some of the weirder ways to optimize fights. I don’t know??? go yell at TDS\_judaulul for this.
 
+</div>
+
 ![Sword and Shield Protein Fiend [Godcharm] 2](/wilds/sword_and_shield/images/endgame-protein-fiend-godcharm-2.webp)
 
+<div class="source-indent">
+
 Fig 5.4A After you finish the hunt with this set, you Oguri fat.
+
+</div>
 
 ### 5.10 The REturn of Convert Element [Godcharm]
 
 ![Sword and Shield The REturn of Convert Element [Godcharm]](/wilds/sword_and_shield/images/endgame-the-return-of-convert-element-godcharm-1.webp)
 
+<div class="source-indent">
+
 **Armor: G. Rathalos β+ / Arkveld γ / G. Rathalos β+ / Dahaad γ / Sororal α**
+
+</div>
 
 **Charm:** **[God Charm](#33-charms)**
 
+<div class="source-indent">
+
 **Weapons: Kyrie Verd (Gogmazios Artian)**
+
+</div>
 
 - **Elemental**
 - **3x Attack Infusion**
@@ -1230,7 +1426,11 @@ Fig 5.4A After you finish the hunt with this set, you Oguri fat.
 
 **[Build Link](https://mhwilds.wiki-db.com/sim/#skills=Guts%20%28Tenacity%29%2CWeakness%20Exploit%20Lv5%2CMaximum%20Might%20Lv3%2CBurst%20Lv1%2CAgitator%20Lv5%2CBlack%20Eclipse%20I%2CScorcher%20I%2CConvert%20Element%20Lv3%2CMaster%27s%20Touch%20Lv1%2COffensive%20Guard%20Lv3%2CAntivirus%20Lv3%2CCritical%20Boost%20Lv4%2CCritical%20Eye%20Lv3%2CFire%20Attack%20Lv1&s=1&e=1&v=10&g=13&w=LV3-3-3%20Slot%20Weapon&ws=&d=0&rf=-100&rw=-100&rt=-100&ri=-100&rd=-100&l=200&wgs=Lord%27s%20Soul&wss=Gore%20Magala%27s%20Tyranny)** **Effective Raw: 533.54, DPS: 230.227\***
 
+<div class="source-indent">
+
 The vision of the grassland didn’t lie, here lieth the Build This build will have the DPS in asterisk due to BK calculation of Convert Element at BEST CASE SCENARIO and the effectiveness of this skill directly relate to the player skill and monster moveset as well, as some monster may have better moveset suited to exploit this niche more than others.
+
+</div>
 
 For details of the Convert element skill you can go [here](#244-convert-element).
 
@@ -1242,9 +1442,13 @@ For details of the Convert element skill you can go [here](#244-convert-element)
 
 ###
 
+<div class="source-indent">
+
 **Armor: Omega α / AT Nu Udra / Gogmazios β / AT Jin Dahaad / Blagonga β+**
 
 **Charm: Master’s Touch 1 Wex/Agi/ 1 or Weakness exploit 3**
+
+</div>
 
 **Weapons: Kyrie Verd (Gogmazios Artian) with Omega resonance and Lord soul as active skills**
 
@@ -1258,9 +1462,13 @@ Now with the newest update being cheaper and doesn't require a godcharm to make 
 
 ![Sword and Shield La Zorra y el Sergio](/wilds/sword_and_shield/images/endgame-la-zorra-y-el-sergio-1.webp)
 
+<div class="source-indent">
+
 **Armor: Mizutsune β+ / Dahaad γ / Seregios β / Dahaad γ / Mizutsune β+**
 
 **Charm: Weakness exploit 3 charm (Can’t God Charm this one)**
+
+</div>
 
 **Weapons: Kyrie Verd (Gogmazios Artian) With Seregios’s Tenacity and Lord soul as active skills**
 
@@ -1268,15 +1476,23 @@ Now with the newest update being cheaper and doesn't require a godcharm to make 
 
 What happened is I don’t know, the Fox and the sergio are now together and now you have to basically juggle max might, Jin buff, Adren rush, Mizu bubbly dance for more Evade win to dodge.
 
+<div class="source-indent">
+
 The improvement I made is now you get to juggle more skills like Jin Dahaad into the mix as well if you feel like uptime maxxing isn’t enough for you here is the build.
+
+</div>
 
 ### 6.3 Digging yourself even Deeper than before [God Charm]
 
 ![Sword and Shield Digging yourself even Deeper than before [God Charm]](/wilds/sword_and_shield/images/endgame-digging-yourself-even-deeper-than-before-god-charm-1.webp)
 
+<div class="source-indent">
+
 **Armor: AT Rey / Zoh Shia (Numinous) B / G.Arkveld B / AT Rey** **/ AT** **Uth Duna**
 
 **Charm: Master’s Touch 1 Weakness exploit 1 Charm or anything with WEX 1 and some 1 slots.**
+
+</div>
 
 **Weapons: Isn’t the whole point of using this build is the pickaxe?**
 
@@ -1331,7 +1547,11 @@ TU1 changed/added a couple of things:
 
 #### 7.3.1 TU3.5 - AT Nu Udra
 
+<div class="source-indent">
+
 Nothing happened :) it was a bad dream
+
+</div>
 
 ### 7.4 TU4 - Gogmazios & AT Jin Dahaad Update
 

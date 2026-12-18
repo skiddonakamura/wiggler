@@ -1,4 +1,5 @@
 ---
+import '../styles/weapon-sources.css';
 import GuideNavigation from './GuideNavigation.astro';
 import {
 	gameConfigs,
@@ -9,6 +10,16 @@ import {
 const guideRoute = parseWeaponPagePath(Astro.url.pathname);
 const game = guideRoute && gameConfigs.find((entry) => entry.slug === guideRoute.game);
 const weapon = guideRoute && weaponConfigBySlug[guideRoute.weapon];
+function sourceStyle(route: typeof guideRoute) {
+	if (!route || route.game !== 'wilds' || route.section === 'data') return;
+	const { weapon, section } = route;
+	if (weapon === 'bow' || weapon === 'lance') return;
+	if (weapon === 'insect_glaive') return 'glaive';
+	if (weapon === 'dual_blades') return 'blades';
+	if (weapon === 'switch_axe' || (weapon === 'hammer' && section === 'guide')) return 'legacy';
+	if (weapon === 'hammer' && section === 'progression') return 'doc-hammer-progression';
+	return 'doc-' + weapon;
+}
 const title = Astro.locals.starlightRoute.entry.data.title;
 const publication = Astro.locals.starlightRoute.entry.data.publication;
 ---
@@ -17,7 +28,7 @@ const publication = Astro.locals.starlightRoute.entry.data.publication;
 	guideRoute && game && weapon && (
 		<>
 			<GuideNavigation variant="tabs" />
-			<p class="guide-context">{game.label} · {weapon.label}</p>
+			<p class="guide-context" data-source-style={sourceStyle(guideRoute)}>{game.label} · {weapon.label}</p>
 		</>
 	)
 }

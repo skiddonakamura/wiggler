@@ -17,18 +17,22 @@ Contact Jackscin. Ping me in Monster Hunter Gathering Hall or Monster Hunter Hub
 ## 2. Build Guide Assumptions
 ### 2.1 Skill Priority
 #### 2.1.1 Armour Skill Priority
-| Priority | Skill | Notes |
-| --- | --- | --- |
-| 1 | Weakness Exploit | Crit skills are essential since Greatsword is a raw focused weapon through and through. And since they are on the armour set they don’t take away what we need on our weapon. |
-| 1 | Latent Power | Crit skills are essential since Greatsword is a raw focused weapon through and through. And since they are on the armour set they don’t take away what we need on our weapon. |
-| 1 | MM3 | Crit skills are essential since Greatsword is a raw focused weapon through and through. And since they are on the armour set they don’t take away what we need on our weapon. |
-| 1* | Agitator | Crit skills are essential since Greatsword is a raw focused weapon through and through. And since they are on the armour set they don’t take away what we need on our weapon. |
-| 1 | Counterstrike | +25 raw for 45 seconds on Hyper Armor/Offset trades |
-| 1 | Burst | +10 total raw. 5 raw initially for attacking. Another 5 for attacking consecutively within the next 5 seconds. |
-| 2 | Flayer | Everso slightly makes wounds easier to appear, and does a fixed 140 damage. Over the course of a 3-4 minute hunt, you’ll get 3-4 of these procs. *(Doesn’t proc on Kick, Tackle, Focus Strikes after doing a charge slash, and Cross-Up Slash)* |
-| 2 | Convert Element | Similarly to Flayer, this is a fixed damage proc that consistently happens over the length of a hunt. 150+ per proc. |
-| 2 | Earplugs | Comfort and/or additional damage opening on roars. |
-| 2 | Resentment | Additional damage when you have recoverable damage.<br />Perfect synergy with Darkside (if you use True Shadowbringer) |
+
+<table>
+<thead><tr><th>Priority</th><th>Skill</th><th>Notes</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>Weakness Exploit</td><td rowspan="4">Crit skills are essential since Greatsword is a raw focused weapon through and through. And since they are on the armour set they don’t take away what we need on our weapon.</td></tr>
+<tr><td>1</td><td>Latent Power</td></tr>
+<tr><td>1</td><td>MM3</td></tr>
+<tr><td>1*</td><td>Agitator</td></tr>
+<tr><td>1</td><td>Counterstrike</td><td>+25 raw for 45 seconds on Hyper Armor/Offset trades</td></tr>
+<tr><td>1</td><td>Burst</td><td>+10 total raw. 5 raw initially for attacking. Another 5 for attacking consecutively within the next 5 seconds.</td></tr>
+<tr><td>2</td><td>Flayer</td><td>Everso slightly makes wounds easier to appear, and does a fixed 140 damage. Over the course of a 3-4 minute hunt, you’ll get 3-4 of these procs. <em>(Doesn’t proc on Kick, Tackle, Focus Strikes after doing a charge slash, and Cross-Up Slash)</em></td></tr>
+<tr><td>2</td><td>Convert Element</td><td>Similarly to Flayer, this is a fixed damage proc that consistently happens over the length of a hunt. 150+ per proc.</td></tr>
+<tr><td>2</td><td>Earplugs</td><td>Comfort and/or additional damage opening on roars.</td></tr>
+<tr><td>2</td><td>Resentment</td><td>Additional damage when you have recoverable damage.<br />Perfect synergy with Darkside (if you use True Shadowbringer)</td></tr>
+</tbody>
+</table>
 
 *Fig. 2.1A - Offensive Armour Skill Priority*
 #### 2.1.2 Weapon Skill Priority

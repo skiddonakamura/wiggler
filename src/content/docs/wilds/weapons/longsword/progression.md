@@ -18,7 +18,7 @@ The Sets themselves aim to support you, from the start of the game all the way u
 
 ## 2. Story Progression Guide
 
-#### Chapter 1
+### Chapter 1
 
 Monster Hunter Wilds Progression has a very short Low Rank Story, that consists of a total of 20 hunts. The only thing Longsword needs early on is Quick Sheathe. Arms and Waist dont matter, so feel free to choose whatever.
 
@@ -28,7 +28,7 @@ Fig. 2.1A - Chapter 1 Prog Set
 
 Lala Barina LS is available early and comes with decent sharpness and free Paralysis.
 
-#### Chapter 2
+### Chapter 2
 
 Nerscylla LS comes with Power Prolonger 2, which is nice for staying in Red Spirit. However, you can upgrade the Lala Barina LS for the paralysis,
 
@@ -38,7 +38,7 @@ Fig. 2.2A - Chapter 2 Prog Set
 
 Rey Tonitrus and Quematric Lima II are further upgrade options before Chapter 3.
 
-#### Chapter 3
+### Chapter 3
 
 Chapter 3 unlocks the Quick Sheathe Talisman. Grab it as it will be used throughout progression.
 
@@ -56,7 +56,7 @@ Fig. 2.3A - Final LR Set
 
 ## 3. Early Post-Game Progression Guide
 
-#### HR10
+### HR10
 
 Upgrade your Quick Sheathe Charm.
 
@@ -72,7 +72,7 @@ Fig. 3.1B - HR 10 Prog Set
 
 From this point on, slot any Razor Sharp/Handicraft decos that drop.
 
-#### HR20
+### HR20
 
 Farm the Rathalos Coil, which gives Adrenaline Rush 2. This is +15 raw upon a successful dodge, and it works with Foresight Slash. The weapon of choice is Rathalos LS, with better attack and sharpness than Rathian.
 
@@ -92,7 +92,7 @@ After doing them, you should be well on your way to Hunter Rank 40, which is the
 
 ## 4. Late Post-Game Progression Guide
 
-#### HR30:
+### HR30:
 
 Gore Magala unlocks after hunting Jin Dahaad and the other Apexes, and its set bonus with Antivirus 3 gives a nice 25% affinity. Only a single Quick Sheathe decoration is considered for now, but slot any decent decorations you have. If you still don’t have a QS deco yet for some reason, swap Ebony Helm for Alloy.
 
@@ -102,7 +102,7 @@ Lala Barina LS is used here for the good raw, sharpness, and Paralysis.
 
 Fig. 4.1A - HR 30 Prog Set
 
-#### HR40:
+### HR40:
 
 Upgrade your Weakness Exploit Charm, Hunter Symbol III needs Tier 3 Tempered Investigations.
 

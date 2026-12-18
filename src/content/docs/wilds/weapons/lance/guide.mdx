@@ -19,13 +19,13 @@ import ControlCombo from '@components/ControlCombo.astro';
 
 Combos are an essential part of lance gameplay in all Monster Hunter games. Lance typically allows three actions before resetting the combo tree. In Wilds specifically, we gain many new options to reset combos beyond the standard back hop or guard dash.
 
-#### Understanding Combo Mechanics
+### Understanding Combo Mechanics
 
 Charge Counter adds an additional layer to lance's combo system, as its power increases depending on how far you are into the combo. In some situations, you might want to use a slower or less powerful attack just to reach the final red level of Charged Counter at the optimal time.
 
 While in focus mode (<ControlDisplay action="focus_mode" />), mid thrusts (<ControlDisplay action="attack_primary" />) allow you to strafe in all four directions, enabling small movement adjustments while attacking. High thrusts let you turn in any direction and reach higher targets, which is sometimes required to properly hit monster hitzones.
 
-#### Neutral
+### Neutral
 
 With the august balance update, we saw massive buffs to the the wide sweep, both a raw and elemental damage increase, and when you perform it as the second attack in your combo, the third poke will come out way faster.
 
@@ -43,33 +43,42 @@ All possible combos in Wilds perform similarly, but here's the ones that stand o
 
 With the buffs to the triple thrust finisher in Title Update 4, looping <code>Mid Thrust -&gt; Wide Sweep -&gt; Mid Thrust -&gt; Triple Thrust</code> has become the highest damage combo overall.
 
+<section class="lance-combo">
+
 #### MT Wide Sweep MT Triple Thrust
 
-Hybrid Damage
+<div class="lance-tags"><span>Hybrid Damage</span></div>
 
-**Motion Value** · 233 · 49.2/s
+<dl class="lance-stats">
+  <div><dt>Motion Value</dt><dd>233 <small>49.2/s</small></dd></div>
+  <div><dt>Element Mod</dt><dd>8.1 <small>1.7/s</small></dd></div>
+  <div><dt>Sharpness</dt><dd>4 <small>0.8/s</small></dd></div>
+  <div><dt>Duration</dt><dd>4.7 <small>1.0s</small></dd></div>
+</dl>
 
-**Element Mod** · 8.1 · 1.7/s
-
-**Sharpness** · 4 · 0.8/s
-
-**Duration** · 4.7 · 1.0s
+<div class="lance-example">
 
 <video class="guide-video" width="480" height="270" controls playsinline preload="none" src="/wilds/lance/images/j9-mt-sweep-mt-triple.mp4" poster="/wilds/lance/images/j9-mt-sweep-mt-triple.webp" aria-label="Lance thrust combo demonstration"></video>
 
-STRENGTHS
+<div>
+
+**Strengths**
 
 - Deals very good raw and element damage
 
 - Low sharpness consumption
 
-CONSIDERATIONS
+**Considerations**
 
 - The wide sweep requires bigger commitment and is harder to aim
 
-INPUTS
+**Inputs**
 
 <ControlCombo name="sweepLoop" />
+
+</div>
+</div>
+</section>
 
 If you are at a distance to the monster, you can always start the combo with a leaping thrust instead of the first mid thrust. The leaping thrust is slower and slightly less damage, but it allows you to quickly close the distance while also dealing damage.
 
@@ -81,27 +90,32 @@ Uth Duna lost the veil and topples, we follow up with a Leaping Thrust and trans
 
 If you need to rotate by quite a large angle or the monster's weakspot is high up, use high thrusts instead of mid thrusts. Performing this combo with high thrusts is slightly weaker (1-2%) and slower (less reactive + longer to reach red CC) but it has its advantages and niche use cases.
 
-<b>Quick Summary</b>Mid Thrust → Wide Sweep → Mid Thrust → Triple Thrust is the highest damage loop. You can replace the first Mid Thrust with a Leaping Thrust for gap closing or a High Thrust to reach higher up for slightly less damage.
+> **Quick Summary** Mid Thrust → Wide Sweep → Mid Thrust → Triple Thrust is the highest damage loop. You can replace the first Mid Thrust with a Leaping Thrust for gap closing or a High Thrust to reach higher up for slightly less damage.
 
 #### Mid Thrust Spam (Corrupted Mantle)
 
 When using the corrupted mantle, we get additional damage ticks on mid thrusts and triple thrusts. The additional damage from corrupted mantle is so significant, it's worth leaving out the wide sweep entirely and just looping mid thrusts and triple thrusts.
 
+<section class="lance-combo">
+
 #### Triple Mid Thrust into Triple Thrust
 
-Elemental FocusedEasy to ExecuteShort Window
+<div class="lance-tags"><span>Elemental Focused</span> <span>Easy to Execute</span> <span>Short Window</span></div>
 
-**Motion Value** · 179 · 46.7/s
+<dl class="lance-stats">
+  <div><dt>Motion Value</dt><dd>179 <small>46.7/s</small></dd></div>
+  <div><dt>Element Mod</dt><dd>7.9 <small>2.1/s</small></dd></div>
+  <div><dt>Sharpness</dt><dd>4 <small>1.0/s</small></dd></div>
+  <div><dt>Duration</dt><dd>3.8 <small>1.0s</small></dd></div>
+</dl>
 
-**Element Mod** · 7.9 · 2.1/s
-
-**Sharpness** · 4 · 1.0/s
-
-**Duration** · 3.8 · 1.0s
+<div class="lance-example">
 
 <video class="guide-video" width="480" height="270" controls playsinline preload="none" src="/wilds/lance/images/j9-mt-spam.mp4" poster="/wilds/lance/images/j9-mt-spam.webp" aria-label="Lance thrust combo demonstration"></video>
 
-STRENGTHS
+<div>
+
+**Strengths**
 
 - Fastest combo to stack Charge Counter
 
@@ -109,21 +123,25 @@ STRENGTHS
 
 - Good for positioning due to strafing
 
-CONSIDERATIONS
+**Considerations**
 
 - Lower damage
 
 - Consumes slightly more sharpness than other combos
 
-INPUTS
+**Inputs**
 
 <ControlCombo name="fourPrimary" />
+
+</div>
+</div>
+</section>
 
 The true power of this combo doesn't come from raw damage, but from its reaction speed, repositioning ability, and being the fastest way to reach red Charged Counter.
 
 Against aggressive monsters where wide sweeps don't fit cleanly, mid thrust spam keeps you safe while still building toward red Charged Counter. It's also useful when you need to strafe slightly to stay on a weakspot, or when you want to end your chain with a counter rather than committing to a slower finisher.
 
-<b>Advanced Tip:</b>Strafing the third mid thrust is slightly slower than not strafing, so the optimal combo is something like: strafe left poke, strafe right poke, neutral poke, then triple thrust. However, this damage difference is very very small.
+> **Advanced Tip:** Strafing the third mid thrust is slightly slower than not strafing, so the optimal combo is something like: strafe left poke, strafe right poke, neutral poke, then triple thrust. However, this damage difference is very very small.
 
 ## Counters
 
@@ -137,17 +155,11 @@ Wilds introduced a arsenal of new defensive options that fundamentally change ho
 
 Each attack in your three-hit combo sequence increases your starting charge level. Starting from neutral gives you level 0 (briefly), after one attack you begin at level 1, after two attacks you start at level 2, and after three attacks you immediately reach the maximum level 3 charge. Each level is represented by a different color and
 
-- 1️⃣
+- 1️⃣ Level 1 Charge Counter deals 20% more damage (white)
 
-Level 1 Charge Counter deals 20% more damage (white)
+- 2️⃣ Level 2 Charge Counter deals 40% more damage (yellow)
 
-- 2️⃣
-
-Level 2 Charge Counter deals 40% more damage (yellow)
-
-- 3️⃣
-
-Level 3 Charge Counter deals 70% more damage (red)
+- 3️⃣ Level 3 Charge Counter deals 70% more damage (red)
 
 #### Charge Counter Transitions
 
@@ -185,23 +197,14 @@ Perfect Guard is performed by pressing <ControlDisplay action="special_attack" /
 
 For the follow up attacks, you have three different options:
 
-- ⚡
+- ⚡ **Return Thrust**<br />
+  A very quick thrust that deals medium damage, but allows you to attack or block again immediately. In most cases, this is what you want to use, as it allows you to chain perfect block on very quick attacks while still squeezing in some damage.
 
-Return Thrust
+- 💥 **Retribution Thrust**<br />
+  A slow attack where you jump back and then thrust forward, dealing good damage with the option to follow up with a dash attack. This makes it a really good option for situations where you actually have the time to perform it and the dash attack.
 
-A very quick thrust that deals medium damage, but allows you to attack or block again immediately. In most cases, this is what you want to use, as it allows you to chain perfect block on very quick attacks while still squeezing in some damage.
-
-- 💥
-
-Retribution Thrust
-
-A slow attack where you jump back and then thrust forward, dealing good damage with the option to follow up with a dash attack. This makes it a really good option for situations where you actually have the time to perform it and the dash attack.
-
-- 💸
-
-Payback Thrust
-
-A slow attack where you jump forward and thrust upwards, dealing mediocre damage. This is option honestly doesn't see much use, as the damage and speed are bad so you usually wanna choose between the first two options.
+- 💸 **Payback Thrust**<br />
+  A slow attack where you jump forward and thrust upwards, dealing mediocre damage. This is option honestly doesn't see much use, as the damage and speed are bad so you usually wanna choose between the first two options.
 
 #### Perfect Guard Chain
 
@@ -213,13 +216,9 @@ Nu Udra has a very quick attack chain, where the first attack has enough time to
 
 Perfect Guard functions best as a defensive safety net rather than your primary defensive option. While Charged Counter and Grand Retribution Thrust typically offer superior damage and utility, Perfect Guard shines in some situations:
 
-- 🔄
+- 🔄 Multi-hit attacks or fast attack Chains that Charged Counter struggles to handle
 
-Multi-hit attacks or fast attack Chains that Charged Counter struggles to handle
-
-- ⏱️
-
-Panic situations where you lack time to charge a counter
+- ⏱️ Panic situations where you lack time to charge a counter
 
 So think of the perfect guard as a last resort option, a panic button.
 
@@ -253,23 +252,14 @@ GRT isn't the only follow up from Power Guard, there's also other follow-up atta
 
 The meter progression affects follow up attack damage significantly:
 
-- ⬜
+- ⬜ **White**<br />
+  minimum you need to perform the Grand Retribution Thrust. Blocking any attack will at least give you this level. It buffs attacks by 10%
 
-White
+- 🟧 **Orange**<br />
+  Boosts the damage of follow up attacks by 30%.
 
-minimum you need to perform the Grand Retribution Thrust. Blocking any attack will at least give you this level. It buffs attacks by 10%
-
-- 🟧
-
-Orange
-
-Boosts the damage of follow up attacks by 30%.
-
-- 🟥
-
-Red
-
-Boosts the damage of follow up attacks by 70%.
+- 🟥 **Red**<br />
+  Boosts the damage of follow up attacks by 70%.
 
 the level buff only applies to the raw damage part. Element attack does not get boosted.
 
@@ -299,13 +289,9 @@ Let's look at how to get even more out of GRT: as we learned when performing the
 
 To perform the GRT Jump Tech you want to:
 
-- 🚪
+- 🚪 Exit Focus Mode, face away from your target (hold stick backward), begin charging a counter
 
-Exit Focus Mode, face away from your target (hold stick backward), begin charging a counter
-
-- ⚡
-
-Enter Power Guard just before impact, then input GRT after blocking
+- ⚡ Enter Power Guard just before impact, then input GRT after blocking
 
 - Re-enable Focus Mode during the backward leap, aiming toward the monster to redirect the forward thrust
 
@@ -335,17 +321,11 @@ In older Monster Hunter games, once you started a combo like the triple poke, yo
 
 High Thrusts (<ControlDisplay action="attack_secondary" />) let you turn into any direction mid-combo, while Mid Thrusts let you strafe into any of the four directions. This means you can make small position and angle adjustments without stopping your combo, making positioning much less critical since you can always adjust, or sometimes even avoid attacks by moving mid-combo. It's incredibly powerful because positioning, which was always a major skill expression factor in previous games, becomes much more forgiving.
 
-- 🎯
+- 🎯 Adjust position and angle during any combo without canceling
 
-Adjust position and angle during any combo without canceling
+- 🛡️ Turn to block attacks from any direction regardless of starting position
 
-- 🛡️
-
-Turn to block attacks from any direction regardless of starting position
-
-- ⚡
-
-Recover from positioning mistakes without losing offensive pressure
+- ⚡ Recover from positioning mistakes without losing offensive pressure
 
 The downside is that your camera is slightly zoomed in, you don't have access to all items and it makes the game feel more like a hack-and-slash since you can constantly attack while repositioning, rather than the deliberate positioning game Monster Hunter traditionally requires.
 

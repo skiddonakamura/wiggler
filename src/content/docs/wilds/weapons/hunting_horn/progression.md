@@ -11,7 +11,11 @@ publication:
 
 ## 1. When to Use Progression Builds
 
+<div class="source-indent">
+
 Progression builds are best used by players who:
+
+</div>
 
 1. Are new to the franchise and need to find something effective and comfortable to learn in.
 
@@ -23,7 +27,11 @@ Progression builds are best used by players who:
 
 1. People who just want pointers!
 
+<div class="source-indent">
+
 You should *not* go out of your way to farm every set in this document unless you feel that you fall into these categories. Learning to stretch out a set of armor until you are able to go no further with your level of skill can be a healthy practice. It both helps you gauge your own limits and can give you insight to where you are struggling by magnifying some of your mistakes. However, not everyone is up for that sort of thing, and that’s okay! These sets will still leave you in a great spot as you learn the game and transition from early game to endgame.
+
+</div>
 
 ## 2. Story Progression Guide
 

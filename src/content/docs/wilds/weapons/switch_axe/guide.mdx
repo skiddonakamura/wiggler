@@ -138,6 +138,71 @@ Due to Mantle timers not resetting on either Quest End nor Quest Start, this wil
 
 While a monster has not spotted you and is not engaged in combat and grounded, you can approach it and follow the button prompt (A) to use Sneak Attack, a reasonably strong attack that also grants the Power Axe Buff.
 
+### 4.1 In-Depth
+
+In order to fully convey the mechanics at play, the use of some clarifying and specialized Language is required - the Monster Hunter Lingo.
+
+#### 4.1.1 Lingo
+
+- **Raw** - Refers to the “Attack” stat in the Status Screen. Depending on context it can either refer to that stat as is, or to damage resulting from - and only from - that stat.
+- **Ele** - Refers to the “Element” stat in the Status Screen. Similar to Raw, it can refer to either that stat or to damage resulting from it, as well as some skills like Scorcher or Element Convert.
+- **Base** - Refers to the stats of a weapon without accounting for Armor Skills or other multipliers.
+- **Flat** - General additions of flat whole Numbers: Whiteflame Torrent 1 deals 50 flat damage, Counterstrike 3 gives +25 flat raw. Flat modifiers behave additively, Counterstrike 3 (+25) + Adrenaline Rush 1 (+10) = +35.
+- **%** - General multipliers: Ambush 3 grants 15% Raw (= 1.15x), Coalescence 1 grants 10% Element (= 1.1x). Where Flat modifiers add together, % multipliers behave multiplicatively, Ambush 3 (1.15) + Heroics 5 (1.3) = 1.15 x 1.3 = 1.495.
+- **Post** - Exclusively refers to modifiers that apply after other calculations. In Wilds, they specifically are: MV, (e)HZV, Critical Boost/Element, Sharpness. They behave exclusively multiplicatively.
+- **Mod** - Alternative for %, short for modifier.
+- **MV, elemod** - Short for Motion Value and elemental modifier respectively. These are numbers that are attached to every attack and determine the resulting damage. MV behaves like a Percent Value: An Attack with an MV of 50 means 50% of your (total) Raw Stat is applied in Damage Calculation. Elemod behaves similarly: An Attack with elemod 1 will use 100% of your (total) Element Stat in Damage calculation, an Attack with elemod 0.35 will apply 35%.
+- **Aff** - Short for Affinity. This is your Crit Chance. Critical Hits deal 25% more Raw damage, and up to 40% more with maxed out Crit Boost.
+- **Proc** - Abbreviation for Programmed Random Occurrence. Refers to activations and applications that are “random”, but also not really. Examples of this are Status, Whiteflame or Element Convert.
+- **EFR, EFEle** - Short for Effective Raw and Effective Element, and one of the two major ways to measure any Sets effectiveness. These values are the result of most (but crucially: not all) of the damage calculation, only missing the Hitzone components.
+- **Combos to Kill** - The second major way to measure any given Sets effectiveness. It describes the theoretical amount of specific Combos required to hunt a specific Monster, accounting for the entire specific damage Calculation.
+- **HZV, eHZV** - Short for Hitzone Value and elemental Hitzone Value. Similar to MV, they behave as % modifiers: while Attacking a Hitzone of 50, 50% of your (total) Raw is used in damage calculation. While Attacking an elemental Hitzone of 25, 25% of your (total) Element is used in damage calculation. Hitzones are monster specific and have various external Sources, like Kiranico or Robomeche; they are linked in the Endgame Guide, Section 9 - Resources.
+- **Script** - Speedrun specific term. Refers to a “guaranteed” set of actions and interactions, usually at the start of a run, small sections within the run, sometimes even throughout the whole hunt. Any (good) freestyle run can serve as an example for this.
+- **Uptime** - The metric to measure a skill’s effectiveness. The two ways to account for it are either on a Per-Hit basis, i.e. “Max Might was active for 401 out of 419 hits”, or on a Time basis, i.e. “Counterstrike was active for 2:12 out of a 3:07 hunt”. It is used to average out the total impact of a given skill, to more easily compare sets and have more accurate calculations, either for targeting sets at specific groups of people by Player Skill Level, or for speedrun optimization.
+
+#### 4.1.2 Numbers
+
+The formula for damage in Wilds is:
+
+$((\text{Base Raw} \times \%\,\text{Modifiers}) + \text{Flat raw}) \times \text{Raw Sharpness Mod} \times (\text{HZV}/100) \times (\text{MV}/100) \times (\text{Crit modifier} \times \text{Chance})$<br />
+$+$<br />
+$((\text{Base Element} \times \%\,\text{Modifiers}) + \text{Flat ele}) \times \text{Ele Sharpness Mod} \times (\text{eHZV}/100) \times \text{elemod} \times (\text{Crit Ele} \times \text{Chance})$
+
+The first big step for Swaxe numbers is understanding where Phials apply. While in Rise, they were a post modifier, i.e. apply where Sharpness etc applies, in Wilds they have been nerfed to a standard % modifier.<br />
+Secondly, some moves scale with sharpness, and others don’t - the easiest example of this are Gunlance Shells. <br />
+There are several separate instances of rounding and flooring, which further complicates accuracy.
+
+Additionally, numbers like 5% don’t actually mean 5%. Used instead are floating numbers, long decimals that when rounded turn out to be the number advertised.<br />
+The 5% mentioned previously in in-game calculation is actually ​4.99999523162841796875% (actual number). Display Raw (in the status menu) is Floored (rounded down). This leads to 200 Raw + 5% actually showing as 209. With the addition of Phials to the Group of Base mods (but possibly even before that), the Status Screen is unreliable and not used in Damage Calculation.
+
+Wilds introduced some Skills that are outwardly similar to Sunbreak’s Powder Mantle, where every once in a while, there will be a Pop for Damage. While they do share the Internal Cooldown mechanism of PM, they often have further restrictions.<br />
+Flayer’s proc can only activate if a part has not been wounded for a certain amount of time and is currently not wounded. Scorcher and Whiteflame behave similarly, on a 3 second internal cooldown, and otherwise RNG. While testing, the longest time I’ve seen for either of them was 14 seconds, the fastest being exactly 3. WF and Scorcher don’t have the same proc chance (from testing), and WF overwrites Scorchers chance. <br />
+Element Convert works on a threshold basis, which is either Monster or Rank dependent. The formula for it would be $((\text{Flat component} + (\text{Dragon component} \times (\text{Dragon eHZV}/100))) \times (\text{Raw Damage}/\text{Threshold})) \times \text{Uptime}$, for an average “over the course of the hunt” calculation.<br />
+Specifically Flayer, and possibly more skills, don’t proc on certain Attacks - Wild Swing in particular. They do proc on all important moves though.
+
+The important, playstyle defining moves we have in Wilds are:<br />
+Rising Slash, Triple Slash, Morph Double Swing (Sword → Axe), and Full Release.
+
+The Full Release Loop consists of:<br />
+Full Release Swing 1, 3x Phial Tick 1, Full Release Swing 2, 5x Phial Tick, Spiral Rising Slash 1, Spiral Rising Slash 2, “Axe Double Morph Swing” 1, Phial Tick, “SwordDouble Morph Swing” 2, Phial Tick.<br />
+This loop has <s>506</s> 526 MV, 9.5 elemod and every component of it can crit. It takes about 9.63 Seconds to do.
+
+Rising Slash Loop consists of:<br />
+Overhead Slash, Phial Tick, Rising Slash Right, Phial Tick, Rising Slash Left, Phial Tick.<br />
+By itself, this amounts to <s>159</s> 196 MV and 4.05 elemod (as of TU4). It takes about 3.3 Seconds to complete.
+
+After Rising Slash Left, you can either repeat the combo, or Loop off into either:<br />
+Triple Slash, for <s>258</s> 305 Total MV, 8.1 Total elemod, and a total Duration of about 5.42 Seconds,<br />
+Or<br />
+Morph Double Swing, which adds Sword: Morph Double Slash 1 and 2, for a total of <s>239</s> 296 MV and 6.05 elemod, for a total Duration of either 5.02 (RM3), 5.18 (RM2), 5.35 (RM1), or 5.38 (RM0) Seconds.
+
+Framecount was done by hand, by recording stable 60 fps footage of comboing on the training dummy and counting the number of frames, starting on the frame before the Input showed up in the UI, ending on the last frame before the next moves input showed up, and thus include Hitlag to be a more accurate representation. All other moves can be found and read in the Calculator, linked on the [Endgame Guide, Section 9, Resources](/wilds/weapons/switch_axe/endgame/#9-useful-resources).
+
+Exhaust Phials, while in Sword Mode and while hitting heads, deal 5 KO damage.
+
+Status works based on Thresholds and Buildup. By default, attacks have a 10 in 30 Chance to deal their respective Status. This means that on average, the chance of dealing status is 33.333…%, but 10 out of 30 hits are hard coded, guaranteed, to proc it; at the same time, no more than 10 out of 30 can.<br />
+Upon reaching the status threshold, the status comes into effect proper. Dealt status before reaching the threshold also decays over time, meaning in order to actually inflict statuses, you need to consistently and constantly attack. Each time a status is inflicted successfully, the threshold rises, up to a certain max Value. Values of those thresholds, max thresholds and decay vary depending on Monster and can usually be found on Kiranico.
+
 ## Playstyles, Moveset and Utility
 
 Switch Axe has one numerically superior playstyle, and 3 competitors for second place.

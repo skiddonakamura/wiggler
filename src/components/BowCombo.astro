@@ -1,0 +1,44 @@
+---
+type Metrics = { mvRate: number; elementRate: number; mv: number; element: number };
+interface Props {
+	seconds: number;
+	steps: string[];
+	close: Metrics;
+	pierce: Metrics;
+	stamina: number;
+	coatings: number;
+}
+const { seconds, steps, close, pierce, stamina, coatings } = Astro.props;
+// Tidus69's bars scale to the highest per-second value across all nine
+// comparisons for each coating. The stamina scale is 25 units per second.
+const modes = [
+	{ id: 'close', label: 'Close Range / Power', values: close, maxMv: 61.2, maxElement: 4 },
+	{ id: 'pierce', label: 'Pierce', values: pierce, maxMv: 100.8, maxElement: 4.1 },
+];
+---
+<details class="bow-route">
+	<summary>
+		<span class="bow-sequence">
+			<span class="bow-chevron" aria-hidden="true">›</span>
+			<strong>{seconds.toFixed(2)}s</strong>
+			{steps.map((step, i) => (
+				<span>{i > 0 && '› '}<b class:list={['bow-step', { movement: ['Dash', 'Reload'].includes(step), finisher: step === 'TD' }]}>{step}</b></span>
+			))}
+		</span>
+		{modes.map(({id, label, values, maxMv, maxElement}) => (
+			<span class="bow-metrics" data-coating={id}>
+				<span class="bow-mode-label">{label}</span>
+				<span>MV/s <b>{values.mvRate.toFixed(1)}</b><i style={`--fill:${100 * values.mvRate / maxMv}%`}></i></span>
+				<span>eMV/s <b>{values.elementRate.toFixed(1)}</b><i class="element" style={`--fill:${100 * values.elementRate / maxElement}%`}></i></span>
+				<span>MV <b>{values.mv.toFixed(1)}</b></span>
+				<span>eMV <b>{values.element.toFixed(1)}</b></span>
+			</span>
+		))}
+		<span class="bow-cost">
+			<span>Stamina <b>{stamina.toFixed(1)}/s</b></span>
+			<i style={`--fill:${4 * stamina}%`}></i>
+			<span>Coatings <b>{coatings.toFixed(1)}/s</b></span>
+		</span>
+	</summary>
+	<slot />
+</details>

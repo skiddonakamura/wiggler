@@ -1,5 +1,33 @@
 @import 'katex/dist/katex.min.css';
 
+/* Match surrounding guide copy and let standalone list formulas wrap at operators. */
+.sl-markdown-content .katex {
+	font-size: 1em;
+}
+
+.sl-markdown-content li > .katex-display {
+	margin: 0;
+}
+
+.sl-markdown-content li > .katex-display > .katex {
+	text-align: start;
+	white-space: normal;
+}
+
+/* Bold equation labels carry the source guides’ red emphasis. */
+.sl-markdown-content .katex .textbf {
+	color: #ff9696;
+}
+
+:root[data-theme='light'] .sl-markdown-content .katex .textbf {
+	color: #ae1827;
+}
+
+/* KaTeX groups terms into inline blocks, which interrupt inherited strikeout. */
+.sl-markdown-content del .katex-html .katex-base {
+	text-decoration: line-through;
+}
+
 @font-face {
 	font-display: swap;
 	font-family: 'Lato';
