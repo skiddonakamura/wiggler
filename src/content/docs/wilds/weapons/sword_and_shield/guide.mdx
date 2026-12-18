@@ -6,6 +6,10 @@ publication:
   sourceUrl: "https://docs.google.com/document/d/1AUrozQQ77v71PAN-HkXdCjHSzC4QM0zFlDmT6RhEZSM/edit?tab=t.6myapdw1qdw5"
   version: "1.4.3"
 ---
+import ControlSchemeSwitcher from '@components/ControlSchemeSwitcher.astro';
+import ControlDisplay from '@components/ControlDisplay.astro';
+import ControlCombo from '@components/ControlCombo.astro';
+
 ![Monster Hunter Wilds Sword and Shield guide header](/wilds/sword_and_shield/images/guide-header.webp)
 
 > Version 1.4.3, updated for TU4.51. Migrated from [A Comprehensive Guide to Wilds Sword and Shield](https://docs.google.com/document/d/1AUrozQQ77v71PAN-HkXdCjHSzC4QM0zFlDmT6RhEZSM/edit?tab=t.6myapdw1qdw5).
@@ -89,13 +93,15 @@ Cons:
 
 ### 3.2. Controls
 
-Controls are described with Xbox controller notation.
+<ControlSchemeSwitcher />
+
+The original diagrams use Xbox notation.
 
 Notes on move notation:
 
-- X &gt; X refers to pressing X, then pressing X again quickly. How quickly you need to press depends on the specific attack (A &gt; A can be pressed slightly more slowly than X &gt; X, for example). Pressing buttons in quick succession grant you access to follow-up attacks that can deal more damage and have different properties.
-- X+A refers to pressing both X and A at the same time.
-- D refers to directional input. You enter directional input using your left joystick, or with WASD if you’re using a mouse and keyboard. Directional input is used to move your character normally, but is also used as additional input for certain attacks. D+A refers to inputting directional input and pressing A at the same time.
+- <ControlCombo name="doubleChop" /> refers to pressing <ControlDisplay action="attack_primary" />, then pressing <ControlDisplay action="attack_primary" /> again quickly. How quickly you need to press depends on the specific attack (<ControlCombo name="doubleLateral" /> can be pressed slightly more slowly than <ControlCombo name="doubleChop" />, for example). Pressing buttons in quick succession grant you access to follow-up attacks that can deal more damage and have different properties.
+- <ControlCombo name="dual" /> refers to pressing both <ControlDisplay action="attack_primary" /> and <ControlDisplay action="attack_secondary" /> at the same time.
+- D refers to directional input. You enter directional input using <ControlDisplay action="move" />. Directional input is used to move your character normally, but is also used as additional input for certain attacks. D+<ControlDisplay action="evade" /> refers to inputting directional input and pressing <ControlDisplay action="evade" /> at the same time.
 - Neutral stance or neutral refers to when your character can walk around with directional input, or roll. In Monster Hunter, attacks have recovery time, where you cannot walk or roll, until the recovery time is over. Once an attack’s recovery time is over, you go back to neutral stance, and can walk and roll again. Different attacks have different recovery times. A general rule of thumb is that harder-hitting attacks have longer recovery times, although this may not always be the case.
 
 ### 3.3. Basic Moveset
@@ -108,13 +114,13 @@ I highly recommend going to the Training Area in game, so that you can try out t
 
 Fig. 3.3.1A - Chop combo
 
-The Chop combo is done by pressing Y up to four times (Y &gt; Y &gt; Y &gt; Y), to perform a Chop &gt; Side Slash &gt; Diagonal Rising Slash &gt; Diagonal Chop.
+The Chop combo is done by pressing <ControlDisplay action="attack_primary" /> up to four times (<ControlCombo name="chop" />), to perform a Chop &gt; Side Slash &gt; Diagonal Rising Slash &gt; Diagonal Chop.
 
 The unique property of the Chop combo is that it accepts directional input and moves you in that direction, while continuing to slash in the direction you are facing. This works 360 degrees (you can move forward and backwards, move to the side, and even move in diagonal directions).
 
 Something to keep in mind for later, is that the fourth and last attack, Diagonal Chop is the **combo chain finisher** for this combo. Combo chain finishers have special follow-ups that will be covered later.
 
-**Takeaway:** You can press Y up to four times in quick succession to perform a series of four chops. These chops allow you to quickly reposition yourself.
+**Takeaway:** You can press <ControlDisplay action="attack_primary" /> up to four times in quick succession to perform a series of four chops. These chops allow you to quickly reposition yourself.
 
 #### 3.3.2. Lateral Combo
 
@@ -122,17 +128,17 @@ Something to keep in mind for later, is that the fourth and last attack, Diagona
 
 Fig. 3.3.2A - Lateral combo
 
-The Lateral combo is done by pressing B up to three times (B &gt; B &gt; B),
+The Lateral combo is done by pressing <ControlDisplay action="attack_secondary" /> up to three times (<ControlCombo name="lateral" />),
 
 to perform a Lateral Slash &gt; Return Stroke &gt; Spinning Rising Slash.
 
-Spinning Rising Slash can turn you in any direction even outside of Focus Mode. You need to input the direction you want to face as you press the third B. (You can’t, This is Rise thing only)
+Spinning Rising Slash can turn you in any direction even outside of Focus Mode. You need to input the direction you want to face as you press the third <ControlDisplay action="attack_secondary" />. (You can’t, This is Rise thing only)
 
 Something to keep in mind for later, is that the third and last attack, Spinning Rising Slash is the **combo chain finisher** for this combo. Combo chain finishers have special follow-ups that will be covered later.
 
 The difference between the Chop combo and the Lateral combo is that you can’t move during Lateral combo, but Lateral Combo generally has higher raw damage.
 
-**Takeaway:** You can press B up to three times in quick succession to perform a series of three slashes. You can’t move during these slashes, and can only turn on the last hit. These slashes have higher raw damage than the Chop combo.
+**Takeaway:** You can press <ControlDisplay action="attack_secondary" /> up to three times in quick succession to perform a series of three slashes. You can’t move during these slashes, and can only turn on the last hit. These slashes have higher raw damage than the Chop combo.
 
 #### 3.3.3. Shield Combo
 
@@ -140,15 +146,15 @@ The difference between the Chop combo and the Lateral combo is that you can’t 
 
 Fig. 3.3.3A - Shield combo
 
-The Shield combo is done by pressing D+B the first time, and then B subsequently up to two more times (D+B &gt; B &gt; B), to perform a Shield Attack &gt; Shield Bash &gt; Hard Bash.
+The Shield combo is done by pressing <ControlCombo name="shield" /> the first time, and then <ControlDisplay action="attack_secondary" /> subsequently up to two more times (<ControlCombo name="shieldCombo" />), to perform a Shield Attack &gt; Shield Bash &gt; Hard Bash.
 
-Even if directional input is not inputted for the second and third attack, as long as the first attack is a Shield Attack, pressing B without directional input for the second and third attack will only let you perform the rest of the Shield combo. It will not let you switch to the Lateral combo midway.
+Even if directional input is not inputted for the second and third attack, as long as the first attack is a Shield Attack, pressing <ControlDisplay action="attack_secondary" /> without directional input for the second and third attack will only let you perform the rest of the Shield combo. It will not let you switch to the Lateral combo midway.
 
 Something to keep in mind for later, is that the third and last attack, Hard Bash is the **combo chain finisher** for this combo. Combo chain finishers have special follow-ups that will be covered later.
 
 Because the Shield combo uses your shield, it deals blunt and Exhaust damage. If this is dealt to the head, you apply KO damage.
 
-**Takeaway:** You can press D+B up to three times in quick succession to perform a series of shield attacks. These attacks are blunt and can deal KO if they hit the head.
+**Takeaway:** You can press <ControlCombo name="shield" /> up to three times in quick succession to perform a series of shield attacks. These attacks are blunt and can deal KO if they hit the head.
 
 ---
 
@@ -168,22 +174,22 @@ You can either roll at the end of the combo chain finisher (this is known as rol
 
 Fig. 4.1.1A - Spinning Reaper after Lateral combo
 
-If you press Y+B (without holding) at the end of each combo chain (aka the combo chain finisher), you can unleash a powerful attack that deals a lot of burst damage, the Spinning Reaper:
+If you press <ControlCombo name="dual" /> (without holding) at the end of each combo chain (aka the combo chain finisher), you can unleash a powerful attack that deals a lot of burst damage, the Spinning Reaper:
 
-- Y &gt; Y &gt; Y &gt; Y &gt; Y+B
-- B &gt; B &gt; B &gt; Y+B
-- D+B &gt; D+B &gt; D+B &gt; Y+B
+- <ControlCombo name="chopReaper" />
+- <ControlCombo name="lateralReaper" />
+- <ControlCombo name="shieldReaper" />
 
-Directional input with Y+B (aka D+Y+B) allows you to choose the direction in which the attack will be performed. This allows you to turn even completely backwards (180 degrees) to hit something behind you.
+Directional input with <ControlCombo name="dual" /> (aka <ControlCombo name="directionalReaper" />) allows you to choose the direction in which the attack will be performed. This allows you to turn even completely backwards (180 degrees) to hit something behind you.
 
 Spinning Reaper also has endlag, and it will take a bit of time before you can start up a new combo chain. You can cancel this endlag in three ways:
 
-- Charged Chop: press and hold Y+B after a Spinning Reaper. This will be covered next.
-- Sliding Swipe: press RT+Y after a Spinning Reaper. This will be covered later.
-- Guard Slash: press and hold RT+B after a Spinning Reaper. This will be covered later.
-- Backhop: press ↓D + B after a Spinning Reaper. This will be covered later.
+- Charged Chop: press and hold <ControlCombo name="dual" /> after a Spinning Reaper. This will be covered next.
+- Sliding Swipe: press <ControlCombo name="slidingSwipe" /> after a Spinning Reaper. This will be covered later.
+- Guard Slash: press and hold <ControlCombo name="guardSlash" /> after a Spinning Reaper. This will be covered later.
+- Backhop: press ↓D + <ControlDisplay action="attack_secondary" /> after a Spinning Reaper. This will be covered later.
 
-**Takeaway:** You can press Y+B after the combo chain finisher of any combo, to cancel the endlag and perform a Spinning Reaper finishing attack that does high burst damage. Use directional input to choose the direction of Spinning Reaper.
+**Takeaway:** You can press <ControlCombo name="dual" /> after the combo chain finisher of any combo, to cancel the endlag and perform a Spinning Reaper finishing attack that does high burst damage. Use directional input to choose the direction of Spinning Reaper.
 
 #### 4.1.2. Charged Chop
 
@@ -191,7 +197,7 @@ Spinning Reaper also has endlag, and it will take a bit of time before you can s
 
 Fig. 4.1.2A - Charged Chop after a Chop attack
 
-Charged Chop is a unique combo chain finisher followup. It can actually be used after most attacks by pressing **and holding** Y+B, as shown above.
+Charged Chop is a unique combo chain finisher followup. It can actually be used after most attacks by pressing **and holding** <ControlCombo name="dual" />, as shown above.
 
 ![Sword and Shield Charged Chop 2](/wilds/sword_and_shield/images/guide-charged-chop-2.webp)
 
@@ -199,9 +205,9 @@ Fig. 4.1.2B - Enhanced Charged Chop after a full Lateral combo
 
 It can also be used as a proper combo chain finisher followup. When used after another combo chain finisher, it becomes enhanced (there is a red fiery glow on the sword when the charged chop is enhanced). This is known as Enhanced Charged Chop, Amped Charged Chop, or CC2:
 
-- Y &gt; Y &gt; Y &gt; Y &gt; Y+B (hold)
-- B &gt; B &gt; B &gt; Y+B (hold)
-- D+B &gt; D+B &gt; D+B &gt; Y+B (hold)
+- <ControlCombo name="chopCharge" />
+- <ControlCombo name="lateralCharge" />
+- <ControlCombo name="shieldCharge" />
 
 This massively boosts the damage of Charged Chop.
 
@@ -211,9 +217,9 @@ Fig. 4.1.2C - Enhanced Charged Chop after Spinning Reaper
 
 Charged Chop can also be used after Spinning Reaper. Using it after Spinning Reaper also enhances the Charged Chop, and cancels the endlag of Spinning Reaper.
 
-- Y &gt; Y &gt; Y &gt; Y &gt; Y+B (Spinning Reaper) &gt; Y+B (hold)
-- B &gt; B &gt; B &gt; Y+B (Spinning Reaper) &gt; Y+B (hold)
-- D+B &gt; D+B &gt; D+B &gt; Y+B (Spinning Reaper) &gt; Y+B (hold)
+- <ControlCombo name="chopReaperCharge" />
+- <ControlCombo name="lateralReaperCharge" />
+- <ControlCombo name="shieldReaperCharge" />
 
 Both normal and enhanced Charged Chop have endlag, and it will take a bit of time before you can start up a new combo chain.
 
@@ -223,12 +229,12 @@ Fig. 4.1.2D - Cancelling Charged Chop Endlag with Rising Slash
 
 You can cancel this endlag in three ways:
 
-- Rising Slash: press Y after a Charged Chop. Rising Slash has no endlag and you can immediately go into another move after it is performed.
-- Sliding Swipe: press RT+Y after a Charged Chop. This will be covered later.
-- Guard Slash: press RT+B after a Charged Chop. This will be covered later.
-- Backhop: press ↓D + B after a Charged Chop. This will be covered later.
+- Rising Slash: press <ControlDisplay action="attack_primary" /> after a Charged Chop. Rising Slash has no endlag and you can immediately go into another move after it is performed.
+- Sliding Swipe: press <ControlCombo name="slidingSwipe" /> after a Charged Chop. This will be covered later.
+- Guard Slash: press <ControlCombo name="guardSlash" /> after a Charged Chop. This will be covered later.
+- Backhop: press ↓D + <ControlDisplay action="attack_secondary" /> after a Charged Chop. This will be covered later.
 
-**Takeaway:** You can press and hold Y+B after most moves to perform a Charged Chop finishing attack that does a lot of burst damage. Doing it after combo chain finishers or after Spinning Reaper enhances the Charged Chop.
+**Takeaway:** You can press and hold <ControlCombo name="dual" /> after most moves to perform a Charged Chop finishing attack that does a lot of burst damage. Doing it after combo chain finishers or after Spinning Reaper enhances the Charged Chop.
 
 ### 4.2. Stringing Together Combo Chains
 
@@ -246,8 +252,8 @@ This is done by pressing the button of the other combo when you’re halfway thr
 
 Examples:
 
-- Y &gt; Y &gt; B &gt; B &gt; Y &gt; Y (as shown in the GIF above)
-- Y &gt; Y &gt; Y &gt; B &gt; Y
+- <ControlCombo name="mixedChops" /> (as shown in the GIF above)
+- <ControlCombo name="mixedSlashes" />
 
 You can mix it up however you want as long as you don’t go all the way to the end of the combo. Every time you switch from one combo to another, you start from the first attack of that combo.
 
@@ -261,15 +267,15 @@ It is important to note that the Shield combo cannot be mixed with either Chop o
 
 Fig. 4.2.2A - Mixing combos with Roundslash
 
-You can perform a Roundslash by pressing Y+B after any non-combo chain finisher attack in the three combos (Chop, Lateral and Shield).
+You can perform a Roundslash by pressing <ControlCombo name="dual" /> after any non-combo chain finisher attack in the three combos (Chop, Lateral and Shield).
 
-Directional input with Y+B (aka D+Y+B) allows you to choose the direction in which the attack will be performed. This allows you to turn even completely backwards (180 degrees) to hit something behind you.
+Directional input with <ControlCombo name="dual" /> (aka <ControlCombo name="directionalReaper" />) allows you to choose the direction in which the attack will be performed. This allows you to turn even completely backwards (180 degrees) to hit something behind you.
 
 Roundslash has no endlag and allows you to start a new combo. This allows you to mix all three combos together, and also allows you to turn on the spot.
 
 There are three differences between the Roundslash and the Spinning Reaper.
 
-- The Roundslash is performed by pressing Y+B after any non-combo chain finisher attack of a combo (Chop, Lateral or Shield), while the Spinning Reaper is performed by pressing Y+B after the combo chain finisher of a combo (Chop, Lateral or Shield).
+- The Roundslash is performed by pressing <ControlCombo name="dual" /> after any non-combo chain finisher attack of a combo (Chop, Lateral or Shield), while the Spinning Reaper is performed by pressing <ControlCombo name="dual" /> after the combo chain finisher of a combo (Chop, Lateral or Shield).
 - The Roundslash does about half (~63%) the Spinning Reaper’s damage.
 - Unlike the Spinning Reaper, which cannot go into combos without endlag, the Roundslash can go into new combos without endlag.
 
@@ -285,8 +291,8 @@ Fig. 4.3.1A - Advancing Slash
 
 The Advancing Slash is performed by:
 
-- pressing Y with directional input (D+Y) when sheathed, or
-- pressing Y+B when unsheathed and when you’re in neutral (recall that pressing Y+B when attacking can lead to a Roundslash or a Spinning Reaper, depending on the previous attack)
+- pressing <ControlDisplay action="attack_primary" /> with directional input (D+<ControlDisplay action="attack_primary" />) when sheathed, or
+- pressing <ControlCombo name="dual" /> when unsheathed and when you’re in neutral (recall that pressing <ControlCombo name="dual" /> when attacking can lead to a Roundslash or a Spinning Reaper, depending on the previous attack)
 
 The Advancing Slash moves you forward and lets you attack at the same time.
 
@@ -305,7 +311,7 @@ Advancing Slash has a special interaction with ledges:
 
 Fig. 4.3.2A - Sliding Swipe forward
 
-The Sliding Swipe is performed by pressing RT+Y from neutral or after most attacks.
+The Sliding Swipe is performed by pressing <ControlCombo name="slidingSwipe" /> from neutral or after most attacks.
 
 It has more forward movement than Advancing Slash.
 
@@ -333,30 +339,30 @@ You can also **follow up a Sliding Swipe with a Focus Strike (covered later)**.
 
 Fig. 4.4A - Backhopping after Chop
 
-The backhop is performed by inputting and holding down the backwards directional input on your right joystick, and pressing the B button (↓D+B) after any attack.
+The backhop is performed by inputting and holding down the backwards directional input on your right joystick, and pressing the <ControlDisplay action="attack_secondary" /> button (<ControlCombo name="backhop" />) after any attack.
 
 Examples:
 
-- B &gt; B &gt; B &gt; ↓D+B
-- Y &gt; ↓D+B
+- <ControlCombo name="lateralBackhop" />
+- <ControlCombo name="chopBackhop" />
 
 ![Sword and Shield Backhop 2](/wilds/sword_and_shield/images/guide-backhop-2.webp)
 
 Fig. 4.4B - Backhopping from neutral with Guard
 
-It can also be performed from the neutral stance, by pressing RT to Guard, and then ↓D+B. There is no requirement to press in quick succession anymore in Wilds, compared to the old games.
+It can also be performed from the neutral stance, by pressing <ControlDisplay action="special_attack" /> to Guard, and then <ControlCombo name="backhop" />. There is no requirement to press in quick succession anymore in Wilds, compared to the old games.
 
 ![Sword and Shield Backhop 3](/wilds/sword_and_shield/images/guide-backhop-3.webp)
 
 Fig. 4.4B - Backhopping from neutral in Focus Mode
 
-It can also be performed from the neutral stance, by entering Focus Mode and then ↓D+B. There is no requirement to press in quick succession.
+It can also be performed from the neutral stance, by entering Focus Mode and then <ControlCombo name="backhop" />. There is no requirement to press in quick succession.
 
 ![Sword and Shield Backhop 4](/wilds/sword_and_shield/images/guide-backhop-4.webp)
 
 Fig. 4.4C - Backhopping from Roll
 
-It can also be performed from a roll, by pressing ↓D+B. towards the end of the roll. It may help to hold down ↓D and repeatedly press B.
+It can also be performed from a roll, by pressing <ControlCombo name="backhop" />. towards the end of the roll. It may help to hold down ↓D and repeatedly press <ControlDisplay action="attack_secondary" />.
 
 It is very important that you learn how to backhop from any attack, as well as from the neutral stance, so I highly recommend practising in the training area until you get it down.
 
@@ -366,8 +372,8 @@ The backhop has a couple of follow-ups:
 
 - Advancing Slash, if you hold ↑D at the end of the backhop (changed from older games)
 - Rising Slash, if you do nothing at the end of a backhop (changed from older games).
-- Charged Slash, if you press and hold B at the end of the backhop. This will be covered later.
-- Leaping Slash that leads automatically into a Perfect Rush, if you press Y at the end of the backhop. This will be covered later.
+- Charged Slash, if you press and hold <ControlDisplay action="attack_secondary" /> at the end of the backhop. This will be covered later.
+- Leaping Slash that leads automatically into a Perfect Rush, if you press <ControlDisplay action="attack_primary" /> at the end of the backhop. This will be covered later.
 
 The Rising Slash follow-up is the only follow-up that keeps you in position after a backhop.
 
@@ -377,13 +383,13 @@ The other follow-ups move you forward again after a backhop.
 
 Fig. 4.4E - Chaining Backhops
 
-You can backhop from the Rising Slash, by pressing ↓D+B.
+You can backhop from the Rising Slash, by pressing <ControlCombo name="backhop" />.
 
 You can thus chain backhops (for example from guard) by pressing:
 
-RT &gt; ↓D+B &gt; ↓D+B &gt; …
+<ControlCombo name="guardBackhops" /> &gt; …
 
-I find it easiest to do this by holding down ↓D and pressing B after each Rising Slash.
+I find it easiest to do this by holding down ↓D and pressing <ControlDisplay action="attack_secondary" /> after each Rising Slash.
 
 This is useful if you need to use multiple backhops in a row, for example to evade multiple attacks.
 
@@ -395,9 +401,9 @@ This is useful if you need to use multiple backhops in a row, for example to eva
 
 Fig. 4.5A - Charged Slash
 
-The Charged Slash is performed by pressing and holding down B at the end of a backhop.
+The Charged Slash is performed by pressing and holding down <ControlDisplay action="attack_secondary" /> at the end of a backhop.
 
-Release B once your sword looks fully charged (there is a sound and a visual cue) to leap forward with your sword, covering a large distance.
+Release <ControlDisplay action="attack_secondary" /> once your sword looks fully charged (there is a sound and a visual cue) to leap forward with your sword, covering a large distance.
 
 Use the Focus Mode to adjust the direction that you leap towards.
 
@@ -406,10 +412,10 @@ If your sword hits a monster during the leap, you will automatically perform a S
 While in the air, you can do one of a few things:
 
 - Do nothing, and fall back down.
-- Press Y in the air, to do a Jumping Slash that deals Slashing and Mounting damage in front of you.
-- Press B in the air, to do a Falling Bash that deals Blunt damage directly below you.
-- Press Y+B in the air, to do a Plunging Thrust that deals multiple hits of Sharp damage directly below you.
-- Press LT + RB to perform an Aerial Focus Strike: Vital Stab which can hit weakspots in the air.
+- Press <ControlDisplay action="attack_primary" /> in the air, to do a Jumping Slash that deals Slashing and Mounting damage in front of you.
+- Press <ControlDisplay action="attack_secondary" /> in the air, to do a Falling Bash that deals Blunt damage directly below you.
+- Press <ControlCombo name="dual" /> in the air, to do a Plunging Thrust that deals multiple hits of Sharp damage directly below you.
+- Press <ControlCombo name="focusStrike" /> to perform an Aerial Focus Strike: Vital Stab which can hit weakspots in the air.
 
 Regardless of which option you pick, once you’re back on the ground, after a bit of endlag, you are back in neutral stance, and can continue to attack.
 
@@ -423,34 +429,34 @@ Furthermore, take note that if you add a directional input to any of the follow-
 
 Fig. 4.6A - Perfect Rush into Plunging Thrust
 
-At the end of a backhop, press Y to perform a Leaping Slash, which causes you to leap forward with your sword. Additionally, hold forward directional input (↑D) at the start of the Leaping Slash to leap forward further.
+At the end of a backhop, press <ControlDisplay action="attack_primary" /> to perform a Leaping Slash, which causes you to leap forward with your sword. Additionally, hold forward directional input (↑D) at the start of the Leaping Slash to leap forward further.
 
 Regardless of whether you hit a monster with the Leaping Slash, upon finishing the Leaping Slash, your hunter will go into a stance with an audible sound cue and visual flash:
 
-- Press X immediately when hearing that sound and visual flash to perform a correctly-timed Perfect Rush attack.
-- Once you are familiar with the timing, press according to your memorised timing. You do not have to wait for the sound and visual flash before pressing the Y button. As long as the button is pressed around that time, it will count as correctly timed.
+- Press <ControlDisplay action="attack_primary" /> immediately when hearing that sound and visual flash to perform a correctly-timed Perfect Rush attack.
+- Once you are familiar with the timing, press according to your memorised timing. You do not have to wait for the sound and visual flash before pressing the <ControlDisplay action="attack_primary" /> button. As long as the button is pressed around that time, it will count as correctly timed.
 
 This will occur an additional two times for a total of three Perfect Rush attacks:
 
-- Backhop &gt; Y &gt; Y (timed) &gt; Y (timed) &gt; Y (timed)
+- Backhop &gt; <ControlCombo name="perfectRush" />
 
 In between each Perfect Rush attack, you can press Focus Mode and Guard to cancel into a Guard. This can be useful to interrupt the Perfect Rush early. You can then backhop from the Guard.
 
 You can also perform a Spinning Reaper or Enhanced Charged Chop after Perfect Rush II, if yiou feel that you don’t have enough time to finish the Perfect Rush III.
 
-If you press Y at the wrong time, or button mash Y (the game is smart), you will perform an incorrectly-timed
+If you press <ControlDisplay action="attack_primary" /> at the wrong time, or button mash <ControlDisplay action="attack_primary" /> (the game is smart), you will perform an incorrectly-timed
 
-Perfect Rush. This failed version of Perfect Rush deals about half the damage of a correctly-timed Perfect Rush. It is hence important to practise Perfect Rush and learn how to press Y at the correct time.
+Perfect Rush. This failed version of Perfect Rush deals about half the damage of a correctly-timed Perfect Rush. It is hence important to practise Perfect Rush and learn how to press <ControlDisplay action="attack_primary" /> at the correct time.
 
 If your third Perfect Rush attack (whether timed successfully or not) hits a monster, you will automatically perform a Scaling Slash that launches you into the air. This Scaling Slash is an enhanced Scaling Slash (as opposed to the Scaling Slash from Charged Slash) that deals much more damage.
 
 While in the air, you can do one of a few things:
 
 - Do nothing, and fall back down.
-- Press Y in the air, to do a Jumping Slash that deals Slashing and Mounting damage in front of you.
-- Press B in the air, to do a Falling Bash that deals Blunt damage directly below you.
-- Press Y+B in the air, to do a Plunging Thrust that deals multiple hits of Sharp damage directly below you.
-- Press LT + RB to perform an Aerial Focus Strike: Vital Stab which can hit weakspots in the air.
+- Press <ControlDisplay action="attack_primary" /> in the air, to do a Jumping Slash that deals Slashing and Mounting damage in front of you.
+- Press <ControlDisplay action="attack_secondary" /> in the air, to do a Falling Bash that deals Blunt damage directly below you.
+- Press <ControlCombo name="dual" /> in the air, to do a Plunging Thrust that deals multiple hits of Sharp damage directly below you.
+- Press <ControlCombo name="focusStrike" /> to perform an Aerial Focus Strike: Vital Stab which can hit weakspots in the air.
 
 Furthermore, take note that if you add a directional input to any of the follow-ups, you turn in that direction to perform the attack. This allows you to choose the direction you’re facing when you land.
 
@@ -464,7 +470,7 @@ Regardless of which option you pick, once you’re back on the ground, after a b
 
 Fig. 4.7A - Perfect Guard into Counter Slash
 
-The SnS’s Guard is performed by pressing RT, either from neutral, or after most attacks.
+The SnS’s Guard is performed by pressing <ControlDisplay action="special_attack" />, either from neutral, or after most attacks.
 
 It is important to take note that it comes out after a delay if used after Spinning Reaper or Charged Chop. For most other moves, the Guard comes out almost immediately after the attack.
 
@@ -472,11 +478,11 @@ If the Guard is pressed just before a monster’s attack hits, it will trigger a
 
 You have the below follow-ups after a Perfect Guard:
 
-- **Counter Slash** by pressing Y. Counter Slash is a high damage move that is close in power to Spinning Reaper.
-- The first move of the Lateral or Shield by pressing their respective buttons (B or D+B)
-- Roundslash by pressing Y+B
-- Charged Chop (non-enhanced) by pressing and holding Y+B
-- Sliding Swipe by pressing RT+Y
+- **Counter Slash** by pressing <ControlDisplay action="attack_primary" />. Counter Slash is a high damage move that is close in power to Spinning Reaper.
+- The first move of the Lateral or Shield by pressing their respective buttons (<ControlCombo name="lateralOrShield" />)
+- Roundslash by pressing <ControlCombo name="dual" />
+- Charged Chop (non-enhanced) by pressing and holding <ControlCombo name="dual" />
+- Sliding Swipe by pressing <ControlCombo name="slidingSwipe" />
 
 **Takeaway:** Use the Perfect Guard to block attacks and immediately retaliate with a high-powered Counter Slash.
 
@@ -486,7 +492,7 @@ You have the below follow-ups after a Perfect Guard:
 
 Fig. 4.8A - Guard Slash into Perfect Guard
 
-The SnS’s Guard Slash is performed by pressing RT+B, either from neutral, or after most attacks (now also including Roundslash and Spinning Reaper, unlike in Rise).
+The SnS’s Guard Slash is performed by pressing <ControlCombo name="guardSlash" />, either from neutral, or after most attacks (now also including Roundslash and Spinning Reaper, unlike in Rise).
 
 If an attack hits you as you Guard Slash, you automatically Perfect Guard the attack.
 
@@ -494,7 +500,7 @@ If an attack hits you as you Guard Slash, you automatically Perfect Guard the at
 
 Fig. 4.8B - Pressing Guard first and then Guard Slash into Perfect Guard
 
-The Guard Slash is most useful to add an extra attempt at Perfect Guarding in case you guard too early for an attack. In the above video, I guard too early. I hold down my guard button and press B when the attack is about to hit instead. Hence, Guard Slash has given me a second chance to time the Perfect Guard.
+The Guard Slash is most useful to add an extra attempt at Perfect Guarding in case you guard too early for an attack. In the above video, I guard too early. I hold down my guard button and press <ControlDisplay action="attack_secondary" /> when the attack is about to hit instead. Hence, Guard Slash has given me a second chance to time the Perfect Guard.
 
 Guard Slash is also useful for cancelling the endlag of combo chain finishers, Spinning Reaper and Charged Chop. Notably, the Guard Slash comes out faster than a Guard after Spinning Reaper and Charged Chop.
 
@@ -526,9 +532,9 @@ Upswing Bash is a slower move that deals some Blunt damage, dealing max HP% dama
 While in the air, you can do one of a few things:
 
 - Do nothing, and fall back down.
-- Press Y in the air, to do a Jumping Slash that deals Slashing and Mounting damage in front of you.
-- Press B in the air, to do a Falling Bash that deals Blunt damage directly below you.
-- Press Y+B in the air, to do a Plunging Thrust that deals multiple hits of Sharp damage directly below you.
+- Press <ControlDisplay action="attack_primary" /> in the air, to do a Jumping Slash that deals Slashing and Mounting damage in front of you.
+- Press <ControlDisplay action="attack_secondary" /> in the air, to do a Falling Bash that deals Blunt damage directly below you.
+- Press <ControlCombo name="dual" /> in the air, to do a Plunging Thrust that deals multiple hits of Sharp damage directly below you.
 
 Upswing Bash is useful when the wound is at the head and you want to deal KO damage. Otherwise, Falling Slash is a faster way to destroy the wound.
 
@@ -562,7 +568,7 @@ Fig. 4.9.1D - Reticle when aiming at a partial weakspot. It’s the same reticle
 
 ### 4.10. Power Clash
 
-Power Clash is a mechanic that occurs sometimes when you block a monster’s attack. After the block, you enter a cutscene where you’re locked into a shield clash against the monster. By pressing the Y button repeatedly, you force the monster back and generate a small window of opportunity to deal damage.
+Power Clash is a mechanic that occurs sometimes when you block a monster’s attack. After the block, you enter a cutscene where you’re locked into a shield clash against the monster. By pressing the <ControlDisplay action="attack_primary" /> button repeatedly, you force the monster back and generate a small window of opportunity to deal damage.
 
 Power Clash works like a status:
 
@@ -630,7 +636,7 @@ Many of SnS’s aerial moves inflict Mounting damage, but not all of them.
 | Falling Slash | 0 |
 | Upswing Bash | 0 |
 
-Jumping Rising Slash is performed after an Advancing Slash up a ledge. Jumping Advancing Slash is performed after an Advancing Slash off a ledge. Jumping Slash is performed when press Y in the air after:
+Jumping Rising Slash is performed after an Advancing Slash up a ledge. Jumping Advancing Slash is performed after an Advancing Slash off a ledge. Jumping Slash is performed when press <ControlDisplay action="attack_primary" /> in the air after:
 
 - Jumping off a ledge by running off it, while your weapon is sheathed
 - Jumping off your Seikret
@@ -752,12 +758,12 @@ It also grants +20% raw for 10 seconds when you dodge a monster attack.
 
 The follow-ups after the dodge also change:
 
-- Spinning Reaper (press Y + B)
-- Enhanced Charged Chop (hold Y + B)
-- Advancing Slash (press Y)
-- Lateral Slash (press B)
-- Shield Attack (press D+B)
-- Guard Slash (press RT+B)
+- Spinning Reaper (press <ControlCombo name="both" />)
+- Enhanced Charged Chop (hold <ControlCombo name="both" />)
+- Advancing Slash (press <ControlDisplay action="attack_primary" />)
+- Lateral Slash (press <ControlDisplay action="attack_secondary" />)
+- Shield Attack (press <ControlCombo name="shield" />)
+- Guard Slash (press <ControlCombo name="guardSlash" />)
 
 ### 5.6. Corrupted Mantle Use
 
@@ -847,34 +853,34 @@ Roundslash lets you mix up combo chains. Because different attacks in different 
 
 We need to start by considering the characteristics of the various attacks available for the roundslash loop.
 
-Chop (Y) has the following characteristics:
+Chop (<ControlDisplay action="attack_primary" />) has the following characteristics:
 
 - Cannot move you
 - is a diagonal downward slash ( \\ )
 - 30% less damage than Lateral Slash
 
-Side Slash (2nd Y) has the following characteristics:
+Side Slash (2nd <ControlDisplay action="attack_primary" />) has the following characteristics:
 
 - Can move you in any direction
 - is a sidewards slash ( – )
 - 35% less damage than Lateral Slash
 
-Diagonal Rising Slash (3rd Y) has the following characteristics:
+Diagonal Rising Slash (3rd <ControlDisplay action="attack_primary" />) has the following characteristics:
 
 - Can move you in any direction
 - is a diagonal upward slash ( / )
 
-Lateral Slash (B) has the following characteristics:
+Lateral Slash (<ControlDisplay action="attack_secondary" />) has the following characteristics:
 
 - does not move you
 - is a sidewards slash ( – )
 
-Return Stroke (2nd B) has the following characteristics:
+Return Stroke (2nd <ControlDisplay action="attack_secondary" />) has the following characteristics:
 
 - does not move you
 - is a diagonal slash ( \\ )
 
-Shield Attack (D+B) has the following characteristics:
+Shield Attack (<ControlCombo name="shield" />) has the following characteristics:
 
 - moves you very slightly forward
 - is an arcing bash from right to centre
@@ -882,7 +888,7 @@ Shield Attack (D+B) has the following characteristics:
 - deals a small amount of KO (5).
 - Has a slightly longer input window for backhop than the other attacks
 
-Shield Bash (2nd D+B) has the following characteristics:
+Shield Bash (2nd <ControlCombo name="shield" />) has the following characteristics:
 
 - moves you moderately forward
 - is a forward bash from the centre
@@ -890,7 +896,7 @@ Shield Bash (2nd D+B) has the following characteristics:
 - similar raw damage to Lateral Slash, does not deal elemental damage
 - deals a small amount of KO (8).
 
-Roundslash (Y+B) has the following characteristics:
+Roundslash (<ControlCombo name="dual" />) has the following characteristics:
 
 - moves you moderately forward
 - can turn to face any direction
@@ -901,9 +907,9 @@ Roundslash (Y+B) has the following characteristics:
 
 By using the following combos in the infinite roundslash loop, we can move forward during the combo loop (remember we can always change direction, so we can move in any direction we want):
 
-- Using Shield Attack, Shield Bash into Roundslash (D+B &gt; D+B &gt; Y+B &gt; …)
-- Spamming Chop into Roundslash over and over. (Y &gt; Y+B &gt; Y &gt; Y+B &gt; …)
-- Chop combo into Roundslash (Y &gt; Y &gt; Y &gt; Y+B)
+- Using Shield Attack, Shield Bash into Roundslash (<ControlCombo name="shieldRoundslash" /> &gt; …)
+- Spamming Chop into Roundslash over and over. (<ControlCombo name="chopLoop" /> &gt; …)
+- Chop combo into Roundslash (<ControlCombo name="chopRoundslash" />)
 
 ![Sword and Shield Adjusting Spacing](/wilds/sword_and_shield/images/guide-adjusting-spacing-1.webp)
 
@@ -996,7 +1002,7 @@ Please refer to [this math sheet](https://docs.google.com/spreadsheets/d/1oGko0s
 
 #### 6.5.1. Sustained DPS Rotations
 
-In terms of sustained DPS, Lateral Loop (B &gt; B &gt; Y+B &gt; repeat) from Sunbreak is still our best DPS option. It is basically a form of roundslash spam that mixes in two of the Lateral combo moves. It tops out at 53.7 MV/s and has 1.9 ele/s.
+In terms of sustained DPS, Lateral Loop (<ControlCombo name="lateralLoop" /> &gt; repeat) from Sunbreak is still our best DPS option. It is basically a form of roundslash spam that mixes in two of the Lateral combo moves. It tops out at 53.7 MV/s and has 1.9 ele/s.
 
 Of course, this doesn’t mean that we don’t [change up our roundslash loop based on circumstances](#63-modifying-roundslash-loops). For example, Chop combo moves are still very valuable for quick repositioning.
 
@@ -1037,7 +1043,7 @@ Mistiming both 2nd and 3rd hits results in a reduced MV/s of 55.
 
 Mistiming all three PR hits results in a vastly reduced MV/s of 45.
 
-In terms of burst DPS combos that don’t involve PR, Lateral Combo into Spinning Reaper into Enhanced Charged Chop (B &gt; B &gt; B &gt; Y+B &gt; Y+B (held)) is the king at 59 MV/s and 2.2 ele/s. This burst occurs over 5.3 seconds.
+In terms of burst DPS combos that don’t involve PR, Lateral Combo into Spinning Reaper into Enhanced Charged Chop (<ControlCombo name="lateralBurst" />) is the king at 59 MV/s and 2.2 ele/s. This burst occurs over 5.3 seconds.
 
 If you use it and you find that the monster is still down, cancel the endlag with Rising Slash. Most monsters will typically not give you a chance to use this loop twice in a row. I would hence suggest using another burst rotation to fill in the remaining time:
 
@@ -1046,7 +1052,7 @@ If you use it and you find that the monster is still down, cancel the endlag wit
 
 Which one you pick depends on how the monster gets up and how fast they can punish you after getting up. I would recommend using the Enhanced Charged Chop if you can get away with it, because it is a similar MV/s but over a slightly longer period, so you’re dealing peak DPS for longer.
 
-Chop Combo into Spinning Reaper into Enhanced Charged Chop (Y &gt; Y &gt; Y &gt; Y &gt; Y+B &gt; Y+B (held)) is similarly effective to Lateral at 56 MV/s and 2.4 ele/s. I would use a Chop combo to lead into Spinning Reaper and then Enhanced Charged Chop if I needed to adjust my position as the monster is down, rather than switching out of Chop combo to start a Lateral Combo.
+Chop Combo into Spinning Reaper into Enhanced Charged Chop (<ControlCombo name="chopBurst" />) is similarly effective to Lateral at 56 MV/s and 2.4 ele/s. I would use a Chop combo to lead into Spinning Reaper and then Enhanced Charged Chop if I needed to adjust my position as the monster is down, rather than switching out of Chop combo to start a Lateral Combo.
 
 #### 6.5.3. Counter/Evade DPS
 
@@ -1108,7 +1114,7 @@ See [this video](https://www.youtube.com/watch?v=JngRxBJoCDo&ab_channel=Visby) t
 
 7.3. Backhopping Bug
 
-Weirdly, the backhop cannot be used immediately after Plunging Thrust or Counter Slash just by pressing ↓D+B. You will end up doing a Shield Attack instead. To overcome this, use Guard or Focus Mode to perform the backhop input.
+Weirdly, the backhop cannot be used immediately after Plunging Thrust or Counter Slash just by pressing <ControlCombo name="backhop" />. You will end up doing a Shield Attack instead. To overcome this, use Guard or Focus Mode to perform the backhop input.
 
 ---
 
@@ -1133,3 +1139,95 @@ Thank you to everyone who contributed to this guide in some way or another:
 - MHGH’s SnS channel for general discussion and suggestions
 - dtlnor for datamines ([Monster Hunter Wilds Motion Values (1.0.1) - Google Sheets](https://docs.google.com/spreadsheets/d/1I8j9nM7xWXDd2n9WMZTitSGkFe8R89SqHr0sEjoR4Fs/edit?gid=1261650290#gid=1261650290))
 - Anyone else who might have contributed in some way, even if not mentioned.
+
+# Changelog
+
+1.1.1
+
+\- Preview fresh from infancy.
+
+1.1.2
+
+\- Fixing Meta and TU1 updates
+
+- Added Zoh 2P Gore 2P, Convert Element 3/1, Scorcher 1 Sets and rehash Blango sets a bit.
+
+- Changed the wording for some sections of the document to make it matching the current update
+
+1.1.3
+
+\- Added AT rey 3P and its derivatives, Updated wide range sets (literally just more defense)
+
+- Changed the wording of subsequent meta sets to reflect current metas
+
+1.14
+
+\- Edited some of the buildcard to display the correct raw values of said Artian reinforcement
+
+1.2.0
+
+\- REVERTED the Tu1 uptimes to TU0 uptimes
+
+- 4P Gore is dead
+
+- Added New armor sets and skill explanation from TU2
+
+1.2.1
+
+\- Typos are bad, we missed those
+
+- Added Build Link to all sets now
+
+1.2.2
+
+\- 4P Gore is extra dead
+
+- More Alternative armorsets has been updated to modern standards
+
+- changed all the buildcard to gamecat armorset builder instead (links will come back soon)
+
+1.2.3
+
+\- Added Anti AT Uth duna + quick rundown guides in the meta section
+
+1.2.4
+
+\- New RNG Charms update feat. disappointment and godcharm requirement to make it worth it.
+
+1.3.0
+
+\- New shit from TU3, Omega stuff + any balance shit
+
+1.3.1
+
+\- WIDE RANGE BUILDS HAHAHAHHAHA + a whole boat load of omega shit to explain
+
+1.3.2
+
+\- Filesize eruption has fallen upon us graze as i try my damn best to make it go lower AAAAA if only google docs support webm then sub 300MB filesize could be a reality
+
+1.4.0
+
+\- Updated for TU4, Gogmapocalypse and so on
+
+1.4.1
+
+\- Added intermediate sets to meta now, should help you people to do progression in meta like sunbreak huehuehue
+
+# Backup of Old versions
+
+TU0 (1.0.0) Version [Here](https://docs.google.com/document/d/1bX6WwbQAkSCWor638sU7VC3dJ8ZClT1s8TaUbdXlE7E/edit?usp=sharing) (This one only have meta sets)
+
+TU1 (1.1.4) Version [Here](https://docs.google.com/document/d/1X8ZqV8New_7bw73AVJUpLaayKNF0JRSbVYoDXpA0MuU/edit?tab=t.0#heading=h.l9b9tufw3w12)
+
+TU2 (1.2.5) Version [Here](https://docs.google.com/document/d/1jYVK9ePn8n2ls-b5EWFc5z_bYv-wZs-Risr6xLkNZiM/edit?usp=sharing)
+
+TU3 (1.3.something) Version [Here](https://docs.google.com/document/d/e/2PACX-1vTQRAqAiTfayy-oDLoYKW2vyjTkw9Dt6Y7-8moA_2_GwCKhyy3W6tVu-tdzFeIa7Lh7GclP57KLgEQO/pub)
+
+Oh yeah from now on these old versions .gif part is gameplay guide is gone due to this damn document filesize being comical of 500MB my google drive will ran out of space bruh -PD
+
+## Earlier combo videos
+
+[Dr. Philliam’s combo guide](https://www.youtube.com/watch?v=4wYE_Hu0Ajg) (March 5, 2025) and [Anne’s combo theory guide on BotenAnna](https://www.youtube.com/watch?v=ByMrcScFKa0) (April 2, 2025) predate TU4.5. Anne’s introduction explains how to connect different combo tools according to their strengths and weaknesses. Check later balance changes before comparing damage.
+
+The document cover is version 1.4.3. The gameplay and progression tabs each retain their own version 1.1.0 heading.

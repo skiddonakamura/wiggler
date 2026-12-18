@@ -1,92 +1,92 @@
 ---
-title: "Insect Glaive Endgame Builds"
-description: "Insect Glaive endgame set templates, equipment details, matchup builds, and set adjustments for Monster Hunter Wilds."
+title: "Insect Glaive — Endgame Builds"
+description: "Insect Glaive — Endgame Builds for Monster Hunter Wilds"
 publication:
   status: available
+  sourceUrl: "https://docs.google.com/document/d/1Ep2Al6Liw-P8G78x0Q-t6Y3boKPtNRftJJSOgC_47UU/edit"
+  version: "AT Arkveld"
 ---
+> [Source](https://docs.google.com/document/d/1Ep2Al6Liw-P8G78x0Q-t6Y3boKPtNRftJJSOgC_47UU/edit) · Qwas and Cerasium · AT Arkveld
+
 ## General Set Basics
-
-*By Qwas and Cerasium*
-
-### Introduction
 
 These sets are supposed to give you a basic idea of the templates to follow once you’ve reached the endgame. They’re based on what’s generally practical for most hunts, and the descriptions will give ideas on how to adjust them based on different needs.
 
-This page starts with concise set basics, followed by comprehensive templates and explanations in the Detailed Set Templates section.
+This document is split into tabs, the primary one here being basics and the other ones providing more comprehensive details and explanation. If you’re interested in reading, refer to the other tabs. The [details tab](https://docs.google.com/document/d/1Ep2Al6Liw-P8G78x0Q-t6Y3boKPtNRftJJSOgC_47UU/edit#heading=h.b2p59w7dhfas) has most of the relevant info.
 
-Refer to the full [Insect Glaive weapon guide](/wilds/weapons/insect_glaive/guide/) for other gameplay details.
+Refer to the full Written Guide [Insect Glaive for Dummies (Wilds) - Google Docs](https://docs.google.com/document/d/1OWpZNw3DOpIU-k3xFK0-PBMjac8CkSQYlRSmbbiAP4g/edit?pli=1&tab=t.0) for other gameplay details.
 
-### Kinsect
+## Kinsect:
 
 The two most generally applicable and commonly used kinsects:
 
-![Foebeetle kinsect equipment stats](/wilds/insect_glaive/images/insect-glaive-foebeetle.jpg)
-![Whispervesp kinsect equipment stats](/wilds/insect_glaive/images/insect-glaive-whispervesp.jpg)
+![Kinsect:](/wilds/insect_glaive/images/ige-2c917713ebbb.jpg)![Kinsect:](/wilds/insect_glaive/images/ige-2b25f129b9f0.jpg)
 
 (These screenshots show the kinsect with Fire due to being taken while equipped with a Fire glaive.)
 
 Blunt kinsects are usually preferred for the ability to easily net KOs. Sever kinsects only gain a small 1.1x kinsect attack multiplier.
 
-[MHWilds | Kiranico | Monster Hunter Wilds Database](https://mhwilds.kiranico.com/data/kinsects)
+[MHWilds &#124; Kiranico &#124; Monster Hunter Wilds Database](https://mhwilds.kiranico.com/data/kinsects)
 
-Use Foebeetle as a general choice for Kinsect Boost: Harvest Extract, and Whispervesp if sacrificing the triple-gathering bonus for more kinsect speed and Kinsect Boost: Fast Charge. See Detailed Set Templates section for more.
+Use Foebeetle as a general choice for Kinsect Boost: Harvest Extract, and Whispervesp if sacrificing the triple-gathering bonus for more kinsect speed and Kinsect Boost: Fast Charge. See [details tab](https://docs.google.com/document/d/1Ep2Al6Liw-P8G78x0Q-t6Y3boKPtNRftJJSOgC_47UU/edit#heading=h.9xft47gb61i) for more.
 
 The unique OMG (Omega) kinsect is horrible. It has Powder/Weak-point Focus bonuses, low power with high (but not max) speed, high stamina, and is severing type. It will never see efficient use.
 
-### Equipment Overview
+## Equipment Overview (Basics):
 
-#### Artian Weapons
+### Artian Weapons:
 
 TU4 Gogmazios has significantly changed Artian Weapons. Basics from before like crafting them with 3 of the same element and Attack infusion still apply, but now they can be upgraded and rolled further.
 
-Element Focus is usually preferred for standard elemental picks, though Attack Focus is extremely close and is better on rare matchups (non-AT Arkveld.) Insect Glaive is still generally a raw Attack focused weapon rather than Element.
+Element Focus is usually preferred for standard elemental picks, though Attack Focus is extremely close and is better when using status. Insect Glaive is still generally a raw Attack focused weapon rather than Element.
 
 2 Attack EX, 2 Attack III, 1 Sharpness EX is the “best roll” for IG now.
 
 (1 Sharpness, 4 Attack)
 
-Generally the priority for Artian Weapon reinforcements (from highest to lowest) is: 1 Sharpness > Attack > Affinity >>> Element.
+Generally the priority for Artian Weapon reinforcements (from highest to lowest) is: 1 Sharpness &gt; Attack &gt; Affinity &gt;&gt;&gt; Element.
 
-For Active Skills, the ideal general use combination is Gore Magala’s Tyranny + Lord’s Soul. See the Detailed Set Templates section for sets using it and more info.
+For Active Skills, the ideal general use combination is Gore Magala’s Tyranny + Lord’s Soul. See the details tab for more info.
 
-##### Artian TLDR
+#### Artian TLDR:
 
 3 Attack Infusion elemental parts.
 
-Element Focus for Gogma.
+Element Focus for Gogma; Attack Focus is only a tiny bit worse.
 
 Raw Attack + Sharpness Reinforcements.
 
-#### Non-Artian Weapons
+### Non-Artian Weapons:
 
 - Blazing Katir (Zoh Shia)
 
-![Blazing Katir Insect Glaive equipment](/wilds/insect_glaive/images/insect-glaive-blazing-katir.png)
+![Non-Artian Weapons:](/wilds/insect_glaive/images/ige-9ebf8015bb5f.png)
 
 Thanks to TU4’s massive Artian powercreep, Non-Artian weapons are far worse and should be avoided more than before.
 
-See the Detailed Set Templates section for other weapons and descriptions.
+See the details tab for other weapons and descriptions.
 
-### RNG Talismans
+## RNG Talismans:
 
-See the Detailed Set Templates section for more info and RNG charm sets. You need near perfect options for RNG charms to be usable at all.
+See the [details tab](https://docs.google.com/document/d/1Ep2Al6Liw-P8G78x0Q-t6Y3boKPtNRftJJSOgC_47UU/edit#heading=h.ldbuxo5j8day) for more info and RNG charm sets. You need near perfect options for RNG charms to be usable at all.
 
 Generally you will need R7 or R8 talismans for them to see relevant use over crafted ones, though rarely R6 works.
 
-- [[MHWilds] Amulet Tables](https://docs.google.com/spreadsheets/d/1fpkamu1VzEpX8dZqecygW1GflKyvdY2975Y0d9SUt04/htmlview?usp=sharing#gid=0)
-- [Is This Charm Possible? — Whylds edition](https://docs.google.com/spreadsheets/d/1QboeJMr66QGL9EZZ5fAmtP8boLVdBzXHk5JbjTJGghE/edit?usp=sharing)
+[&#91;MHWilds&#93; Amulet Tables](https://docs.google.com/spreadsheets/d/1fpkamu1VzEpX8dZqecygW1GflKyvdY2975Y0d9SUt04/htmlview?usp=sharing#gid=0) [is this charm Possible Whylds edition](https://docs.google.com/spreadsheets/d/1QboeJMr66QGL9EZZ5fAmtP8boLVdBzXHk5JbjTJGghE/edit?usp=sharing)
 
 Charm info sheets via Wiggler group (make a copy to use the 2nd sheet)
-### Craftable Sets (Basics)
+
+## Craftable Sets (Basics):
 
 These sets exist for no severe dependence on RNG rolls. You can use a completely clean slate Gogmazios weapon and have no usable RNG charm to still use these sets.
 
 The weapons should be the specific element the monster you’re fighting is weak to, or Blast as a weaker universal pick.
 
 You can use tools like the [Set Searcher](https://mhwilds.wiki-db.com/sim/) or [Builder](https://www.mathhunter.ca/index.html) present to adjust your own set accordingly when necessary.
-#### Lagia Craftable
 
-![Lagia craftable Insect Glaive set overview](/wilds/insect_glaive/images/insect-glaive-lagia-craftable-basics.png)
+### Lagia Craftable:
+
+![Lagia Craftable:](/wilds/insect_glaive/images/ige-8d6275940419.png)
 
 Arkvulcan Helm Gamma - Earplugs Jewel 2 / (empty size 1 slot)
 
@@ -102,14 +102,17 @@ Challenger Charm III
 
 A general use Lagia bonus set. AT Duna legs can be used for more spare size 1 slots. Flayer and Arkveld 2p are both extremely weak.
 
-See Detailed Set Templates section for variants, including the old Lagia 2p general set without AT Arkveld gear.
-#### Fulgur Craftable
+Flight deco can be Crit Eye or Handicraft as its combo.
 
-![Fulgur craftable Insect Glaive set overview](/wilds/insect_glaive/images/insect-glaive-fulgur-craftable-basics.png)
+See [details tab](https://docs.google.com/document/d/1Ep2Al6Liw-P8G78x0Q-t6Y3boKPtNRftJJSOgC_47UU/edit#heading=h.9b58jmd5es28) for variants, including sets with more size 1 slots.
+
+### Fulgur Craftable:
+
+![Fulgur Craftable:](/wilds/insect_glaive/images/ige-e6b9a26d3837.png)
 
 G. Fulgur Helm Beta (transcended) - Chain Jewel 3 / (empty size 1 slot)
 
-Udra Miremail Gamma - Challenger Jewel 3 / Challenger Jewel 3
+Dahaad Shardmail Gamma - Counter Jewel 2 / Counter Jewel 2
 
 Gogmazios Vambraces Alpha - Counter Jewel 2 / (empty size 1 slot)
 
@@ -121,17 +124,19 @@ Exploiter Charm III
 
 An option if you wish to use the Fulgur 2p bonus for easier Maximum Might uptime. MaxMight itself is overcapped on the set, but using the AT Rey coil for LP is still necessary.
 
-See Detailed Set Templates section for more variants.
-### Minor RNG Sets (Basics)
+See [details tab](https://docs.google.com/document/d/1Ep2Al6Liw-P8G78x0Q-t6Y3boKPtNRftJJSOgC_47UU/edit#heading=h.4190dqvtdfc3) for more variants.
+
+## Minor RNG Sets (Basics):
 
 These sets require use of a single Set Bonus rolled on a Gogma Aritan weapon, but otherwise still work without getting the bonus combined with a Group Skill or having RNG charms. They are generally stronger than purely craftable sets.
 
 The weapons should be the specific element the monster you’re fighting is weak to, or Blast as a weaker universal pick.
 
 You can use tools like the [Set Searcher](https://mhwilds.wiki-db.com/sim/) or [Builder](https://www.mathhunter.ca/index.html) present to adjust your own set accordingly when necessary.
-#### Gore General
 
-![Gore general Insect Glaive set overview](/wilds/insect_glaive/images/insect-glaive-gore-general-basics.png)
+### Gore General:
+
+![Gore General:](/wilds/insect_glaive/images/ige-ac17e4b78ced.png)
 
 Arkvulcan Helm Gamma - Earplugs Jewel 2 / Sane Jewel 1
 
@@ -147,19 +152,21 @@ Challenger Charm III
 
 The new standard go-to for when you have Gore Magala’s Tyranny on your Gog weapon but not Lord’s Soul at the same time. Resentment is used because the set already fits everything else IG wants with craftable charms.
 
-See Detailed Set Templates section for more variants.
-### Full RNG Sets (Basics)
+See [details tab](https://docs.google.com/document/d/1Ep2Al6Liw-P8G78x0Q-t6Y3boKPtNRftJJSOgC_47UU/edit#heading=h.mngnsip2d6u8) for more variants.
+
+## Full RNG Sets (Basics):
 
 These sets require use of all RNG systems available, including RNG talismans and Set Bonus + Group Skill weapons.
 
-Refer to the Detailed Set Templates section for the full document and all of the information and variants about these sets, as there are many options and the Set Basics section here will only show the most generalized single one. Sets like this are the strongest options available in the game.
+Refer to the [details tab](https://docs.google.com/document/d/1Ep2Al6Liw-P8G78x0Q-t6Y3boKPtNRftJJSOgC_47UU/edit#heading=h.fp6yam90c4p9) for the full document and all of the information and variants about these sets, as there are many options and the basics tab here will only show the most generalized single one. Sets like this are the strongest options available in the game.
 
 The weapons should be the specific element the monster you’re fighting is weak to, or Blast as a weaker universal pick.
 
 You can use tools like the [Set Searcher](https://mhwilds.wiki-db.com/sim/) or [Builder](https://www.mathhunter.ca/index.html) present to adjust your own set accordingly when necessary.
-#### RNG General
 
-![Full RNG general Insect Glaive set overview](/wilds/insect_glaive/images/insect-glaive-rng-general-basics.png)
+### RNG General:
+
+![RNG General:](/wilds/insect_glaive/images/ige-6c2094a0149d.png)
 
 Arkvulkan Helm Gamma - Earplugs Jewel 2 / (empty size 1 slot)
 
@@ -175,40 +182,39 @@ Attack Boost 3 + Agitator 1 R8 Talisman - Attack Jewel 1 / Sane Jewel 1 / Sane J
 
 This is the most generalized RNG charm full RNG set template. Use this as a starting point for full RNG sets.
 
-See the Detailed Set Templates section for more.
-### Element
+See the [details tab](https://docs.google.com/document/d/1Ep2Al6Liw-P8G78x0Q-t6Y3boKPtNRftJJSOgC_47UU/edit#heading=h.3ll2jege12d8) for more.
 
-Put any elemental Artian Weapon onto these same sets for any respective elemental matchup. Elemental Artian Weapons can be augmented the same way as raw Artian Weapons for most matchups. More details are in the templates below.
+## Element:
 
-Gogmazios late phases are an exception to this.
+Put any elemental Artian Weapon onto these same sets for any respective elemental matchup. Elemental Artian Weapons can be augmented the same way as raw Artian Weapons for most matchups. More details are in the respective document tab.
 
-Document is as always
+Gogmazios late phases are an exception to this. See details tab for more.
 
-W.I.P.
+Document can always be updated.
 
-See the update log in the detailed section below.
+(It’s in a very stable state, this is just a live document)
 
 ## General Set Details
 
-*By Qwas and Cerasium*
+For blurry images in the original Google Doc, the authors recommend the Drive app or desktop mode in mobile Chrome. They planned an Imgur mirror after the title update cycle.
 
-### Introduction
+## Introduction:
 
 These sets are supposed to give you a basic idea of the templates to follow once you’ve reached the endgame. They’re based on what’s generally practical for most hunts, and the descriptions will give ideas on how to adjust them based on different needs. These are not matchup-specific, and in all likelihood you will find minor differences for specific important matchups.
 
-See the [Insect Glaive weapon guide](/wilds/weapons/insect_glaive/guide/) for general gameplay guidance.
+[Insect Glaive for Dummies (Wilds) - Google Docs](https://docs.google.com/document/d/1OWpZNw3DOpIU-k3xFK0-PBMjac8CkSQYlRSmbbiAP4g/edit?pli=1&tab=t.0#heading=h.i0135fl4uc24) See this document for a general gameplay guide.
 
-The Detailed Set Templates section here uses an additional more comprehensive site called Math Hunter made by Pilgrim for images.
+The details tab here uses an additional more comprehensive site called Math Hunter made by Pilgrim for images.
 
 [Math Hunter](https://www.mathhunter.ca/index.html) has been publicly released as of October 28th 2025. Contact Qwas or Cerasium for feedback on IG’s page.
 
-### Kinsect
+## Kinsect:
 
 IG nearly always uses Blunt kinsects now in Wilds since Sever kinsects only gain a small 1.1x kinsect attack multiplier and you are easily able to get a KO on monsters via kinsect combo. However, if you aren’t planning for a KO then sever kinsects will deal slightly more damage on the same HZV.
 
 Powder type is irrelevant to consider for kinsect choices in Wilds given that there are next to 0 opportunities to use it during efficient play.
 
-[MHWilds | Kiranico | Monster Hunter Wilds Database](https://mhwilds.kiranico.com/data/kinsects) - Kinsects.
+[MHWilds &#124; Kiranico &#124; Monster Hunter Wilds Database](https://mhwilds.kiranico.com/data/kinsects) - Kinsects.
 
 Kinsects with “Kinsect Boost: Harvest Extract” like Foebeetle are a common choice due to being able to gather up to 3 extracts during charged shots and Rising Spiral Slash, though typically lack the best possible stats.
 
@@ -220,7 +226,7 @@ Kinsects with “Kinsect Boost: Harvest Extract” like Foebeetle are a common c
 
 - Mauldrone (Culldrone, severing mirror)
 
-Foebeetle is the generalist damage choice, Arkmaiden has Fast Charge with slowest speed, and Gullshad is the fastest triple gather. Mauldrone has increased green extract healing. Kinsect Boost: Harvest Extract will also grant these kinsects boosted damage for default harvest extract attacks.
+Foebeetle is the generalist choice, Arkmaiden has Fast Charge with slowest speed, and Gullshad is the fastest triple gather with far less power. Mauldrone has increased green extract healing. Kinsect Boost: Harvest Extract will also grant these kinsects boosted damage for default harvest extract attacks.
 
 Kinsects like Whispervesp sacrifice the triple gathering bonus in order to have better stats; Whispervesp has the highest speed and Fast Charge, whereas Carnage Beetle has the highest power and Kinsect Combo: Element.
 
@@ -230,9 +236,9 @@ Kinsects like Whispervesp sacrifice the triple gathering bonus in order to have 
 
 These kinsects can be preferred if you are confident with extract gathering or the matchup disfavors triple gathering. Their other bonuses (Powder/Stamina) are irrelevant. Whispervesp is far more common than Carnage Beetle.
 
-### Equipment Overview
+## Equipment Overview:
 
-#### Non-Artian Weapons
+### Non-Artian Weapons (hidden, click arrow):
 
 Craftable weapons typically use Crit Boost 4 and Airborne 1 (Crit Jewel 3 / Flight Jewel 2 / Crit Jewel 1) for weapon decorations. This could change slightly with weapon skills on RNG talismans.
 
@@ -244,43 +250,39 @@ The strongest general craftable weapon:
 
 - Blazing Katir (Zoh Shia) – Craftable Dragon + Raw
 
-  - TU1’s craftable Zoh weapon has solid Attack and a bit of Affinity to mirror baseline Artian Weapons.
+- TU1’s craftable Zoh weapon has solid Attack and a bit of Affinity to mirror baseline Artian Weapons.
 
-  - Whiteflame Torrent deals 50 flat damage procs roughly every 6 seconds of attacking, and is also prevented from applying to specific attacks like Descending Slash and Rising Spiral Slash similar to Flayer.
+- Whiteflame Torrent deals 50 flat damage procs roughly every 6 seconds of attacking, and is also prevented from applying to specific attacks like Descending Slash and Rising Spiral Slash similar to Flayer.
 
 Some other weapons include:
 
 - True Omega’s Rod (Savage Omega) – Craftable Fire
 
-  - The unique Synergy skill gives everyone around you (including yourself) +15% Affinity for 45 seconds after using Rising Spiral Slash, which should be happening frequently.
+- The unique Synergy skill gives everyone around you (including yourself) +15% Affinity for 45 seconds after using Rising Spiral Slash, which should be happening frequently.
 
-  - Synergy is additionally buffed to +25% Affinity and 60s duration if the Savage Omega 4 piece bonus is used.
-
-
+- Synergy is additionally buffed to +25% Affinity and 60s duration if the Savage Omega 4 piece bonus is used, though that is unlikely.
 
 - Curved Naganagi (Mizutsune) – Craftable Water
 
-  - TU1’s other weapon from Mizutsune is a usable craftable pick, being very similar to other high Affinity craftable weapons.
+- TU1’s other weapon from Mizutsune is a usable craftable pick, being very similar to other high Affinity craftable weapons.
 
-  - Its unique weapon skill Slicked Blade was indirectly buffed by the August 12th patch that changed Mizu 2p to now self-inflict Bubbleblight, but it will still be less consistent than other Affinity options.
+- Its unique weapon skill Slicked Blade was indirectly buffed by the August 12th patch that changed Mizu 2p to now self-inflict Bubbleblight, but it will still be less consistent than other Affinity options.
 
 - Fractal Glaive Boltgia (Lagiacrus) – Craftable Thunder
 
-  - TU2’s Lagiacrus weapons are easily some of the strongest craftable weapons compared to normal Artian Weapons.
+- TU2’s Lagiacrus weapons are easily some of the strongest craftable weapons compared to normal Artian Weapons.
 
-  - It will generally lose to Artian Weapons on relevant endgame thunder matchups, but for cases like specifically Uth’s veil hitzones being highly element favored, it could win out.
-
-  - See the Non-Artian Weapons section for more Lagiacrus weapon details.
+- It will generally lose to Artian Weapons on relevant endgame thunder matchups, but for cases like specifically Uth’s veil hitzones being highly element favored, it can win out over basic Artian Weapons.
 
 - Immaculate Blizzard (Blangonga) – Craftable Ice
 
-  - Significantly lower affinity than other picks, but a sky high 230 Attack along with 50 units of white sharpness makes it a strong craftable option, especially when using external sources of Affinity like Corrupted Mantle.
+- Significantly lower affinity than other picks, but a sky high 230 Attack makes it a strong craftable option, especially when using external sources of Affinity like Corrupted Mantle.
 
-  - It has Focus 3 as an innate skill, and is one of few usable weapons with Kinsect Level 10.
+- It has Focus 3 as an innate skill, and is one of few usable weapons with Kinsect Level 10.
 
 Many other craftable weapons are similar to these with either worse innate skills, or slightly weaker stats. Weapons that have natural blue sharpness aren’t good. All of these will be worse than Zoh Shia as a general solo usage craftable pick.
 
-#### Artian Weapons
+### Artian Weapons:
 
 With Artian Weapons on Insect Glaive, you are generally looking for as much Attack as possible while maintaining a Sharpness baseline that works well enough. Oftentimes this will result in at least 1 Sharpness augment, as 0 Sharpness augments would require a perfect R8 RNG charm to fit sharpness management while losing other things (and still being tight) or very frequent Whetstone/Whetfish use.
 
@@ -290,10 +292,9 @@ When sifting through a selection of Artian Weapon reinforcements to pick from, b
 
 You can also use tools like [Mathhunter](https://www.mathhunter.ca/index.html) to compare rolls yourself if you truly want to check in detail.
 
-Generally the priority for Artian Weapon augments (from highest to lowest) is still: 1 Sharpness > Attack > Affinity >>> Element.
+Generally the priority for Artian Weapon augments (from highest to lowest) is still: 1 Sharpness &gt; Attack &gt; Affinity &gt;&gt;&gt; Element.<br />
 
-
-##### Element vs Status
+#### Element vs Status:
 
 These weapons also have access to any Element/Status in the game, though IG is still prioritizing raw Attack no matter which one is present. Blast status is the common recommendation for general use, though many also try to look to Paralysis as well. However, any element on Artian Weapons when used on a respective matchup will do more.
 
@@ -303,41 +304,41 @@ It depends on the matchup, but you should always favor using elemental Artian We
 
 When deciding what priority to create Artian Weapons/Gogma Artian, many will recommend Dragon Element first due to it being most relevant to farming Gogmazios.
 
-##### Gogma Artian
+#### Gogma Artian:
 
 TU4 has added new power-creep to Artian Weapons in the form of Gogma augments which can allow them to roll 1 Set Bonus skill and 1 Group Skill. They also are made using a “Focus” which provides some additional stat tradeoffs:
 
 - Attack Focus: +10 Attack, -15% Affinity
 
-  - A general use pick that’s slightly behind Element Focus in most cases for matchups outside of non-AT Arkveld.
+- A general use pick that’s slightly behind Element Focus in most cases for matchups outside of non-AT Arkveld.
 
 - Affinity Focus: +10% Affinity, -10 Attack, -2 Element, -10 Sharpness
 
-  - The worst focus stat wise by far that also decides to hurt sharpness too; avoid this one.
+- The worst focus stat wise by far that also decides to hurt sharpness too; avoid this one.
 
 - Element Focus: +4 Element, -5% Affinity
 
-  - The strongest focus for most matchups, though it does rely on you having proper color matched Artian element weapons as standard; it’s not as valuable on status weapons.
+- The strongest focus for most matchups, though it does rely on you having proper color matched Artian element weapons as standard; it’s not as valuable on status weapons.
 
-IG will generally gain the most benefit out of Element Focus for most matchups despite the weapon still being raw focused. Attack Focus is close and will benefit more on non-AT Arkveld as a matchup or when using external Affinity like Corrupted Mantle/team buffs, or when using a status Artian Weapon despite them being weak. The difference is marginal in the end for normal elemental picks, just avoid Affinity Focus.
+IG will generally gain the most benefit out of Element Focus for most matchups despite the weapon still prioritizing raw. Attack Focus is close and will benefit more on non-AT Arkveld as a matchup or when using external Affinity like Corrupted Mantle/team buffs, or when using a status Artian Weapon despite them being weak. The difference is marginal in the end for normal elemental picks, just avoid Affinity Focus.
 
+As far as Set Bonus and Group Skill rolls go, the primary goal is to get Gore Magala’s Tyranny and Lord’s Soul for most cases. Individually, Gore’s bonus on the weapon is more impactful than Lord’s Soul.
 
+The Gathering Hall FAQ calls this the most universal pairing, with exceptions in the individual sets. It also favors Attack Focus in poor elemental matchups, alongside the affinity and status cases above.
 
-As far as Set Bonus and Group Skill rolls go, the primary goal is to get Gore Magala’s Tyranny and Lord’s Soul for most cases.
-
-##### Upgrade Tiers
+#### Upgrade Tiers:
 
 You are also able to upgrade reinforcements to tiers, resulting in “EX” being the highest tier. You are only able to get 2 “EX” reinforcements per any one reinforcement type, so if the weapon has 3 Attack rolls you will only ever be able to get EX on the first two and the last will be stuck at level 3 maximum.
 
-Because of this EX rule 2 Element EX reinforcements are ideal for niche cases like Gogmazios late phases that have extremely high element hitzones.
+Because of this rule 2 Element EX reinforcements are ideal for niche cases like Gogmazios late phases that have extremely high element hitzones. Also note that this is the same for other reinforcement levels too, but it’s less relevant for them.
 
 2 Attack EX, 2 Attack III, 1 Sharpness EX is the generalized “best roll” for IG now. Gogma Artian weapons allow you to re-roll the reinforcements if you lack this template, however you can’t re-roll individual ones and must roll all 5 over.
 
 If choosing from a selection of less than ideal rolls, prioritize ones with 1 Sharpness reinforcement at minimum and as many Attack reinforcements as possible. This applies to both normal Artian Weapons and Gogma Artian weapons, as Gogma is just a strict upgrade over them.
 
-Generally the priority for Artian Weapon augments (from highest to lowest) is still: 1 Sharpness > Attack > Affinity >>> Element.
+Generally the priority for Artian Weapon augments (from highest to lowest) is still: 1 Sharpness &gt; Attack &gt; Affinity &gt;&gt;&gt; Element.
 
-##### Artian TLDR
+#### Artian TLDR:
 
 3 Attack Infusion elemental parts.
 
@@ -346,29 +347,30 @@ Element Focus for Gogma.
 Raw Attack + Sharpness Reinforcements.
 
 Gore Magala’s Tyranny + Lord’s Soul as Set Bonus + Group Skill.
-### RNG Talismans
+
+## RNG Talismans:
 
 Charm info sheets via Wiggler group (make a copy to use the 2nd sheet)
 
-- [[MHWilds] Amulet Tables](https://docs.google.com/spreadsheets/d/1fpkamu1VzEpX8dZqecygW1GflKyvdY2975Y0d9SUt04/htmlview?usp=sharing#gid=0)
-- [Is This Charm Possible? — Whylds edition](https://docs.google.com/spreadsheets/d/1QboeJMr66QGL9EZZ5fAmtP8boLVdBzXHk5JbjTJGghE/edit?usp=sharing)
+[&#91;MHWilds&#93; Amulet Tables](https://docs.google.com/spreadsheets/d/1fpkamu1VzEpX8dZqecygW1GflKyvdY2975Y0d9SUt04/htmlview?usp=sharing#gid=0) [is this charm Possible Whylds edition](https://docs.google.com/spreadsheets/d/1QboeJMr66QGL9EZZ5fAmtP8boLVdBzXHk5JbjTJGghE/edit?usp=sharing)
 
 Generally it’s only worthwhile to use RNG talismans when they are close to if not exactly ideal rolls.
 
-Attack Boost and Critical Eye can generally be interchanged; Attack Boost is generally better with more Affinity and skill points, where Critical Eye is better when lacking weapon skills due to using other things like sharpness management.
+Attack Boost and Critical Eye can be roughly interchanged; Attack Boost is often better with more Affinity and skill points, where Critical Eye is better when lacking weapon skills due to using other things like sharpness management, or using more raw skills like Resentment.
 
 “Perfect” IG charm example:
 
 What charm a set uses will depend on the set; usually R8 charms are preferred. Other variants of identical charms in each rarity exist too.
 
-![Perfect Insect Glaive RNG charm example](/wilds/insect_glaive/images/insect-glaive-perfect-charm.png)
+![RNG Talismans:](/wilds/insect_glaive/images/ige-021f2013cf7b.png)
 
 - The R8 charms allow you to drop two levels of a 3 slot skill point (like Weakness Exploit) to get the most extra weapon skills.
 
 - Usually you are aiming for 3,10,0 charms or 3,8,5 charms with all 3 size 1 slots for R8. 2,1,10 also works with Airborne and different weapon decorations.
-### Craftable Sets (Details)
 
-Sets are shown with a village meal (Azuz default) and Powercharm + Mega Demondrug active.
+## Craftable Sets (Details):
+
+Sets are shown with a village meal (Azuz default, but any work) and Powercharm + Mega Demondrug active.
 
 Remember to use Might Seed and Demon Powder as well for standard buffs.
 
@@ -377,251 +379,244 @@ Craftable sets are made with no RNG dependency on charms or weapon Set Bonus/Gro
 You can use tools like the [Set Searcher](https://mhwilds.wiki-db.com/sim/) or [Builder](https://www.mathhunter.ca/index.html) present to adjust your own set accordingly when necessary.
 
 The weapons should be the specific element the monster you’re fighting is weak to, or Blast as a weaker universal pick.
-#### [Lagia Craftable:](https://www.mathhunter.ca/insectglaive.html?id=limbollor;dragonattackinfusion;dragonattackinfusion;dragonattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;arkvulcanhelmgamma;udramiremailgamma;azureagesleevealpha;lagiacruscoilbeta;arkvulcangreavesgamma;agitator;3;?;0;?;0;criticaljeweliii;criticaljewelii;flightattackjwl;earplugsjewel;?;?;challengerjewel;challengerjewel;?;tenderizerjewel;?;?;mightyjewel;mightyjewel;?;chainjewel;counterjewel;?;?;?;?;foebeetle;elementfocus;?;?;;;;;;?)
 
-![Lagia craftable Insect Glaive endgame set](/wilds/insect_glaive/images/insect-glaive-lagia-craftable.png)
+### Lagia Craftable:
 
-The new incarnation of a standard Lagia 2p craftable set thanks to AT Arkveld’s helm. If you haven’t killed AT Arkveld yet, use the previous version by using Lagia legs, and AT Rey Helm+Gloves. Lagia 2p is shown at 33% uptime. Latent Power is shown at 50% uptime.
+![Lagia Craftable:](/wilds/insect_glaive/images/ige-6e7701124add.png)
+
+The new incarnation of a standard Lagia 2p craftable set thanks to AT Arkveld’s helm. Lagia 2p is shown at 33% uptime. Latent Power is shown at 50% uptime.
 
 The USJ armor now provides this set access to 1 level of Adrenaline Rush compared to before. It is shown at 20% uptime.
 
-##### Set Adjustments
-
-- Old Lagia General:
-
-  - [Here](https://www.mathhunter.ca/insectglaive.html?id=limbollor;dragonattackinfusion;dragonattackinfusion;dragonattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;reysandhelmgamma;udramiremailgamma;reysandbracesgamma;lagiacruscoilbeta;lagiacrusgreavesbeta;agitator;3;?;0;?;0;criticaljeweliii;criticaljewelii;flightattackjwl;tenderizerjewel;?;?;challengerjewel;challengerjewel;?;chainjewel;earplugsjewel;?;counterjewel;mightyjewel;?;?;?;?;?;?;?;foebeetle;elementfocus;?;?;;;;0;;?) is the old Lagia craftable template set that doesn’t rely on AT Arkveld gear.
-
-  - It’s slightly weaker, but offers Rey 2p for LP uptime and is able to drop to Earplugs 0 if desired
+#### Set Adjustments:
 
 - AT Uth Duna Legs:
 
-  - Using the AT Uth legs can drop the extremely weak Flayer levels and Arkveld 2p, along with Blight Resistance to instead gain Quick Sheathe 3 and 2 more spare size 1 slots.
+- Using the AT Uth legs can drop the extremely weak Flayer levels and Arkveld 2p, along with Blight Resistance to instead gain Quick Sheathe 3 and 2 more spare size 1 slots.
 
 - AT Rey Gloves:
 
-  - [Here](https://www.mathhunter.ca/insectglaive.html?id=limbollor;dragonattackinfusion;dragonattackinfusion;dragonattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;arkvulcanhelmgamma;udramiremailgamma;reysandbracesgamma;lagiacruscoilbeta;azureagegetaalpha;agitator;3;?;0;?;0;criticaljeweliii;criticaljewelii;flightattackjwl;earplugsjewel;?;?;challengerjewel;challengerjewel;?;tenderizerjewel;chainjewel;?;mightyjewel;mightyjewel;?;counterjewel;?;?;?;?;?;foebeetle;elementfocus;goremagalastyranny;lordssoul;;;;;;?) is a variant with AT Rey gloves possible with USJ legs that is nearly identical to the shown set.
+- [Here](https://www.mathhunter.ca/insectglaive.html?id=limbollor;dragonattackinfusion;dragonattackinfusion;dragonattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;arkvulcanhelmgamma;udramiremailgamma;reysandbracesgamma;lagiacruscoilbeta;azureagegetaalpha;agitator;3;?;0;?;0;criticaljeweliii;criticaljewelii;flightexpertjewel;earplugsjewel;?;?;challengerjewel;challengerjewel;?;tenderizerjewel;chainjewel;?;mightyjewel;mightyjewel;?;counterjewel;?;?;?;?;?;foebeetle;elementfocus;goremagalastyranny;lordssoul;;;;;;?) is a variant with AT Rey gloves possible with USJ legs that is nearly identical to the shown set.
 
-    - It has EE2 and 1 more size 1 slot over the AT Arkveld legs in exchange for losing the near irrelevant Flayer 2 / Arkveld 2p and the marginally more relevant Blight Resistance.
+- It has EE2 and 1 more size 1 slot over the AT Arkveld legs in exchange for losing the near irrelevant Flayer 2 / Arkveld 2p and the marginally more relevant Blight Resistance.
 
 - AT Arkveld Gloves:
 
-  - [Here](https://www.mathhunter.ca/insectglaive.html?id=limbollor;dragonattackinfusion;dragonattackinfusion;dragonattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;lagiacrushelmbeta;udramiremailgamma;arkvulcanvambracesgamma;lagiacruscoilbeta;arkvulcangreavesgamma;agitator;3;?;0;?;0;criticaljeweliii;criticaljewelii;flightexpertjewel;chainjewel;counterjewel;?;challengerjewel;challengerjewel;?;?;?;?;earplugsjewel;earplugsjewel;?;tenderizerjewel;tenderizerjewel;?;?;?;?;foebeetle;elementfocus;goremagalastyranny;lordssoul;;;;;;?) is a variant with both AT Ark legs and gloves to fit Flayer 4 at the cost of the one Latent Power/ADR point, which despite more skill points is still on average weaker due to how bad Flayer is.
+- [Here](https://www.mathhunter.ca/insectglaive.html?id=limbollor;dragonattackinfusion;dragonattackinfusion;dragonattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;lagiacrushelmbeta;udramiremailgamma;arkvulcanvambracesgamma;lagiacruscoilbeta;arkvulcangreavesgamma;agitator;3;?;0;?;0;criticaljeweliii;criticaljewelii;flightexpertjewel;chainjewel;counterjewel;?;challengerjewel;challengerjewel;?;?;?;?;earplugsjewel;earplugsjewel;?;tenderizerjewel;tenderizerjewel;?;?;?;?;foebeetle;elementfocus;goremagalastyranny;lordssoul;;;;;;?) is a variant with both AT Ark legs and gloves to fit Flayer 4 at the cost of the one Latent Power/ADR point, which despite more skill points is still on average weaker due to how bad Flayer is.
 
-    - This variant fits Earplugs 2 and Blight Res 2 as well, which would be the primary reason to use it rather than Flayer.
+- This variant fits Earplugs 2 and Blight Res 2 as well, which would be the primary reason to use it rather than Flayer.
 
-    - 1 point of Earplugs could also be dropped for any other size 2 decoration.
-#### [Resentment Craftable:](https://www.mathhunter.ca/insectglaive.html?id=limbollor;dragonattackinfusion;dragonattackinfusion;dragonattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;arkvulcanhelmgamma;udramiremailgamma;lagiacrusbracesbeta;lagiacruscoilbeta;udramiregreavesgamma;agitator;3;?;0;?;0;criticaljeweliii;criticaljewelii;flightexpertjewel;earplugsjewel;?;?;challengerjewel;challengerjewel;?;chainjewel;?;?;mightyjewel;mightyjewel;?;furorjewel;?;?;?;?;?;foebeetle;elementfocus;?;?;0;;;;;?)
+- 1 point of Earplugs could also be dropped for any other size 2 decoration.
 
-![Resentment craftable Insect Glaive endgame set](/wilds/insect_glaive/images/insect-glaive-resentment-craftable.png)
+- Craftable Gore 2p:
 
-Resentment is another option as an efficient damage skill that can be fit on top of standard sets. While uptime on it can be inconsistent similar to Latent Power, only as low as 30% uptime is necessary for this set to start beating the previous version.
+- With Sororal armor, it is possible to make craftable sets that still use Gore 2p, however the large amount of sacrifices needed to fit 2 pieces of inefficient armor end up making it not worthwhile compared to the standard Lagia 2p shown.
+
+- [Here](https://www.mathhunter.ca/insectglaive.html?id=limbollor;dragonattackinfusion;dragonattackinfusion;dragonattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;arkvulcanhelmgamma;dahaadshardmailgamma;sororalvambracesalpha;gorecoilbeta;dahaadshardgreavesgamma;agitator;3;?;0;?;0;criticaljeweliii;criticaljewelii;flightattackjwl;earplugsjewel;sanejewel;?;counterjewel;counterjewel;?;counterjewel;?;?;mightyjewel;mightyjewel;?;mightyjewel;?;?;?;?;?;foebeetle;elementfocus;?;?;;;;;;?) is an example of it, notably only able to fit 1 point of Antivirus and thus having 0 extra 1 slots too.
+
+- It is also possible to drop Agitator/Burst to fit the remaining Antivirus points, but it ends up being even worse output wise.
+
+### Resentment Craftable:
+
+![Resentment Craftable:](/wilds/insect_glaive/images/ige-57a7c7869ba5.png)
+
+Resentment is another option as an efficient damage skill that can be fit on top of standard sets. While uptime on it can be inconsistent similar to Latent Power, only as low as 30% uptime is necessary for this set to be near the previous version.
 
 This set is essentially just a variant of the previous Lagia set, however it’s being shown separately. With high uptime on Resentment these sets are the strongest options for craftable sets.
 
-##### Set Adjustments
+#### Set Adjustments:
 
 - Earplugs 2:
 
-  - This set has an easy time fitting Earplugs 2 by simply dropping a Resentment point, however that does mean it will need more Resentment uptime to equalize sets without Resentment.
+- This set has an easy time fitting Earplugs 2 by simply dropping a Resentment point, however that does mean it will need more Resentment uptime to equalize sets without Resentment.
+
+- This makes it preferable for matchups that need Earplugs 2 like Zoh Shia (which also needs Windproof 2 with the size 1 slots.)
 
 - Latent Power 1:
 
-  - 1 point of Latent Power can be used over the Burst level to help with Affinity, roughly being equal to it at around 50% LP uptime.
+- 1 point of Latent Power can be used over the Burst level to help with Affinity, roughly being equal to it at around 50% LP uptime.
 
-  - Burst is primarily shown because external/inconsistent Affinity sources exist and it’s a highly valuable frontloaded point.
+- Burst is primarily shown because external/inconsistent Affinity sources exist and it’s a highly valuable frontloaded point.
 
 - USJ Armor:
 
-  - [Here](https://www.mathhunter.ca/insectglaive.html?id=limbollor;dragonattackinfusion;dragonattackinfusion;dragonattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;arkvulcanhelmgamma;udramiremailgamma;udramirebracesgamma;lagiacruscoilbeta;azureagegetaalpha;agitator;3;?;0;?;0;criticaljeweliii;criticaljewelii;flightexpertjewel;earplugsjewel;?;?;chainjewel;challengerjewel;?;tenderizerjewel;?;?;mightyjewel;mightyjewel;?;counterjewel;?;?;?;?;?;foebeetle;elementfocus;goremagalastyranny;lordssoul;;;;;;?) is a variant with USJ legs and AT Nu Udra gloves that drops a level of Agitator in exchange for 1 level of Latent Power and Adrenaline Rush.
+- [Here](https://www.mathhunter.ca/insectglaive.html?id=limbollor;dragonattackinfusion;dragonattackinfusion;dragonattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;arkvulcanhelmgamma;udramiremailgamma;udramirebracesgamma;lagiacruscoilbeta;azureagegetaalpha;agitator;3;?;0;?;0;criticaljeweliii;criticaljewelii;flightexpertjewel;earplugsjewel;?;?;chainjewel;challengerjewel;?;tenderizerjewel;?;?;mightyjewel;mightyjewel;?;counterjewel;?;?;?;?;?;foebeetle;elementfocus;goremagalastyranny;lordssoul;;;;;;?) is a variant with USJ legs and AT Nu Udra gloves that drops a level of Agitator in exchange for 1 level of Latent Power and Adrenaline Rush.
 
-    - While slightly weaker depending on uptimes, this set also has 3 more size 1 slots at the cost of Speed Eating 3.
+- While slightly weaker depending on uptimes, this set also has 3 more size 1 slots at the cost of Speed Eating 3.
 
-    - With 20% ADR and 50% LP uptime, the set equalizes the main version at around 80% Agitator uptime.
+- With 20% ADR and 50% LP uptime, the set equalizes the main version at around 80% Agitator uptime.
 
-  - USJ gloves are also usable on the same set as the image, however have no advantage over the USJ leg variant linked outside of being able to drop 1 Resentment point for Earplugs 2.
-#### [Fulgur Craftable:](https://www.mathhunter.ca/insectglaive.html?id=limbollor;dragonattackinfusion;dragonattackinfusion;dragonattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;gfulgurhelmbeta;udramiremailgamma;gogmaziosvambracesalpha;reysandcoilgamma;dahaadshardgreavesgamma;weaknessexploit;3;?;0;?;0;criticaljeweliii;criticaljewelii;flightattackjwl;chainjewel;?;?;challengerjewel;challengerjewel;?;counterjewel;?;?;?;?;?;earplugsjewel;?;?;?;?;?;foebeetle;elementfocus;?;?;2;;;;;?)
+- USJ gloves are also usable on the same set as the image, however have no advantage over the USJ leg variant linked outside of being able to drop 1 Resentment point for Earplugs 2.
 
-![Fulgur craftable Insect Glaive endgame set](/wilds/insect_glaive/images/insect-glaive-fulgur-craftable.png)
+### Fulgur Craftable:
+
+![Fulgur Craftable:](/wilds/insect_glaive/images/ige-9d846494ceca.png)
 
 The previous Fulgur craftable set can now take advantage of the Weakness Exploit 3 charm to fit Gogmazios gloves over Fulgur gloves to open up space to fit Agi 5 and Burst 1 together. Maximum Might is overcapped, but Rey Coil is still the ideal Lord’s Soul coil to use here as Latent Power is necessary to make up for the lost Affinity from not having a directly Affinity boosting bonus and Agitator is already on other pieces.
 
 LP is shown at 50% uptime in which it is nearly equal to other craftable sets, but any more uptime will let it pull ahead further. It unfortunately can’t fit Rey 2p easily for extended LP duration.
 
-##### Set Adjustments
+#### Set Adjustments:
 
-- Earplugs 2:
+- AT Udra Chest:
 
-  - While ideally you could drop the overcapped point of Maximum Might for Earplugs 2, reworking the set around that would require a set bonus or group skill rolled on the weapon.
+- The AT Nu Udra torso is identical skill wise here, just missing the Dahaad 2p which is hardly relevant for IG as it lacks the ability to power clash.
 
-- AT Jin chest:
+- Stamina Surge 1:
 
-  - The AT Jin torso is identical here and gains Jin 2p for free, so despite it being hardly relevant for IG it is a possibility for a strict upgrade.
+- [Here](https://www.mathhunter.ca/insectglaive.html?id=limbollor;dragonattackinfusion;dragonattackinfusion;dragonattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;arkvulcanhelmgamma;udramiremailgamma;gogmaziosvambracesalpha;gfulgurcoilbeta;dahaadshardgreavesgamma;agitator;3;?;0;?;0;criticaljeweliii;criticaljewelii;flightattackjwl;counterjewel;?;?;challengerjewel;chainjewel;?;mightyjewel;?;?;throttlejewel;throttlejewel;?;earplugsjewel;?;?;?;?;?;foebeetle;elementfocus;?;?;0;;;2;;?) is a variant that gains a Stamina Surge level from using G. Fulgur coil at the cost of being able to use Dahaad 2p.
 
-  - Udra chest is simply shown since it’s identical otherwise.
-### Minor RNG Sets (Details)
+## Minor RNG Sets (Details):
 
-Sets are shown with a village meal (Azuz default) and Powercharm + Mega Demondrug active.
+Sets are shown with a village meal (Azuz default, but any work) and Powercharm + Mega Demondrug active.
 
 Remember to use Might Seed and Demon Powder as well for standard buffs.
 
-Minor RNG sets are made considering only a Set Bonus roll on Gogma Artian weapons, but otherwise no Group Skill together and still using craftable charms.
+Minor RNG sets are made relying only a Set Bonus roll on Gogma Artian weapons, but otherwise no Group Skill together and still using craftable charms.
 
 You can use tools like the [Set Searcher](https://mhwilds.wiki-db.com/sim/) or [Builder](https://www.mathhunter.ca/index.html) present to adjust your own set accordingly when necessary.
 
 The weapons should be the specific element the monster you’re fighting is weak to, or Blast as a weaker universal pick.
-#### [Gore General:](https://www.mathhunter.ca/insectglaive.html?id=limbollor;dragonattackinfusion;dragonattackinfusion;dragonattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;arkvulcanhelmgamma;udramiremailgamma;udramirebracesgamma;lagiacruscoilbeta;sororalbootsalpha;agitator;3;?;0;?;0;criticaljeweliii;criticaljewelii;flightattackjwl;earplugsjewel;sanejewel;?;challengerjewel;challengerjewel;?;tenderizerjewel;sanejewel;sanejewel;mightyjewel;mightyjewel;?;chainjewel;counterjewel;?;?;?;?;foebeetle;elementfocus;goremagalastyranny;?;0;;;;;?)
 
-![Gore general Insect Glaive endgame set](/wilds/insect_glaive/images/insect-glaive-gore-general.png)
+### Gore General:
+
+![Gore General:](/wilds/insect_glaive/images/ige-a67bb6944243.png)
 
 The new Sororal armor benefits minor RNG sets by allowing them to use a more efficient piece when fitting the Gore set bonus. It’s now so efficient to use compared to before that running Resentment 3 with AT Nu Udra gloves is simply stronger than alternate options even with minimal uptime on Resentment itself.
 
-This set does still lack many spare size 1 slots as many sets with Gore’s bonus tends to due to fitting Antivirus 3, though it still has a singular spare one compared to none before. 1 point of Antivirus can be dropped (with Crit Eye put back on the Airborne deco) if necessary.
+This set does still lack many spare size 1 slots as many sets with Gore’s bonus tend to due to fitting Antivirus 3, though it still has a singular spare one compared to none before. 1 point of Antivirus can be dropped (with Crit Eye put on the Airborne deco) if necessary, such as fitting Dragon Resistance 2 to hit the 20 breakpoint to be immune to dragonblight on AT Arkveld.
 
-##### Set Adjustments
+#### Set Adjustments:
 
 - Dropping Resentment:
 
-  - If truly disfavoring Resentment and wanting to fit other non-damage skills, it’s possible to replace the gloves with other AT pieces or the Sororal Gloves which open up the leg slot for AT pieces instead.
+- If truly disfavoring Resentment and wanting to fit other skills, it’s possible to replace the gloves with other AT pieces or the Sororal Gloves which open up the leg slot for AT pieces instead.
 
-  - [Here](https://www.mathhunter.ca/insectglaive.html?id=limbollor;dragonattackinfusion;dragonattackinfusion;dragonattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;sororalearringsalpha;udramiremailgamma;gogmaziosvambracesalpha;dahaadshardcoilgamma;dunawildgreavesgamma;weaknessexploit;3;?;0;?;0;criticaljeweliii;criticaljewelii;flightattackjwl;earplugsjewel;?;?;tenderizerjewel;tenderizerjewel;?;mightyjewel;?;?;sanejewel;?;?;counterjewel;sanejewel;sanejewel;?;?;?;foebeetle;elementfocus;goremagalastyranny;lordssoul;;;;;;?) is a variant that drops Resentment to fit 3 spare size 1 slots.
+- [Here](https://www.mathhunter.ca/insectglaive.html?id=limbollor;dragonattackinfusion;dragonattackinfusion;dragonattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;sororalearringsalpha;udramiremailgamma;gogmaziosvambracesalpha;dahaadshardcoilgamma;dunawildgreavesgamma;weaknessexploit;3;?;0;?;0;criticaljeweliii;criticaljewelii;flightattackjwl;earplugsjewel;?;?;tenderizerjewel;tenderizerjewel;?;mightyjewel;?;?;sanejewel;?;?;counterjewel;sanejewel;sanejewel;?;?;?;foebeetle;elementfocus;goremagalastyranny;lordssoul;;;;;;?) is a variant that drops Resentment to fit 3 spare size 1 slots.
 
-  - [Here](https://www.mathhunter.ca/insectglaive.html?id=limbollor;dragonattackinfusion;dragonattackinfusion;dragonattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;arkvulcanhelmgamma;udramiremailgamma;arkvulcanvambracesgamma;orioncoatalpha;goregreavesbeta;agitator;3;?;0;?;0;criticaljeweliii;criticaljewelii;flightattackjwl;counterjewel;?;?;challengerjewel;challengerjewel;?;?;?;?;mightyjewel;mightyjewel;mightyjewel;chainjewel;sanejewel;sanejewel;?;?;?;foebeetle;elementfocus;goremagalastyranny;lordssoul;;;;;;?) is a similar variant that has 3 spare size 1 slots but with the weak Arkveld 2p + Flayer 2 over the QS3 + Bind Res 2.
+- [Here](https://www.mathhunter.ca/insectglaive.html?id=limbollor;dragonattackinfusion;dragonattackinfusion;dragonattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;arkvulcanhelmgamma;udramiremailgamma;arkvulcanvambracesgamma;orioncoatalpha;goregreavesbeta;agitator;3;?;0;?;0;criticaljeweliii;criticaljewelii;flightattackjwl;counterjewel;?;?;challengerjewel;challengerjewel;?;?;?;?;mightyjewel;mightyjewel;mightyjewel;chainjewel;sanejewel;sanejewel;?;?;?;foebeetle;elementfocus;goremagalastyranny;lordssoul;;;;;;?) is a similar variant that has 3 spare size 1 slots but with the weak Arkveld 2p + Flayer 2 over the QS3 + Bind Res 2.
 
-    - This variant can also drop the spare 1 slots by using Sororal legs to instead fit Earplugs 2.
+- This variant can also drop the spare 1 slots by using Sororal legs to instead fit Earplugs 2.
 
 - Evade Window:
 
-  - [Here](https://www.mathhunter.ca/insectglaive.html?id=limbollor;dragonattackinfusion;dragonattackinfusion;dragonattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;arkvulcanhelmgamma;udramiremailgamma;gorevambracesbeta;lagiacruscoilbeta;dunawildgreavesgamma;agitator;3;?;0;?;0;criticaljeweliii;criticaljewelii;flightattackjwl;earplugsjewel;?;?;tenderizerjewel;chainjewel;?;counterjewel;evasionjewel;?;mightyjewel;mightyjewel;sanejewel;challengerjewel;sanejewel;sanejewel;?;?;?;foebeetle;elementfocus;goremagalastyranny;?;;;;;;?) is an option that forces Evade Window 2 in order to fit maximum iframes when combined with Azuz meal while losing Resentment.
+- [Here](https://www.mathhunter.ca/insectglaive.html?id=limbollor;dragonattackinfusion;dragonattackinfusion;dragonattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;arkvulcanhelmgamma;udramiremailgamma;gorevambracesbeta;lagiacruscoilbeta;dunawildgreavesgamma;agitator;3;?;0;?;0;criticaljeweliii;criticaljewelii;flightattackjwl;earplugsjewel;?;?;tenderizerjewel;chainjewel;?;counterjewel;evasionjewel;?;mightyjewel;mightyjewel;sanejewel;challengerjewel;sanejewel;sanejewel;?;?;?;foebeetle;elementfocus;goremagalastyranny;?;;;;;;?) is an option that forces Evade Window 2 in order to fit maximum iframes when combined with Azuz meal while losing Resentment.
 
-    - Alternatively it can easily fit Earplugs 2 for matchups that necessitate it by simply dropping 1 Evade Window level.
+- Alternatively it can easily fit Earplugs 2 for matchups that necessitate it by simply dropping 1 Evade Window level.
 
-  - [Here](https://www.mathhunter.ca/insectglaive.html?id=limbollor;dragonattackinfusion;dragonattackinfusion;dragonattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;arkvulcanhelmgamma;dahaadshardmailgamma;sororalvambracesalpha;dahaadshardcoilgamma;rathalosgreavesbeta;maximummight;3;?;0;?;0;criticaljeweliii;criticaljewelii;flightattackjwl;earplugsjewel;sanejewel;?;counterjewel;counterjewel;?;counterjewel;?;?;sanejewel;?;?;tenderizerjewel;tenderizerjewel;sanejewel;?;?;?;foebeetle;elementfocus;goremagalastyranny;?;;;;;2;?) is a similar EW2 variant that instead fits Dahaad 2p and 1 point of Evade Extender at the cost of the remaining size 1 slot.
+- [Here](https://www.mathhunter.ca/insectglaive.html?id=limbollor;dragonattackinfusion;dragonattackinfusion;dragonattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;arkvulcanhelmgamma;dahaadshardmailgamma;sororalvambracesalpha;dahaadshardcoilgamma;rathalosgreavesbeta;maximummight;3;?;0;?;0;criticaljeweliii;criticaljewelii;flightattackjwl;earplugsjewel;sanejewel;?;counterjewel;counterjewel;?;counterjewel;?;?;sanejewel;?;?;tenderizerjewel;tenderizerjewel;sanejewel;?;?;?;foebeetle;elementfocus;goremagalastyranny;?;;;;;2;?) is a similar EW2 variant that instead fits Dahaad 2p and 1 point of Evade Extender at the cost of the remaining size 1 slot.
 
-    - This variant also uses the Maximum Might/Counterstrike charm, meaning it can be replaced with a perfect 2,9,0 R6 RNG charm as a strict upgrade to free up a weapon slot and gain 1 spare size 1 slot back.
+- This variant also uses the Maximum Might/Counterstrike charm, meaning it can be replaced with a perfect 2,9,0 R6 RNG charm (Airborne + CS/MM 2, 2-1-0) as a strict upgrade to free up a weapon slot and gain 1 spare size 1 slot back.
 
 - Earplugs 2:
 
-  - While the shown set has to drop a Counterstrike point for Earplugs 2, swapping to Sororal Gloves and AT Uth Duna legs can allow you to drop Resentment for it instead.
+- While the shown set has to drop a Counterstrike point for Earplugs 2, swapping to Sororal Gloves and AT Uth Duna legs can allow you to drop Resentment for it instead.
 
-  - Other variants linked earlier can also fit Earplug 2.
+- Other variants linked earlier can also fit Earplug 2.
 
 - Dahaad 2p:
 
-  - While IG can’t reliably use Dahaad 2p on most matchups, it’s still possible to fit for niche situations where it could activate.
+- While IG can’t reliably use Dahaad 2p on most matchups, it’s still possible to fit for niche situations where it could activate.
 
-  - [Here](https://www.mathhunter.ca/insectglaive.html?id=limbollor;dragonattackinfusion;dragonattackinfusion;dragonattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;sororalearringsalpha;udramiremailgamma;gogmaziosvambracesalpha;dahaadshardcoilgamma;dahaadshardgreavesgamma;weaknessexploit;3;?;0;?;0;criticaljeweliii;criticaljewelii;flightattackjwl;challengerjewel;sanejewel;sanejewel;counterattackjewel;counterjewel;?;mightyjewel;sanejewel;?;?;?;?;earplugsjewel;?;?;?;?;?;foebeetle;elementfocus;goremagalastyranny;lordssoul;;;;;;?) is a variant that drops Resentment to instead fit Dahaad 2p and Adrenaline Rush 1.
+- [Here](https://www.mathhunter.ca/insectglaive.html?id=limbollor;dragonattackinfusion;dragonattackinfusion;dragonattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;sororalearringsalpha;udramiremailgamma;gogmaziosvambracesalpha;dahaadshardcoilgamma;dahaadshardgreavesgamma;weaknessexploit;3;?;0;?;0;criticaljeweliii;criticaljewelii;flightattackjwl;challengerjewel;sanejewel;sanejewel;counterattackjewel;counterjewel;?;mightyjewel;sanejewel;?;?;?;?;earplugsjewel;?;?;?;?;?;foebeetle;elementfocus;goremagalastyranny;lordssoul;;;;;;?) is a variant that drops Resentment to instead fit Dahaad 2p and Adrenaline Rush 1.
 
-  - There are also variants with Dahaad 2p that use the Maximum Might/Counterstrike charm and thus could be replaced by a perfect 2,9,0 R6 RNG charm, though these miss out on the ADR point.
-### Full RNG Sets (Details)
+- There are also variants with Dahaad 2p that use the Maximum Might/Counterstrike charm and thus could be replaced by a perfect 2,9,0 R6 RNG charm (Airborne + CS/MM 2, 2-1-0) though these miss out on the ADR point.
 
-Sets are shown with a village meal (Azuz default) and Powercharm + Mega Demondrug active.
+## Full RNG Sets (Details):
+
+Sets are shown with a village meal (Azuz default, but any work) and Powercharm + Mega Demondrug active.
 
 Remember to use Might Seed and Demon Powder as well for standard buffs.
 
 With TU4 there are many possible variants and similar sets that exist thanks to rolling set bonuses on weapons and the Transcendence system. As always sets shown here are templates and ideas meant to give context to what IG prioritizes overall, not the only ones usable.
 
+Full RNG sets are the pinnacle of equipment strength fully utilizing all RNG systems available on weapons and charms.
+
 Gore’s set bonus is generally ideal on the Gogma Artian weapons alongside Lord’s Soul group skill.
 
-Fortify is also a possibility; see the Fortify section below.
+Fortify is also a possibility, see the 3rd tab.
 
 The weapons should be the specific element the monster you’re fighting is weak to, or Blast as a weaker universal pick.
-#### [RNG General:](https://www.mathhunter.ca/insectglaive.html?id=limbollor;dragonattackinfusion;dragonattackinfusion;dragonattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;arkvulcanhelmgamma;udramiremailgamma;sororalvambracesalpha;blangocoilbeta;gogmaziosgreavesalpha;attackboost;3;?;0;agitator;1;criticaljeweliii;criticaljewelii;flightattackjwl;earplugsjewel;?;?;tenderizerjewel;tenderizerjewel;?;mightyjewel;?;?;mightyjewel;mightyjewel;?;challengerjewel;counterjewel;sanejewel;attackjewel;sanejewel;sanejewel;foebeetle;elementfocus;goremagalastyranny;lordssoul;0;;;2;;?)
 
-![Full RNG general Insect Glaive endgame set](/wilds/insect_glaive/images/insect-glaive-rng-general.png)
+### RNG General:
 
-A general template set for Full RNG sets, finally being able to fit all of IG’s desired skills while utilizing a perfect R8 charm. It doesn’t fit any additional set bonuses and still lacks many spare size 1 slots, but it has Peak Performance 2 for free on top.
+![RNG General:](/wilds/insect_glaive/images/ige-b2f12e270a37.png)
 
-##### Set Adjustments
+A general template for Full RNG sets, finally being able to fit all of IG’s desired skills while utilizing a perfect R8 charm. It doesn’t fit any additional set bonuses and still lacks many spare size 1 slots, but it has Peak Performance 2 (and Partbreaker 1 + Evade Extender 1) on top.
+
+#### Set Adjustments:
 
 - Additional Variants:
 
-  - [Here](https://www.mathhunter.ca/insectglaive.html?id=limbollor;dragonattackinfusion;dragonattackinfusion;dragonattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;arkvulcanhelmgamma;udramiremailgamma;gogmaziosvambracesalpha;dahaadshardcoilgamma;sororalbootsalpha;attackboost;3;?;0;burst;1;criticaljeweliii;criticaljewelii;flightattackjwl;earplugsjewel;sanejewel;?;tenderizerjewel;challengerjewel;?;counterjewel;?;?;?;?;?;tenderizerjewel;mightyjewel;?;attackjewel;sanejewel;sanejewel;foebeetle;elementfocus;goremagalastyranny;lordssoul;;0;0;0;0;?) is a variant that is possible to use without Lord’s Soul on the weapon, therefore being more in line with minor RNG sets but still using an RNG charm.
+- [Here](https://www.mathhunter.ca/insectglaive.html?id=limbollor;dragonattackinfusion;dragonattackinfusion;dragonattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;arkvulcanhelmgamma;udramiremailgamma;gogmaziosvambracesalpha;dahaadshardcoilgamma;sororalbootsalpha;attackboost;3;?;0;burst;1;criticaljeweliii;criticaljewelii;flightattackjwl;earplugsjewel;sanejewel;?;tenderizerjewel;tenderizerjewel;?;counterjewel;?;?;?;?;?;challengerjewel;mightyjewel;?;attackjewel;sanejewel;sanejewel;foebeetle;elementfocus;goremagalastyranny;lordssoul;;;;;;?) is a variant that is possible to use without Lord’s Soul on the weapon, therefore being more in line with minor RNG sets but still using an RNG charm.
 
-    - This variant also gains 1 more spare size 1 slot, but loses the 2 Peak Performance levels given by Gogmazios legs.
+- This variant also gains 1 more spare size 1 slot, but loses the 2 Peak Performance levels given by Gogmazios legs.
 
-  - [Here](https://www.mathhunter.ca/insectglaive.html?id=limbollor;dragonattackinfusion;dragonattackinfusion;dragonattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;arkvulcanhelmgamma;udramiremailgamma;gogmaziosvambracesbeta;gorecoilbeta;blangogreavesbeta;attackboost;3;?;0;agitator;1;criticaljeweliii;criticaljewelii;flightattackjwl;earplugsjewel;?;?;tenderizerjewel;tenderizerjewel;?;mightyjewel;sanejewel;?;chainjewel;counterjewel;?;challengerjewel;challengerjewel;?;attackjewel;sanejewel;sanejewel;foebeetle;elementfocus;goremagalastyranny;lordssoul;;;;0;2;?) is a variant that uses Gore coil and fits the (quite weak) Blango 2p bonus.
-
-  - [Here](https://www.mathhunter.ca/insectglaive.html?id=limbollor;dragonattackinfusion;dragonattackinfusion;dragonattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;lagiacrushelmbeta;arkvulcanmailgamma;arkvulcanvambracesgamma;lagiacruscoilbeta;sororalbootsalpha;attackboost;3;?;0;agitator;1;criticaljeweliii;criticaljewelii;flightattackjwl;tenderizerjewel;earplugsjewel;dragonresjewel;tenderizerjewel;earplugsjewel;?;dragonresjewel;dragonresjewel;?;counterjewel;counterjewel;sanejewel;chainjewel;counterjewel;?;attackjewel;sanejewel;sanejewel;foebeetle;elementfocus;goremagalastyranny;lordssoul;;;;0;;?) is one that drops Agitator levels to fit Convert Element 3.
-
-    - This variant also fits Earplugs 2 or any other 2 slot deco.
+- [Here](https://www.mathhunter.ca/insectglaive.html?id=limbollor;dragonattackinfusion;dragonattackinfusion;dragonattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;arkvulcanhelmgamma;udramiremailgamma;gogmaziosvambracesbeta;gorecoilbeta;blangogreavesbeta;attackboost;3;?;0;agitator;1;criticaljeweliii;criticaljewelii;flightattackjwl;earplugsjewel;?;?;tenderizerjewel;tenderizerjewel;?;mightyjewel;sanejewel;?;chainjewel;counterjewel;?;challengerjewel;challengerjewel;?;attackjewel;sanejewel;sanejewel;foebeetle;elementfocus;goremagalastyranny;lordssoul;;;;0;2;?) is a variant that uses Gore coil and fits the (quite weak) Blango 2p bonus.
 
 - Fulgur 2p:
 
-  - [Here](https://www.mathhunter.ca/insectglaive.html?id=limbollor;dragonattackinfusion;dragonattackinfusion;dragonattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;gfulgurhelmbeta;udramiremailgamma;gogmaziosvambracesalpha;gorecoilbeta;dahaadshardgreavesgamma;attackboost;3;?;0;agitator;1;criticaljeweliii;criticaljewelii;flightattackjwl;chainjewel;sanejewel;?;tenderizerjewel;tenderizerjewel;?;mightyjewel;sanejewel;?;tenderizerjewel;counterjewel;?;earplugsjewel;?;?;attackjewel;sanejewel;?;foebeetle;elementfocus;goremagalastyranny;lordssoul;2;;;;;?) is the old Non-LP Fulgur 2p Full RNG set which is slightly weaker but fits the titular bonus that can help with Maximum Might uptime.
+- [Here](https://www.mathhunter.ca/insectglaive.html?id=limbollor;dragonattackinfusion;dragonattackinfusion;dragonattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;gfulgurhelmbeta;udramiremailgamma;gogmaziosvambracesalpha;gorecoilbeta;dahaadshardgreavesgamma;attackboost;3;?;0;agitator;1;criticaljeweliii;criticaljewelii;flightattackjwl;chainjewel;sanejewel;?;tenderizerjewel;tenderizerjewel;?;mightyjewel;sanejewel;?;tenderizerjewel;counterjewel;?;earplugsjewel;?;?;attackjewel;sanejewel;?;foebeetle;elementfocus;goremagalastyranny;lordssoul;2;;;;;?) is the old Non-LP Fulgur 2p Full RNG set which is slightly weaker but fits the titular bonus that can help with Maximum Might uptime.
 
-  - [Here](https://www.mathhunter.ca/insectglaive.html?id=limbollor;dragonattackinfusion;dragonattackinfusion;dragonattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;arkvulcanhelmgamma;udramiremailgamma;gogmaziosvambracesalpha;gfulgurcoilbeta;sororalbootsalpha;attackboost;3;?;0;agitator;1;criticaljeweliii;criticaljewelii;flightattackjwl;earplugsjewel;sanejewel;?;tenderizerjewel;chainjewel;?;counterjewel;?;?;challengerjewel;challengerjewel;?;tenderizerjewel;mightyjewel;?;attackjewel;sanejewel;sanejewel;foebeetle;elementfocus;goremagalastyranny;lordssoul;;0;0;2;0;?) is a variant using new armor.
+- [Here](https://www.mathhunter.ca/insectglaive.html?id=limbollor;dragonattackinfusion;dragonattackinfusion;dragonattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;arkvulcanhelmgamma;udramiremailgamma;gogmaziosvambracesalpha;gfulgurcoilbeta;sororalbootsalpha;attackboost;3;?;0;agitator;1;criticaljeweliii;criticaljewelii;flightattackjwl;earplugsjewel;sanejewel;?;tenderizerjewel;chainjewel;?;counterjewel;?;?;challengerjewel;challengerjewel;?;tenderizerjewel;mightyjewel;?;attackjewel;sanejewel;sanejewel;foebeetle;elementfocus;goremagalastyranny;lordssoul;;0;0;2;0;?) is a variant using new armor.
 
-  - [Here](https://www.mathhunter.ca/insectglaive.html?id=limbollor;dragonattackinfusion;dragonattackinfusion;dragonattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;arkvulcanhelmgamma;gfulgurmailbeta;gogmaziosvambracesalpha;gorecoilbeta;arkvulcangreavesgamma;attackboost;3;?;0;agitator;1;criticaljeweliii;criticaljewelii;flightattackjwl;earplugsjewel;?;?;chainjewel;counterjewel;?;counterjewel;sanejewel;?;challengerjewel;counterjewel;?;tenderizerjewel;tenderizerjewel;?;attackjewel;sanejewel;sanejewel;foebeetle;elementfocus;goremagalastyranny;lordssoul;;2;;;0;?) is a Fulgur 2p set that fits Blight Resistance 2 and 1 more size 1 slot at the cost of an Agitator level, along with other minor differences.
+- [Here](https://www.mathhunter.ca/insectglaive.html?id=limbollor;dragonattackinfusion;dragonattackinfusion;dragonattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;arkvulcanhelmgamma;gfulgurmailbeta;gogmaziosvambracesalpha;gorecoilbeta;arkvulcangreavesgamma;attackboost;3;?;0;agitator;1;criticaljeweliii;criticaljewelii;flightattackjwl;earplugsjewel;?;?;chainjewel;counterjewel;?;counterjewel;sanejewel;?;challengerjewel;counterjewel;?;tenderizerjewel;tenderizerjewel;?;attackjewel;sanejewel;sanejewel;foebeetle;elementfocus;goremagalastyranny;lordssoul;;2;;;0;?) is a Fulgur 2p set that fits Blight Resistance 2 and 1 more size 1 slot at the cost of an Agitator level, along with other minor differences.
 
 - Doshaguma 2p:
 
-  - [Here](https://www.mathhunter.ca/insectglaive.html?id=limbollor;dragonattackinfusion;dragonattackinfusion;dragonattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;arkvulcanhelmgamma;udramiremailgamma;gogmaziosvambracesalpha;doshagumacoilbeta;gogmaziosgreavesalpha;criticaleye;3;?;0;agitator;1;criticaljeweliii;criticaljewelii;flightexpertjewel;earplugsjewel;?;?;challengerjewel;challengerjewel;?;mightyjewel;?;?;tenderizerjewel;tenderizerjewel;?;chainjewel;counterjewel;?;expertjewel;?;?;foebeetle;elementfocus;fulguranjanathstyranny;lordssoul;;;;2;;?) is a variant that fits both Doshaguma 2p and Fulgur 2p at the cost of dropping Gore 2p and relying on Latent Power and Critical Eye for Affinity instead.
+- [Here](https://www.mathhunter.ca/insectglaive.html?id=limbollor;dragonattackinfusion;dragonattackinfusion;dragonattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;arkvulcanhelmgamma;udramiremailgamma;gogmaziosvambracesalpha;doshagumacoilbeta;gogmaziosgreavesalpha;criticaleye;3;?;0;agitator;1;criticaljeweliii;criticaljewelii;flightexpertjewel;earplugsjewel;?;?;challengerjewel;challengerjewel;?;mightyjewel;?;?;tenderizerjewel;tenderizerjewel;?;chainjewel;counterjewel;?;expertjewel;?;?;foebeetle;elementfocus;fulguranjanathstyranny;lordssoul;;;;2;;?) is a variant that fits both Doshaguma 2p and Fulgur 2p at the cost of dropping Gore 2p and relying on Latent Power and Critical Eye for Affinity instead.
 
-    - This variant is generally weaker than other options, but fits 5 size 1 slots.
+- This variant is generally weaker than other options, but fits 5 size 1 slots.
 
-    - Since this variant isn’t using Gore bonus, it’s also applicable on Gore itself when swapping back to Attack Boost and fitting Antivirus to get more Affinity from the monster.
+- This variant can also use Dahaad 2p by swapping the chest and fitting the bonus on the weapon over Fulgur for the rare times when the bonus is relevant on IG.
 
-  - [Here](https://www.mathhunter.ca/insectglaive.html?id=limbollor;dragonattackinfusion;dragonattackinfusion;dragonattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;arkvulcanhelmgamma;udramiremailgamma;sororalvambracesalpha;doshagumacoilalpha;gogmaziosgreavesalpha;attackboost;3;?;0;agitator;1;criticaljeweliii;criticaljewelii;flightattackjwl;earplugsjewel;?;?;tenderizerjewel;tenderizerjewel;?;mightyjewel;?;?;mightyjewel;?;?;challengerjewel;counterjewel;sanejewel;attackjewel;sanejewel;sanejewel;foebeetle;elementfocus;goremagalastyranny;lordssoul;;;0;2;0;?) instead is a variant with Gore bonus, however it’s forced to drop 1 Maximum Might point and rely on Latent Power from Doshaguma coil instead.
+- [Here](https://www.mathhunter.ca/insectglaive.html?id=limbollor;dragonattackinfusion;dragonattackinfusion;dragonattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;arkvulcanhelmgamma;udramiremailgamma;sororalvambracesalpha;doshagumacoilalpha;gogmaziosgreavesalpha;attackboost;3;?;0;agitator;1;criticaljeweliii;criticaljewelii;flightattackjwl;earplugsjewel;?;?;tenderizerjewel;tenderizerjewel;?;mightyjewel;?;?;mightyjewel;?;?;challengerjewel;counterjewel;sanejewel;attackjewel;sanejewel;sanejewel;foebeetle;elementfocus;goremagalastyranny;lordssoul;;;0;2;0;?) instead is a variant with Gore bonus, however it’s forced to drop 1 Maximum Might point and rely on Latent Power from Doshaguma coil instead.
 
-  - [Here](https://www.mathhunter.ca/insectglaive.html?id=limbollor;dragonattackinfusion;dragonattackinfusion;dragonattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;arkvulcanhelmgamma;dahaadshardmailgamma;gogmaziosvambracesalpha;doshagumacoilbeta;gogmaziosgreavesalpha;criticaleye;3;?;0;burst;1;criticaljeweliii;criticaljewelii;flightexpertjewel;earplugsjewel;dragonresjewel;?;counterjewel;counterjewel;?;mightyjewel;?;?;tenderizerjewel;tenderizerjewel;?;challengerjewel;counterjewel;?;expertjewel;dragonresjewel;dragonresjewel;whispervesp;attackfocus;jindahaadsrevolt;lordssoul;;;0;2;;?) is a variant with Gogma 2p and Dahaad 2p from the weapon at the cost of Gore 2p.
-#### [RNG Resentment:](https://www.mathhunter.ca/insectglaive.html?id=limbollor;dragonattackinfusion;dragonattackinfusion;dragonattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;arkvulcanhelmgamma;udramiremailgamma;udramirebracesgamma;lagiacruscoilbeta;sororalbootsalpha;attackboost;3;?;0;agitator;1;criticaljeweliii;criticaljewelii;flightattackjwl;earplugsjewel;?;?;challengerjewel;challengerjewel;?;tenderizerjewel;?;?;mightyjewel;mightyjewel;sanejewel;chainjewel;counterjewel;?;attackjewel;sanejewel;sanejewel;foebeetle;elementfocus;goremagalastyranny;?;0;;;;;?)
+- [Here](https://www.mathhunter.ca/insectglaive.html?id=limbollor;dragonattackinfusion;dragonattackinfusion;dragonattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;arkvulcanhelmgamma;dahaadshardmailgamma;gogmaziosvambracesalpha;doshagumacoilbeta;gogmaziosgreavesalpha;criticaleye;3;?;0;burst;1;criticaljeweliii;criticaljewelii;flightexpertjewel;earplugsjewel;dragonresjewel;?;counterjewel;counterjewel;?;mightyjewel;?;?;tenderizerjewel;tenderizerjewel;?;challengerjewel;counterjewel;?;expertjewel;dragonresjewel;dragonresjewel;whispervesp;attackfocus;jindahaadsrevolt;lordssoul;;;0;2;;?) is a variant with Gogma 2p and Dahaad 2p from the weapon at the cost of Gore 2p.
 
-![Full RNG Resentment Insect Glaive endgame set](/wilds/insect_glaive/images/insect-glaive-rng-resentment.png)
+- Odogaron 2p:
 
-Resentment is still possible to use on Full RNG sets, though unlike craftable sets it needs far higher Resentment uptime to break even with other Full RNG sets due to missing out on Agitator points. 70% uptime is likely unreasonably high for normal matchups, though could exist in cases like Oilwell Basin/AT Nu Udra, or Seregios matchup with bleeding.
+- [Here](https://www.mathhunter.ca/insectglaive.html?id=limbollor;dragonattackinfusion;dragonattackinfusion;dragonattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;arkvulcanhelmgamma;udramiremailgamma;gebonybracesbeta;gorecoilbeta;gebonygreavesbeta;attackboost;3;?;0;agitator;1;criticaljeweliii;criticaljewelii;flightattackjwl;mightyjewel;sanejewel;?;tenderizerjewel;tenderizerjewel;?;challengerjewel;counterjewel;?;challengerjewel;mightyjewel;?;challengerjewel;mightyjewel;?;attackjewel;sanejewel;sanejewel;foebeetle;elementfocus;goremagalastyranny;lordssoul;;;2;0;2;?) is a set with Odogaron 2p, however it’s weaker in output due to losing an Agitator level and also lacks flexibility (0 spare size 1 slots) while having worse extra skills.
 
-On the flip side, the set still benefits from more spare size 1 slots and not needing Lord’s Soul on the weapon. It’s essentially just the minor RNG set but with an RNG charm.
+- There’s generally not much reason to use this, however if the improved Burst duration matters or Agitator uptime is unusually low then it’s an option.
 
-##### Set Adjustments
+### RNG Resentment:
 
-- Lagia 2p:
+![RNG Resentment:](/wilds/insect_glaive/images/ige-4f28de4e83ba.png)
 
-  - [Here](https://www.mathhunter.ca/insectglaive.html?id=limbollor;dragonattackinfusion;dragonattackinfusion;dragonattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;lagiacrushelmbeta;udramiremailgamma;udramirebracesgamma;lagiacruscoilbeta;sororalbootsalpha;attackboost;3;?;0;agitator;1;criticaljeweliii;criticaljewelii;flightattackjwl;chainjewel;earplugsjewel;?;challengerjewel;challengerjewel;?;challengerjewel;?;?;furorjewel;furorjewel;sanejewel;challengerjewel;counterjewel;?;attackjewel;sanejewel;sanejewel;foebeetle;elementfocus;goremagalastyranny;lordssoul;;;;0;0;?) is a variant similar to the old Non-LP Resentment sets that uses Lagia 2p over the AT Arkveld helm.
+Resentment is still possible to use on Full RNG sets, though unlike craftable sets it needs higher (around 60%) Resentment uptime to start beating other Full RNG sets. Additionally, the set still benefits from more spare size 1 slots.
 
-  - This variant is slightly stronger with the high levels of Resentment uptime assumed here, but falls off harder with lower amounts.
+Affinity is overcapped here with Critical Eye usage, but it’s still better than Attack Boost due to this set struggling with Affinity by dropping Weakness Exploit levels. Element Focus is still on average better than Attack Focus despite the overcapped affinity, since some of that affinity comes from Lagia 2p which is inherently low uptime. You can drop 1 level of it for 1 level of AB if desired to cut back on the overcap, but the difference is marginal and highly depends on uptimes.
 
-  - Agitator can be swapped with Weakness Exploit.
+#### Set Adjustments:
 
-- Earplugs 2:
+- AT Ark Helm:
 
-  - [Here](https://www.mathhunter.ca/insectglaive.html?id=limbollor;dragonattackinfusion;dragonattackinfusion;dragonattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;arkvulcanhelmgamma;udramiremailgamma;sororalvambracesalpha;blangocoilbeta;udramiregreavesgamma;attackboost;3;?;0;agitator;1;criticaljeweliii;criticaljewelii;flightattackjwl;earplugsjewel;sanejewel;?;tenderizerjewel;tenderizerjewel;?;mightyjewel;?;?;mightyjewel;mightyjewel;?;earplugsjewel;?;?;attackjewel;sanejewel;sanejewel;foebeetle;elementfocus;goremagalastyranny;lordssoul;;0;0;2;0;?) is a variant with Earplugs 2 by dropping a Resentment point via using AT Nu Udra legs with Sororal arms.
+- [Here](https://www.mathhunter.ca/insectglaive.html?id=limbollor;dragonattackinfusion;dragonattackinfusion;dragonattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;arkvulcanhelmgamma;udramiremailgamma;udramirebracesgamma;lagiacruscoilbeta;sororalbootsalpha;attackboost;3;?;0;agitator;1;criticaljeweliii;criticaljewelii;flightattackjwl;earplugsjewel;?;?;challengerjewel;challengerjewel;?;tenderizerjewel;?;?;mightyjewel;mightyjewel;sanejewel;chainjewel;counterjewel;?;attackjewel;sanejewel;sanejewel;foebeetle;elementfocus;goremagalastyranny;?;;;;;;?) is a variant similar to the Minor RNG Resentment set utilizing the AT Arkveld helm.
+
+- It is slightly weaker with high resentment uptimes, but does not need Lord’s Soul on the weapon and doesn’t lose as much with lower uptime.
+
+- Mind’s Eye:
+
+- This set is a good candidate to use Mind’s Eye for any relevant matchup, as little of its affinity is obtained with Weakness Exploit.
+
+- When using Mind’s Eye, 1 point of Critical Eye and Critical Boost have to be dropped, else 3 points of Critical Eye dropped.
+
+- [Here](https://www.mathhunter.ca/insectglaive.html?id=limbollor;dragonattackinfusion;dragonattackinfusion;dragonattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;lagiacrushelmbeta;udramiremailgamma;udramirebracesgamma;lagiacruscoilbeta;sororalbootsalpha;criticaleye;3;?;0;agitator;1;criticaljeweliii;mindseyejwliii;flightexpertjewel;challengerjewel;earplugsjewel;?;challengerjewel;challengerjewel;?;challengerjewel;?;?;furorjewel;furorjewel;sanejewel;chainjewel;counterjewel;?;criticaljewel;sanejewel;sanejewel;foebeetle;elementfocus;goremagalastyranny;lordssoul;;;;;;?) is an example.
 
 - Gore Coil:
 
-  - [Here](https://www.mathhunter.ca/insectglaive.html?id=limbollor;dragonattackinfusion;dragonattackinfusion;dragonattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;arkvulcanhelmgamma;udramiremailgamma;udramirebracesgamma;gorecoilbeta;blangogreavesalpha;attackboost;3;?;0;agitator;1;criticaljeweliii;criticaljewelii;flightattackjwl;earplugsjewel;sanejewel;?;tenderizerjewel;tenderizerjewel;?;challengerjewel;?;?;chainjewel;mightyjewel;?;mightyjewel;mightyjewel;?;attackjewel;sanejewel;sanejewel;foebeetle;elementfocus;goremagalastyranny;lordssoul;;;;0;2;?) is a nearly identical variant to the shown set that uses Gore coil instead, effectively trading a spare size 1 slot and Partbreaker 1 for 2 points of Constitution.
-#### [Full LP:](https://www.mathhunter.ca/insectglaive.html?id=limbollor;dragonattackinfusion;dragonattackinfusion;dragonattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;sororalearringsalpha;udramiremailgamma;reysandbracesbeta;reysandcoilgamma;blangogreavesalpha;attackboost;3;maximummight;1;antivirus;1;criticaljeweliii;criticaljewelii;flightattackjwl;challengerjewel;?;?;challengerjewel;challengerjewel;?;challengerjewel;?;?;?;?;?;earplugsjewel;earplugsjewel;?;attackjewel;sanejewel;sanejewel;foebeetle;attackfocus;goremagalastyranny;lordssoul;0;;;0;2;?)
+- [Here](https://www.mathhunter.ca/insectglaive.html?id=limbollor;dragonattackinfusion;dragonattackinfusion;dragonattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;arkvulcanhelmgamma;udramiremailgamma;udramirebracesgamma;gorecoilbeta;blangogreavesalpha;attackboost;3;?;0;agitator;1;criticaljeweliii;criticaljewelii;flightattackjwl;earplugsjewel;sanejewel;?;tenderizerjewel;tenderizerjewel;?;challengerjewel;?;?;chainjewel;mightyjewel;?;mightyjewel;mightyjewel;?;attackjewel;sanejewel;sanejewel;foebeetle;elementfocus;goremagalastyranny;lordssoul;;;;0;2;?) is a variant that uses Gore coil, effectively trading a spare size 1 slot and Partbreaker 1 for 2 points of Constitution.
 
-![Full Latent Power Insect Glaive endgame set](/wilds/insect_glaive/images/insect-glaive-full-latent-power.png)
-
-An updated Full LP set is being shown here for reference sake, however due to the introduction of crazy efficient Weakness Exploit armor and slightly better Gore armor the Full LP sets are worse than they were before. This set needs an unreasonably high 80% Latent Power uptime to match with previous sets, though it also has other advantages.
-
-Earplugs 2 is shown on the set as Affinity would overcap with another point of Latent Power despite this set also using Attack Focus over Element Focus. Overcapping Affinity by a bit isn’t inherently bad though, and can improve this set’s average output if the matchup doesn’t need Earplugs 2.
-
-This could also be an option for any matchups where Weakness Exploit is less applicable.
-
-##### Set Adjustments
-
-- Earplugs 1:
-
-  - As mentioned, it’s easy to drop back down to Earplugs 1 and open up a spare size 3 slot by simply using Agitator on the charm again.
-
-- Gore Matchup:
-
-  - Gore’s matchup is a niche case where you can drop the Gore set bonus because the monster itself will inflict Frenzy on you thus not needing the armor set to.
-
-  - It is also a Mind’s Eye matchup so weapon/charm skills need to be adjusted around that while also disfavoring Weakness Exploit due to prevalent poor hitzones.
-
-  - Options such as Gogma Legs + Doshaguma bonus weapon, or XuWu legs are also possibilities.
-
-    - Scorcher is also a possibility despite it generally being weak for IG.
-### Element
+## Element:
 
 All sets shown serve as “element sets” just as much as raw sets, since generally IG does not prioritize elemental damage even when using weapons that have elements on them.
 
 Gogmazios is an exception to this rule as it’s a matchup that prioritizes elements more due to the phase 3 dragon hitzones being extremely high unlike anything else in the game. Ideally you’d use a standard set for early phases, and farcast back to camp to swap sets for the final phase sets like shown here.
-#### Gogmazios P3
 
-![Gogmazios phase 3 Insect Glaive endgame set](/wilds/insect_glaive/images/insect-glaive-gogmazios-phase-3.png)
+### Gogmazios P3:
+
+![Gogmazios P3:](/wilds/insect_glaive/images/ige-cf866d8665b1.png)
 
 The first and only relevant element-heavy matchup set thanks to Gogmazios having incredibly high (50-65) dragon hitzones during its Phase 3 “gaseous” state. This is the only reason why IG, which is typically a raw Attack focused weapon, ends up investing into elements for the late phases of this fight.
 
@@ -633,9 +628,11 @@ It does not apply to early phase 1 Fire weapon usage (or when disrespecting the 
 
 Document is as always
 
-W.I.P.
+<strong>W.I.P.</strong>
 
-Log:
+(It’s in a very stable state, this is just a live document that can be updated)
+
+<strong>Log:</strong>
 
 Resuscitate set removed due to March 10 patch
 
@@ -643,7 +640,7 @@ Many other updates, Artian Weapon section coming soon as of March 11
 
 Artian Weapon section as of March 12
 
-Refined and reorganized the document as of March 12.
+Refined document and split it into tabs as of March 12
 
 TU1 updates started on April 4
 
@@ -655,7 +652,7 @@ AT Uth updates pasted in on July 22
 
 RNG Charms on Aug 12
 
-Omega section added on Sept 30.
+Omega tab added on Sept 30
 
 AT Squid updates pasted in on Oct 21
 
@@ -667,17 +664,19 @@ AT Arkveld updates started on February 17
 
 USJ small updates on March 3
 
-## Niche / Outdated / Weak Sets
-### Niche
+Niche / Outdated / Weak Sets
 
-Niche sets are those that shouldn’t really be used often if at all, but have some exceedingly limited use cases under unorthodox conditions. All primarily relevant sets are in the earlier core sections, including things like Gogmazios Phase 3 element-heavy sets.
+## Niche:
+
+Niche sets are those that shouldn’t really be used often if at all, but have some exceedingly limited use cases under unorthodox conditions. All primarily relevant sets and their adjustments are in the earlier 2 tabs as the main core of the document, including things like Gogmazios Phase 3 element-heavy sets.
 
 Otherwise sets here exist to show something if someone happens to ask about it.
-#### [Fortify:](https://www.mathhunter.ca/insectglaive.html?id=limbollor;dragonattackinfusion;dragonattackinfusion;dragonattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;arkvulcanhelmgamma;udramiremailgamma;arkvulcanvambracesgamma;mizutsunecoilalpha;blangogreavesalpha;criticaleye;3;?;0;agitator;1;criticaljeweliii;criticaljewelii;flightexpertjewel;earplugsjewel;?;?;challengerjewel;challengerjewel;?;?;?;?;challengerjewel;mightyjewel;?;mightyjewel;mightyjewel;?;expertjewel;?;?;foebeetle;elementfocus;?;fortifyingpelt;0;;;2;2;?)
 
-![Fortify Insect Glaive endgame set](/wilds/insect_glaive/images/insect-glaive-fortify.png)
+### Fortify:
 
-Fortify sets are generally not worthwhile for normal cases, but they are a possibility after AT Arkveld equipment so a set is being hesitantly shown here. This set is significantly worse than other sets before you have carted once (as it needs Critical Eye over Attack Boost,) so it is shown with 1 cart active making it slightly ahead. If stacking to 2 carts the set skyrockets ahead of other sets by a significant amount (roughly 10% dps increase.)
+![Fortify:](/wilds/insect_glaive/images/ige-3e7f7385eb9e.png)
+
+Fortify sets are generally not worthwhile for normal cases, but they are a possibility after AT Arkveld equipment so a set is being hesitantly shown here. This set is significantly worse than other sets before you have carted once, so it is shown with 1 cart active making it slightly ahead. If stacking to 2 carts the set skyrockets ahead of other sets by a significant amount (roughly 10% dps increase.)
 
 Given that Wilds lacks an extremely quick way of carting yourself, it’s harder to justify Fortify for longer quests where the time wasted doing such things at the beginning would possibly be made up by Fortify’s sheer power. The time spent carting is practically never worthwhile.
 
@@ -687,58 +686,61 @@ This isn’t a set to generally use.
 
 AT Arkveld gloves are shown because they are near equal to other options and the set gains the (extremely weak) Arkveld’s Hunger recovery bonus. Flayer is still incredibly bad on IG as you can see by the “Skill Critical” damage not even being over 1% of the total output of the set.
 
-##### Set Adjustments
+#### Set Adjustments:
 
 - Lagia 2p / USJ:
 
-  - [Here](https://www.mathhunter.ca/insectglaive.html?id=limbollor;dragonattackinfusion;dragonattackinfusion;dragonattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;arkvulcanhelmgamma;udramiremailgamma;azureagesleevealpha;dahaadshardcoilgamma;blangogreavesalpha;attackboost;3;?;0;agitator;1;criticaljeweliii;criticaljewelii;flightattackjwl;earplugsjewel;?;?;tenderizerjewel;tenderizerjewel;?;chainjewel;?;?;?;?;?;mightyjewel;mightyjewel;?;mightyjewel;?;?;foebeetle;elementfocus;leviathansfury;fortifyingpelt;;;;;2;?) is a variant that uses a USJ piece to fit Lagia bonus with Fortify which is generally stronger than the shown version due to fitting Attack Boost over Critical Eye, more Affinity from Lagia/LP, and Adrenaline Rush 1.
+- [Here](https://www.mathhunter.ca/insectglaive.html?id=limbollor;dragonattackinfusion;dragonattackinfusion;dragonattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;arkvulcanhelmgamma;udramiremailgamma;azureagesleevealpha;dahaadshardcoilgamma;blangogreavesalpha;attackboost;3;?;0;agitator;1;criticaljeweliii;criticaljewelii;flightattackjwl;earplugsjewel;?;?;tenderizerjewel;tenderizerjewel;?;chainjewel;?;?;?;?;?;mightyjewel;mightyjewel;?;mightyjewel;?;?;foebeetle;elementfocus;leviathansfury;fortifyingpelt;;;;;2;?) is a variant that uses a USJ piece to fit Lagia bonus with Fortify which is generally stronger than the shown version due to fitting Attack Boost over Critical Eye, more Affinity from Lagia/LP, and Adrenaline Rush 1.
 
-    - However this variant loses 3 spare size 1 slots and needs an R7 charm.
+- However this variant loses 3 spare size 1 slots and needs an R7 charm.
 
-  - [Here](https://www.mathhunter.ca/insectglaive.html?id=limbollor;dragonattackinfusion;dragonattackinfusion;dragonattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;arkvulcanhelmgamma;udramiremailgamma;arkvulcanvambracesgamma;azureageobialpha;blangogreavesalpha;attackboost;3;?;0;agitator;1;criticaljeweliii;criticaljewelii;flightattackjwl;earplugsjewel;?;?;chainjewel;challengerjewel;?;?;?;?;mightyjewel;?;?;mightyjewel;mightyjewel;?;attackjewel;?;?;foebeetle;elementfocus;leviathansfury;fortifyingpelt;;;;;2;?) is an alternative with the USJ coil that can be placed on a similar set to the shown version, however it drops 2 Agitator levels to keep the size 1 slots and only breaks even with the shown set on very high LP/ADR uptimes.
+- [Here](https://www.mathhunter.ca/insectglaive.html?id=limbollor;dragonattackinfusion;dragonattackinfusion;dragonattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;arkvulcanhelmgamma;udramiremailgamma;arkvulcanvambracesgamma;azureageobialpha;blangogreavesalpha;attackboost;3;?;0;agitator;1;criticaljeweliii;criticaljewelii;flightattackjwl;earplugsjewel;?;?;chainjewel;challengerjewel;?;?;?;?;mightyjewel;?;?;mightyjewel;mightyjewel;?;attackjewel;?;?;foebeetle;elementfocus;leviathansfury;fortifyingpelt;;;;;2;?) is an alternative with the USJ coil that can be placed on a similar set to the shown version, however it drops 2 Agitator levels to keep the size 1 slots and only breaks even with the shown set on very high LP/ADR uptimes.
 
-    - This variant would benefit from using the craftable Challenger Charm III more than others.
+- This variant would benefit from using the craftable Challenger Charm III more than others.
 
 - Resentment:
 
-  - Using AT Nu Udra gloves here over AT Arkveld allows you to drop the near irrelevant Flayer levels and 1 point of Agitator to gain Resentment 3, which is about equal to the shown version at 50% Resentment uptime though will also depend on Agitator uptime.
+- Using AT Nu Udra gloves here over AT Arkveld allows you to drop the near irrelevant Flayer levels and 1 point of Agitator to gain Resentment 3, which is about equal to the shown version at 50% Resentment uptime though will also depend on Agitator uptime.
 
-  - Anything above 50% Resentment uptime will see the Resentment version of the set solidly win out.
+- Anything above 50% Resentment uptime will see the Resentment version of the set solidly win out.
 
 - Doshaguma 2p:
 
-  - Using Doshaguma Alpha coil over Mizutsune coil and rolling Doshaguma on the weapon instead can allow this set to gain 10 raw from the bonus when Offsetting.
+- Using Doshaguma Alpha coil over Mizutsune coil and rolling Doshaguma on the weapon instead can allow this set to gain 10 raw from the bonus when Offsetting.
 
-  - This will also mean dropping 2 levels of Agitator for 2 Latent Power instead, thus also making the set LP reliant.
+- This will also mean dropping 2 levels of Agitator for 2 Latent Power instead, thus also making the set LP reliant.
 
-  - [Here](https://www.mathhunter.ca/insectglaive.html?id=limbollor;dragonattackinfusion;dragonattackinfusion;dragonattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;arkvulcanhelmgamma;udramiremailgamma;arkvulcanvambracesgamma;doshagumacoilalpha;blangogreavesalpha;criticaleye;3;?;0;agitator;1;criticaljeweliii;criticaljewelii;flightexpertjewel;earplugsjewel;?;?;chainjewel;challengerjewel;?;?;?;?;mightyjewel;?;?;mightyjewel;mightyjewel;?;attackjewel;?;?;foebeetle;elementfocus;doshagumasmight;fortifyingpelt;;;;2;2;?) is an example of it, which is also improved significantly more by the craftable Agitator 3 charm than the shown version.
+- [Here](https://www.mathhunter.ca/insectglaive.html?id=limbollor;dragonattackinfusion;dragonattackinfusion;dragonattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;arkvulcanhelmgamma;udramiremailgamma;arkvulcanvambracesgamma;doshagumacoilalpha;blangogreavesalpha;criticaleye;3;?;0;agitator;1;criticaljeweliii;criticaljewelii;flightexpertjewel;earplugsjewel;?;?;chainjewel;challengerjewel;?;?;?;?;mightyjewel;?;?;mightyjewel;mightyjewel;?;attackjewel;?;?;foebeetle;elementfocus;doshagumasmight;fortifyingpelt;;;;2;2;?) is an example of it, which is also improved significantly more by the craftable Agitator 3 charm than the shown version.
 
 - Gore Bonus / Dropping Lord’s Soul:
 
-  - Using Gore bonus for Affinity means dropping Lord’s Soul as a group skill which arguably could be desirable as this set benefits from carting and Guts will help prevent that, and when it does will lose all of its damage value.
+- Using Gore bonus for Affinity means dropping Lord’s Soul as a group skill which arguably could be desirable as this set benefits from carting and Guts will help prevent that, and when it does will lose all of its damage value.
 
-  - [Here](https://www.mathhunter.ca/insectglaive.html?id=limbollor;dragonattackinfusion;dragonattackinfusion;dragonattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;arkvulcanhelmgamma;udramiremailgamma;sororalvambracesalpha;blangocoilalpha;blangogreavesalpha;attackboost;3;?;0;agitator;1;criticaljeweliii;criticaljewelii;flightattackjwl;earplugsjewel;sanejewel;?;tenderizerjewel;tenderizerjewel;?;earplugsjewel;?;?;mightyjewel;?;?;mightyjewel;mightyjewel;?;attackjewel;sanejewel;sanejewel;foebeetle;elementfocus;goremagalastyranny;fortifyingpelt;;0;0;2;2;?) is a possible variant of a Gore bonus set; it sacrifices many size 1 slots for AV as typical and is slightly weaker by default, but fits Earplugs 2.
+- [Here](https://www.mathhunter.ca/insectglaive.html?id=limbollor;dragonattackinfusion;dragonattackinfusion;dragonattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;arkvulcanhelmgamma;udramiremailgamma;sororalvambracesalpha;blangocoilalpha;blangogreavesalpha;attackboost;3;?;0;agitator;1;criticaljeweliii;criticaljewelii;flightattackjwl;earplugsjewel;sanejewel;?;tenderizerjewel;tenderizerjewel;?;earplugsjewel;?;?;mightyjewel;?;?;mightyjewel;mightyjewel;?;attackjewel;sanejewel;sanejewel;foebeetle;elementfocus;goremagalastyranny;fortifyingpelt;;0;0;2;2;?) is a possible variant of a Gore bonus set; it sacrifices many size 1 slots for AV as typical and is slightly weaker by default, but fits Earplugs 2.
 
-  - Other variants with Gore arms and Mizu coil exist though have to drop more Agitator levels.
+- Other variants with Gore arms and Mizu coil exist though have to drop more Agitator levels.
 
 - Jin 2p:
 
-  - Using the AT Jin chest (as it’s identical to Udra) can allow you to roll Jin on the weapon for Jin 2p bonus for the rare cases where it’s relevant to IG.
-### Outdated/Weak
+- Using the AT Jin chest (as it’s identical to Udra) can allow you to roll Jin on the weapon for Jin 2p bonus for the rare cases where it’s relevant to IG.
 
-These sets are either weak sets that are showcases of things people ask about in order to say why they’re not recommended, or generally outdated sets that are no longer relevant in any way due to other systemic changes in the game or sheer powercreep. Other older sets can still be found as variants under the same set templates in the Detailed Set Templates section when they have a tiny bit of relevance.
-### TU3 Non-LP
+## Outdated/Weak:
 
-![Title Update 3 non-Latent-Power Insect Glaive set](/wilds/insect_glaive/images/insect-glaive-tu3-non-latent-power.png)
+These sets are either weak sets that are showcases of things people ask about in order to say why they’re not recommended, or generally outdated sets that are no longer endgame relevant in any way due to other systemic changes in the game or sheer powercreep.
 
-Non-LP sets remain as the weakest output option sets to aim for using, but still get improved with AT Nu Udra gear regardless as they are able to adopt a template closer to the old Partial LP thanks to the AT Nu Udra chest piece. The chest is likely the only AT Nu Udra piece to see common use for IG, as others have Resentment and high Burst levels.
+## TU3 Non-LP:
+
+![TU3 Non-LP:](/wilds/insect_glaive/images/ige-e3840d18c032.png)
+
+Non-LP sets remain as the weakest output option sets to aim for using, but still get improved with AT Nu Udra gear regardless as they are able to adopt a template closer to the old Partial LP thanks to the AT Nu Udra chest piece.
 
 The advantage of this set compared to the Low LP is that it is able to fit 2 more size 1 slots as well as fitting Earplugs 2 for any strong roar matchups (Jin Dahaad, Zoh Shia, Gravios, and Gore Magala’s frenzy enrage) along with consistency on normal matchups. However it’s still not entirely necessary for normal matchups since Insect Glaive still gains a free point of Earplugs during Triple Up.
 
 Leviathan’s Fury (Lagia 2p) is shown at 33% uptime.
-#### Seregios ADR
 
-![Seregios Adrenaline Rush Insect Glaive set](/wilds/insect_glaive/images/insect-glaive-seregios-adrenaline-rush.png)
+### Seregios ADR:
+
+![Seregios ADR:](/wilds/insect_glaive/images/ige-1838d22b726c.png)
 
 Showcasing a set here with Seregios weapon and Seregios 2p mostly for comparison’s sake, as Artian weapons probably still win for most cases due to flexibility, uptimes, and elements. Seregios weapon loses an immense amount of Attack, the maximum slots, and the entirety of element/status compared to Artian in exchange for very high innate affinity and the unique Bladescale Honing skill.
 
@@ -747,24 +749,28 @@ Bladescale Honing gives IG a small 4 unit barrier of sharpness upon evading an a
 This pseudo-sharpness skill must be highly relied upon due to the weapon’s low 30 base units of White sharpness and generally lower output than Artian when it isn’t active. With Bladescale Honing active, this set should jump to roughly 544 EFR which is near the peak of LP sets, though it comes with many other concerns as described (element, uptimes, sharpness, etc.)
 
 This set also highly relies upon Adrenaline Rush uptime which should theoretically be aided by Seregios 2p bonus, granting the skill +15s duration at baseline and another possible +15s once if re-activated while still active. For all of these reasons described earlier, this set isn’t generally recommended for use.
-#### Mizu Weapon Mizu 2p
 
-![Outdated Mizutsune Insect Glaive set](/wilds/insect_glaive/images/insect-glaive-mizutsune-outdated.png)
+### Mizu Weapon Mizu 2p:
+
+![Mizu Weapon Mizu 2p:](/wilds/insect_glaive/images/ige-2bcf2ee09a36.png)
 
 Generally outdated set for IG (was never good)
-#### Fulgur 2p
 
-![Outdated Fulgur Insect Glaive set](/wilds/insect_glaive/images/insect-glaive-fulgur-outdated.png)
+### Fulgur 2p:
 
-Generally outdated set for IG
-#### Gore 4p
-
-![Outdated Gore Insect Glaive set](/wilds/insect_glaive/images/insect-glaive-gore-outdated.png)
+![Fulgur 2p:](/wilds/insect_glaive/images/ige-854cb3ac7d12.png)
 
 Generally outdated set for IG
 
-## OMEGA MATCHUP + SETS
-### Omega Matchup
+### Gore 4p:
+
+![Gore 4p:](/wilds/insect_glaive/images/ige-1a3912f00be0.png)
+
+Generally outdated set for IG
+
+OMEGA MATCHUP + SETS
+
+## Omega Matchup:
 
 TU3’s Omega (and more specifically its Savage form) is the most significantly unique matchup in the game and will likely stay that way. The matchup demands many different things out of players, and tries to enforce an MMO trinity of “roles” despite them not properly existing in normal efficient MH gameplay and still not being entirely efficient in the way you might expect for this monster.
 
@@ -772,21 +778,25 @@ This guide isn’t going to cover actual fight mechanics and strategies as there
 
 Naturally these sets can change after TU4’s immense powercreep.
 
-Use the Fulgur or Lagiacrus templates from the Detailed Set Templates section as a reference point.
+Use the templates from the details tab as a reference point.
 
 Primarily it’s dropping CS/EP for other skills, using LP where necessary, and fitting size 1 slots if desired.
 
 [Set searcher](https://mhwilds.wiki-db.com/sim/) tools also exist to help.
 
-#### Anti-Omega Partial LP
+Note that Omega is a completely irrelevant matchup to farm in current TU4 era Wilds, as none of its equipment is worthwhile and it’s not efficient for RNG chase system rolls (charms/decos/artians.)
+
+[TU4 9’05 Savage Omega](https://www.youtube.com/watch?v=BPVPHT7yMDQ) by pieta&#95;mh
+
+### Anti-Omega Partial LP:
 
 Use any standard kinsect; triple gathering ones like Foebeetle work fine, but you may want faster choices like Whispervesp due to Omega’s high movement.
 
 The powder bonus is still irrelevant.
 
-![Anti-Omega partial Latent Power Insect Glaive set](/wilds/insect_glaive/images/insect-glaive-anti-omega.png)
+![Anti-Omega Partial LP:](/wilds/insect_glaive/images/ige-858d62e3e954.png)
 
-If you don’t have a usable RNG charm, you’ll just have to drop Critical Eye and use the basic Challenger Charm II, which will also come at the cost of Fire Res or Stun Res. Leviathan’s Fury (Lagia 2p) is shown at 33% uptime. This set is kept as the old Partial LP template from TU2 regardless of AT Nu Udra gear existing since the matchup disfavors Counterstrike and highly values size 1 slots.
+If you don’t have a usable RNG charm, you’ll just have to drop Critical Eye and use the basic Challenger Charm, which will also come at the cost of Fire Res or Stun Res. Leviathan’s Fury (Lagia 2p) is shown at 33% uptime. This set is kept as the old Partial LP template from TU2 regardless of AT Nu Udra gear existing since the matchup disfavors Counterstrike and highly values size 1 slots.
 
 You can consider Attack Boost 5 over Mind’s Eye+Critical Eye. The Earplugs skill is unnecessary for Omega, so it is not shown here unlike other sets which force 1 level of it due to IG’s triple up.
 
@@ -795,3 +805,13 @@ Size 2 slots are left open due to Counterstrike being typically disfavored on th
 All size 1 slots can be changed, but many prefer Stun Resistance for the fight. It’s not necessary if you evade well, but these Partial LP sets have an abundance of options. Fire Resistance is another common 1 slot for negating fireblight. Speed Eating is a common general use 1 slot as well. Bind Resistance over Stun Resistance can be considered on Savage Omega due to its singular attack which causes Frostblight. Item Prolonger naturally has value with a very long fight.
 
 TKO’s [14 '58 Solo Savage Omega](https://www.youtube.com/watch?v=KoFlh9ggNmE) uses a set similar to this, but with different size 1 slots and dropping Counterstrike levels for other things like Partbreaker. Foebeetle is also used in the run over Whispervesp.
+
+### TU4 Full RNG Omega Bonus:
+
+![TU4 Full RNG Omega Bonus:](/wilds/insect_glaive/images/ige-42538e37e3b5.png)
+
+An example full RNG set in TU4 featuring Omega 2p. With perfect (50%/50%) uptime on Omega Bonus, it’s equal to the RNG general template when compared at 75% Peak Performance uptime. It’s weaker than Resentment alternatives with good Resentment uptime. This set still sacrifices a spare size 1 slot comparatively too.
+
+There generally isn’t much reason to use this bonus even in multiplayer (or AI Support Hunter) situations where it can apply, as the inherent randomness and inconsistency of it makes it questionable to rely upon, though it can still get decent uptimes depending on the circumstance. The practical reality of uptime will most likely still be lower than the perfect 50/50 shown here. <br />
+
+Due to the nature of the skill, the set will overcap Affinity by 10% while in the Near phase, and be at 90% total during the Far phase. The starting resonance is still always a coin flip.

@@ -1,0 +1,12 @@
+---
+import ControlDisplay from './ControlDisplay.astro';
+import { guideCombos } from '../utils/guideCombos';
+import { parts } from '../utils/input';
+
+interface Props {
+	name: keyof typeof guideCombos;
+}
+
+const tokens = parts(guideCombos[Astro.props.name]);
+---
+{tokens.map(token => typeof token === 'string' ? token : <ControlDisplay game="wilds" action={token.action} />)}

@@ -3,18 +3,16 @@ title: "Charge Blade - Guide"
 description: "Charge Blade weapon guide for Monster Hunter Wilds"
 publication:
   status: available
+  sourceUrl: "https://docs.google.com/document/d/1I9XKBQZLpG0159yPOs2zvPS7wwrzaEPtiMkBfzGzibQ/edit?tab=t.0"
   version: "1.4.2"
 ---
 import ControlSchemeSwitcher from '@components/ControlSchemeSwitcher.astro';
 import ControlDisplay from '@components/ControlDisplay.astro';
+import ControlCombo from '@components/ControlCombo.astro';
 
-<ControlSchemeSwitcher />
+> [Weapon guide, progression and builds](https://docs.google.com/document/d/1I9XKBQZLpG0159yPOs2zvPS7wwrzaEPtiMkBfzGzibQ/edit?tab=t.0) · TU4.5 · Guide version 1.4.2
 
 ![Monster Hunter Wilds Charge Blade guide](/wilds/charge_blade/images/charge_blade_intro.webp)
-
-*TU 4.5 · Guide version 1.4.2*
-
-This guide covers how to play Charge Blade in Monster Hunter Wilds. The progression and endgame builds from the original guide have been split into the neighboring **Progression** and **Endgame** pages.
 
 Questions, corrections, and feedback are welcome in the [Monster Hunter Gathering Hall](https://discord.gg/monsterhunter) Charge Blade channel.
 
@@ -22,7 +20,7 @@ Questions, corrections, and feedback are welcome in the [Monster Hunter Gatherin
 
 This guide was written by [timmy](https://www.youtube.com/@timbytm) and jerrynt. I love cheat blade!!!
 
-If you prefer a video introduction, [watch timmy's Charge Blade guide](https://youtu.be/BzTNRzOHEpQ). The written guide goes into substantially more detail.
+[Timmy’s Charge Blade guide](https://www.youtube.com/watch?v=BzTNRzOHEpQ) (January 9, 2026) starts with managing phials, shield and axe. [Guard points at 4:58](https://www.youtube.com/watch?v=BzTNRzOHEpQ&t=298s) · [Guard point examples](https://youtube.com/playlist?list=PL_nKY8iCKBuO8s8w4F544IG6CeVqXSaOT). The written guide goes into substantially more detail.
 
 ## Introduction to the Weapon
 
@@ -44,51 +42,53 @@ This weapon is for you if you:
 
 ## Inputs and Basics
 
+<ControlSchemeSwitcher />
+
 ### Basic Moves: Sword
 
-- **Weak Slash:** <ControlDisplay game="wilds" action="attack_primary" />
-- **Forward Slash:** <ControlDisplay game="wilds" action="attack_primary" /> + <ControlDisplay game="wilds" action="attack_secondary" /> while unsheathed, or Forward + <ControlDisplay game="wilds" action="attack_primary" /> while sheathed
-- **Fade Slash:** Direction + <ControlDisplay game="wilds" action="attack_secondary" /> after any sword attack or while in Focus Mode
-- **Charged Double Slash:** Hold <ControlDisplay game="wilds" action="attack_secondary" />
-- **Shield Thrust:** <ControlDisplay game="wilds" action="attack_primary" /> + <ControlDisplay game="wilds" action="attack_secondary" /> after any sword attack
-- **Guard:** <ControlDisplay control="ZR" />
-- **Perfect Guard:** Tap <ControlDisplay control="ZR" /> just before an attack
-- **Load Phials:** <ControlDisplay control="ZR" /> + <ControlDisplay game="wilds" action="attack_secondary" />
-- **Elemental Roundslash:** Cancel AED or SAED with <ControlDisplay control="ZR" />
-- **Shield Element Boost:** Load phials, then keep holding <ControlDisplay game="wilds" action="attack_secondary" />
-- **Condensed Element Slash:** Hold <ControlDisplay game="wilds" action="attack_primary" /> after loading phials
-- **Morph Slash:** <ControlDisplay control="ZR" /> + <ControlDisplay game="wilds" action="attack_primary" />
-- **Sheathe:** <ControlDisplay control="Y" />
-- **Dodge:** <ControlDisplay game="wilds" action="evade" />
-- **Focus Mode:** <ControlDisplay control="ZL" />
-- **Focus Strike:** <ControlDisplay control="ZL" /> + <ControlDisplay game="wilds" action="focus_strike" /> on a wound
+- **Weak Slash:** <ControlDisplay action="attack_primary" />
+- **Forward Slash:** <ControlCombo name="both" /> while unsheathed, or Forward + <ControlDisplay action="attack_primary" /> while sheathed
+- **Fade Slash:** Direction + <ControlDisplay action="attack_secondary" /> after any sword attack or while in Focus Mode
+- **Charged Double Slash:** <ControlCombo name="holdSecondary" />
+- **Shield Thrust:** <ControlCombo name="both" /> after any sword attack
+- **Guard:** <ControlDisplay action="special_attack" />
+- **Perfect Guard:** Tap <ControlDisplay action="special_attack" /> just before an attack
+- **Load Phials:** <ControlCombo name="specialSecondary" />
+- **Elemental Roundslash:** Cancel AED or SAED with <ControlDisplay action="special_attack" />
+- **Shield Element Boost:** Load phials, then keep holding <ControlDisplay action="attack_secondary" />
+- **Condensed Element Slash:** <ControlCombo name="holdPrimary" /> after loading phials
+- **Morph Slash:** <ControlCombo name="specialPrimary" />
+- **Sheathe:** <ControlDisplay action="sheathe" />
+- **Dodge:** <ControlDisplay action="evade" />
+- **Focus Mode:** <ControlDisplay action="focus_mode" />
+- **Focus Strike:** <ControlCombo name="focusStrike" /> on a wound
 
 ### Basic Moves: Axe
 
-- **Smash:** <ControlDisplay game="wilds" action="attack_primary" /> while sheathed
-- **Rising Slash:** <ControlDisplay game="wilds" action="attack_primary" />
-- **Dash Slam:** Forward + <ControlDisplay game="wilds" action="attack_primary" />
-- **Lateral Fade / Backstep Slash:** Left, Right, or Back + <ControlDisplay game="wilds" action="attack_primary" /> after any axe attack or while in Focus Mode
-- **Savage Axe Slash:** <ControlDisplay game="wilds" action="attack_primary" /> after a Perfect Guard
-- **Morph Slash:** <ControlDisplay control="ZR" />
-- **Elemental Discharge I:** <ControlDisplay game="wilds" action="attack_secondary" />
-- **Elemental Discharge II:** <ControlDisplay game="wilds" action="attack_secondary" /> after Elemental Discharge I
-- **Amped Elemental Discharge (AED):** <ControlDisplay game="wilds" action="attack_primary" /> + <ControlDisplay game="wilds" action="attack_secondary" /> after Shield Thrust or from neutral in Axe Mode; alternatively, <ControlDisplay game="wilds" action="attack_secondary" /> after Elemental Discharge II
-- **AED Follow-up:** <ControlDisplay game="wilds" action="attack_secondary" /> after AED
-- **Super Amped Elemental Discharge (SAED):** <ControlDisplay game="wilds" action="attack_primary" /> + <ControlDisplay game="wilds" action="attack_secondary" /> after AED, AED Follow-up, or a Guard
+- **Smash:** <ControlDisplay action="attack_primary" /> while sheathed
+- **Rising Slash:** <ControlDisplay action="attack_primary" />
+- **Dash Slam:** Forward + <ControlDisplay action="attack_primary" />
+- **Lateral Fade / Backstep Slash:** Left, Right, or Back + <ControlDisplay action="attack_primary" /> after any axe attack or while in Focus Mode
+- **Savage Axe Slash:** <ControlDisplay action="attack_primary" /> after a Perfect Guard
+- **Morph Slash:** <ControlDisplay action="special_attack" />
+- **Elemental Discharge I:** <ControlDisplay action="attack_secondary" />
+- **Elemental Discharge II:** <ControlDisplay action="attack_secondary" /> after Elemental Discharge I
+- **Amped Elemental Discharge (AED):** <ControlCombo name="both" /> after Shield Thrust or from neutral in Axe Mode; alternatively, <ControlDisplay action="attack_secondary" /> after Elemental Discharge II
+- **AED Follow-up:** <ControlDisplay action="attack_secondary" /> after AED
+- **Super Amped Elemental Discharge (SAED):** <ControlCombo name="both" /> after AED, AED Follow-up, or a Guard
 
 ### Important Combos
 
-- **Charge and load:** Charged Double Slash → Roundslash → Charged Double Slash → Load Phials: Hold <ControlDisplay game="wilds" action="attack_secondary" /> → <ControlDisplay game="wilds" action="attack_primary" /> → Hold <ControlDisplay game="wilds" action="attack_secondary" /> → <ControlDisplay control="ZR" /> + <ControlDisplay game="wilds" action="attack_secondary" />
-- **Elemental Roundslash:** Weak Slash → Shield Thrust → AED → cancel with <ControlDisplay control="ZR" />
-- **Shield Element Boost:** Load Phials → keep holding <ControlDisplay game="wilds" action="attack_secondary" />
-- **Fast Shield Element Boost:** Weak Slash → Shield Thrust → <ControlDisplay control="ZR" /> + <ControlDisplay game="wilds" action="attack_primary" /> + <ControlDisplay game="wilds" action="attack_secondary" />
+- **Charge and load:** Charged Double Slash → Roundslash → Charged Double Slash → Load Phials: <ControlCombo name="chargeAndLoad" />
+- **Elemental Roundslash:** Weak Slash → Shield Thrust → AED → cancel with <ControlDisplay action="special_attack" />
+- **Shield Element Boost:** Load Phials → keep holding <ControlDisplay action="attack_secondary" />
+- **Fast Shield Element Boost:** Weak Slash → Shield Thrust → <ControlCombo name="triple" />
 - **SAED route:** Weak Slash → Shield Thrust → AED → SAED
 - **ED chain:** ED I → ED II → Rising Slash
 - **AED chain:** ED I → ED II → AED → AED Follow-up
 - **AED Follow-up loop:** AED → AED Follow-up → Axe Morph Slash → Shield Thrust → repeat
-- **Guard into SAED:** Guard → <ControlDisplay game="wilds" action="attack_primary" /> + <ControlDisplay game="wilds" action="attack_secondary" />
-- **Guard into AED:** Guard → SAED input → cancel with Back + <ControlDisplay game="wilds" action="attack_primary" />
+- **Guard into SAED:** Guard → <ControlCombo name="both" />
+- **Guard into AED:** Guard → SAED input → cancel with Back + <ControlDisplay action="attack_primary" />
 
 ### Important Weapon Stats
 
@@ -121,7 +121,7 @@ This weapon is for you if you:
 
 Charge Blade revolves around four mechanics: **Phials**, **Shield Charge**, **Power Axe**, and the less-important **Sword Charge**.
 
-Sword attacks and guards generate Sword Energy, shown with a yellow or red outline. Load it with <ControlDisplay control="ZR" /> + <ControlDisplay game="wilds" action="attack_secondary" />. Yellow loads three phials and red loads five. With Load Shells, yellow loads five and red loads five overcharged phials.
+Sword attacks and guards generate Sword Energy, shown with a yellow or red outline. Load it with <ControlCombo name="specialSecondary" />. Yellow loads three phials and red loads five. With Load Shells, yellow loads five and red loads five overcharged phials.
 
 ![Yellow Charge Blade phials](/wilds/charge_blade/images/charge_blade_phials_yellow.webp)
 *Yellow Sword Energy*
@@ -143,9 +143,9 @@ Too much Sword Energy makes the phials and sharpness bar flash red and causes ev
 
 Once phials are loaded, store them in the shield by:
 
-- Canceling AED or SAED with <ControlDisplay control="ZR" />.
-- Holding <ControlDisplay game="wilds" action="attack_secondary" /> after loading phials.
-- Pressing <ControlDisplay control="ZR" /> + <ControlDisplay game="wilds" action="attack_primary" /> + <ControlDisplay game="wilds" action="attack_secondary" /> after Shield Thrust.
+- Canceling AED or SAED with <ControlDisplay action="special_attack" />.
+- Holding <ControlDisplay action="attack_secondary" /> after loading phials.
+- Pressing <ControlCombo name="triple" /> after Shield Thrust.
 
 A charged shield:
 
@@ -157,13 +157,13 @@ A charged shield:
 
 Each normal phial adds 24 seconds to Shield Charge, up to 120 seconds. Each overcharged phial adds 12 seconds and raises the maximum duration to 180 seconds.
 
-With a charged shield, hold <ControlDisplay game="wilds" action="attack_primary" /> after loading phials to charge the sword. Sword Charge adds small explosions to sword attacks and prevents them from bouncing, but is optional because sword attacks primarily exist to build phials.
+With a charged shield, hold <ControlDisplay action="attack_primary" /> after loading phials to charge the sword. Sword Charge adds small explosions to sword attacks and prevents them from bouncing, but is optional because sword attacks primarily exist to build phials.
 
 ![Charged sword and shield indicators](/wilds/charge_blade/images/charge_blade_charged_indicators.webp)
 
 ### Power Axe
 
-Press <ControlDisplay game="wilds" action="attack_primary" /> after a Perfect Guard to activate Power Axe. Holding the attack button during axe swings adds chainsaw-like Savage Axe ticks. Power Axe lasts 120 seconds and should be prioritized for Savage Axe play.
+Press <ControlDisplay action="attack_primary" /> after a Perfect Guard to activate Power Axe. Holding the attack button during axe swings adds chainsaw-like Savage Axe ticks. Power Axe lasts 120 seconds and should be prioritized for Savage Axe play.
 
 Focus Strike, Power Clash, and mounting can also activate Power Axe.
 
@@ -173,11 +173,11 @@ Power Axe reduces the phial cost of attacks that consume phials, except SAED, by
 
 ### Focus Strike
 
-Enter Focus Mode with <ControlDisplay control="ZL" /> and press <ControlDisplay game="wilds" action="focus_strike" /> on a wound to unleash a strong multi-hit axe attack. It also activates or refreshes Power Axe, making it a good mid-hunt refresh. [Watch the Focus Strike](https://youtu.be/4MXcm2Tb2KY).
+Enter Focus Mode with <ControlDisplay action="focus_mode" /> and press <ControlDisplay action="focus_strike" /> on a wound to unleash a strong multi-hit axe attack. It also activates or refreshes Power Axe, making it a good mid-hunt refresh. [Watch the Focus Strike](https://youtu.be/4MXcm2Tb2KY).
 
 ### Power Clash
 
-Guarding certain monster attacks starts a Power Clash. Mash <ControlDisplay game="wilds" action="attack_primary" /> to win, then activate Savage Axe with <ControlDisplay game="wilds" action="attack_primary" /> or enter AED/SAED with <ControlDisplay game="wilds" action="attack_primary" /> + <ControlDisplay game="wilds" action="attack_secondary" />. [Watch the Power Clash](https://youtu.be/O3JP3WVr9rc).
+Guarding certain monster attacks starts a Power Clash. Mash <ControlDisplay action="attack_primary" /> to win, then activate Savage Axe with <ControlDisplay action="attack_primary" /> or enter AED/SAED with <ControlCombo name="both" />. [Watch the Power Clash](https://youtu.be/O3JP3WVr9rc).
 
 ### Corrupted Mantle
 
@@ -195,7 +195,7 @@ Savage Axe deals many smaller axe hits, while SAED waits for openings to release
 
 ### Perfect Guard
 
-In Sword Mode, press <ControlDisplay control="ZR" /> immediately before an attack. Perfect Guard has no knockback, greatly reduced chip damage, and can lead into Savage Axe Slash, AED, or SAED. It is the only guard with consistent practical use in Wilds, so learning its timing is essential.
+In Sword Mode, press <ControlDisplay action="special_attack" /> immediately before an attack. Perfect Guard has no knockback, greatly reduced chip damage, and can lead into Savage Axe Slash, AED, or SAED. It is the only guard with consistent practical use in Wilds, so learning its timing is essential.
 
 ### Guard Points
 
@@ -212,7 +212,7 @@ The shield glows white during the Guard Point window. Since TU2, Guard Points in
 
 ### SAED Cancel
 
-SAED started from a guard can be canceled into AED with Back + <ControlDisplay game="wilds" action="attack_primary" />. [Watch the SAED cancel](https://youtu.be/zr_GixD4mI4).
+SAED started from a guard can be canceled into AED with Back + <ControlDisplay action="attack_primary" />. [Watch the SAED cancel](https://youtu.be/zr_GixD4mI4).
 
 ## Optimal Damage Rotation
 
@@ -263,7 +263,7 @@ Might Pills overwrite the effect—but not the timer—of Might Seeds. Take a Se
 
 ### Axe Lateral and Fade Slash
 
-Press Back, Left, or Right + <ControlDisplay game="wilds" action="attack_primary" /> after any axe attack to reposition while attacking. This is situational but useful during Savage Axe swings. [Watch Axe movement](https://youtu.be/5_SXoSyb__c).
+Press Back, Left, or Right + <ControlDisplay action="attack_primary" /> after any axe attack to reposition while attacking. This is situational but useful during Savage Axe swings. [Watch Axe movement](https://youtu.be/5_SXoSyb__c).
 
 ### Focus Strike Cancel
 
@@ -283,3 +283,851 @@ When a wound break staggers or topples the monster, quickly morph from Focus Str
 > “OP no more, it's mid now.” — jerrynt, April 7, 2025
 
 > “Erm, actually, it's still OP.” — timmy, October 7, 2025
+
+## Changelog
+
+1.0.0
+
+- General Release
+
+1.0.1
+
+- Reformatted Endgame Build Guide to Wiggler Standards
+
+1.1.0 - Title Update 1
+
+- Updated Weapon Recommendations, Artian Infusions and Reinforcements, and sets for TU1.
+
+- Updated Matchup Chart
+
+- Added Critical Draw and Evasion Mantle meme builds
+
+- Added Section 6 - Update Changes
+
+1.1.1 - AT Rey Dau Update
+
+- Combined Weapon, Prog, and Endgame Guides into a single guide
+
+- Removed the “Gear Requirements” from Chapter 3, Section 2.2
+
+- Removed the “Preamble: Artian Weapons” from Chapter 3, Section 3.1
+
+- Added “Weapon Recommendations” to Chapter 3, Section 3.1
+
+- Added Table of Contents
+
+1.2.0 - Title Update 2
+
+- Updated Weapon Recommendations, Infusions and Reinforcements, and builds for TU2
+
+- Updated Weapon Guide due to balance changes, listed [here](https://mhchargeblade.net/mhws/guide/)
+
+- Expanded SAED and Savage Axe matchup tables and reworked their format
+
+1.2.1 - 9&#42; Quests Update
+
+- Added Lord’s Soul set (Part 3, Section 3.3.3)
+
+- This update yet again had balance changes for CB, so the optimal damage rotations (and by extension, builds) were changed
+
+1.3.0 - FFXIV Collab Update
+
+- No weapon changes in this update
+
+- Added “Regarding TU2 &amp; TU3” to Chapter 3, Section 3.1.2
+
+1.4.0 - GOGMAPOCALYPSE
+
+- Removed “Regarding TU2 &amp; TU3” from Chapter 3, Section 3.1.2
+
+- Added Input table for Chapter 1, Section 3
+
+- Updated guide to reflect the new weapon RNG system, including group/set skill and reinforcement rolling
+
+1.4.1 - AT Jin Update
+
+- Added new armor options relevant to Impact SAED
+
+- Added Agitator Lv3 Charm option
+
+- Added Fortify and Resuscitate sets (Chapter 3, Sections 5.2 and 5.3)
+
+- Removed Earplugs 2 in Chapter 3, Section 3.4
+
+- Removed outdated sets from Chapter 3, Section 3.3
+
+- Added Jin/Odo/Guts set to Chapter 3, Section 3.3
+
+- Updated Chapter 1, Parts 4, 6, and 7
+
+- Updated Chapter 3, Part 2
+
+- Added 2.3 RNG Charm to Chapter 3, Section 2
+
+1.4.2 - AT Arkveld Update
+
+- Added new armor
+
+- Added Weakness Exploit Lv3 Charm option
+
+- Added Flayer Lv3 Charm option
+
+- Updated Matchup Chart
+
+- Added Dragon Impact set to Chapter 3, Section 3.3
+
+## 10. TGS Ascendance reveal bits
+
+[🤫🧏](https://docs.google.com/spreadsheets/d/1qtCezZdJHRmmP4sL0DpWXvV4zSKoe7X7lk3KzggWpPw/edit?gid=0#gid=0)
+
+## Advanced Charge Blade · GreenGuy1
+
+[Advanced Written Guide](https://docs.google.com/document/d/10VxSkfByO8UTf9Sye3MhkW2z7xApMsWDTop1WXL6VPk/edit?tab=t.0) · normalplayer0726, October 2026
+
+### Acknowledgement
+
+By normalplayer0726 (Green Guy 1) 20/10/2026
+
+I would like to show my deepest appreciation to my friend HaxHai, who has inspired me enough to write this guide. Not only does he provide preliminary insight on a lot of matters, but also affirmation and verification on a lot of my discoveries. Not to mention that his advice helped me a lot to determine what to write and what not to write while I was drafting the guide.
+
+I would also like to thank Jerrynt for his advice to make this guide more practical-focused and better structured. Having him, an experienced guidemaker, acknowledge the effort of my work motivates me to complete this guide.
+
+Many of my friends (Luca, Squid, Rouge, Liz, Kingdra etc) have previewed the guide and provided feedback. Without their support, this guide would not have been cohesive at all.
+
+<strong>Common Q&amp;A and CB gameplay in practice</strong>
+
+Please contact me with any questions, corrections, or general feedback: @normalplayer0726 in Monster Hunter hub
+
+### READ ME
+
+This document aims to provide some insights into what to do in CB gameplay (Section 2: CB gameplay in practice) and address a few common questions being asked in hub (Section 3: Common Q&amp;A)
+
+It’s highly recommended to read [timmy’s and jerrynt’s guide](https://docs.google.com/document/d/1I9XKBQZLpG0159yPOs2zvPS7wwrzaEPtiMkBfzGzibQ/edit?tab=t.0#heading=h.7hb8jc13wii) if you find any of this content interesting
+
+Unlike most guidemakers/writers, I focus a lot on practical gameplay. Therefore, I will not mention something like “Oh impact phials has a motion value of X on this move and in comparison to elemental phials it has Y”
+
+<strong>I will just give you a general idea like “elemental phials do better than impact phials with this kind of gameplay”</strong><br />
+
+You <strong>won’t</strong> keep seeing a bunch of numbers showing up in this guide (that’s also why you should read [timmy’s and jerrynt’s guide](https://docs.google.com/document/d/1I9XKBQZLpG0159yPOs2zvPS7wwrzaEPtiMkBfzGzibQ/edit?tab=t.0#heading=h.7hb8jc13wii) if you want more details!!!), but some numbers will still pop up for the sake of explanation if deemed necessary
+
+Right now there are only 4 main tabs, but I might add more in the future
+
+Unfortunately, tables seem to be annoying to browse in the Google Docs app on mobile, so it’s better to use your browser to read them
+
+Edit log:
+
+20/10/2026 — First release
+
+23/10/2026 — Added a list of speedrunners (thanks timmy for the recommended list as I am not familiar with that) for people that want to do better to watch them
+
+### Section 1: Acronym
+
+<table>
+<tr><th><strong>Abbreviations</strong></th><th><strong>Full name</strong></th></tr>
+<tr><td>AED</td><td>Amped Elemental Discharge</td></tr>
+<tr><td>AEDF (I call it AED2 sometimes though)</td><td>Amped Elemental Discharge Follow-up</td></tr>
+<tr><td>ED</td><td>Elemental discharge</td></tr>
+<tr><td>GP</td><td>Guard Point</td></tr>
+<tr><td>MM</td><td>Maximum might</td></tr>
+<tr><td>PG</td><td>Perfect Guard</td></tr>
+<tr><td>RM</td><td>Rapid Morph</td></tr>
+<tr><td>SAED</td><td>Super Amped Elemental Discharge</td></tr>
+</table>
+
+### Section 2: CB gameplay in practice
+
+- <strong>Introduction</strong>
+
+<strong>This guide is for people who have preliminary knowledge of CB to take an extra step to do better, </strong> <strong>NOT speedrunner-oriented</strong>
+
+It is for people who want to understand more about how to play better with this weapon casually
+
+I will not be able to tell you every move you should make for every scenario, given how many nuances a matchup and fight can have
+
+What I can do instead is give you some basic ideas on what to do for the weapon and a general understanding of moves you should prioritise doing
+
+This document merely serves to provide a few of the possible examples of charge blade optimisation. There are plenty out there hidden in runs from various runners, such as [Shadow](https://youtube.com/channel/UCudzpKGps0Fh_29SC-_F70g?si=SgeA3fX3y9IpeQjE), [Seedman](https://youtube.com/@seedmanmh?si=SS_vou8mlcxuiY06), [YinYin](https://youtube.com/@yinyin_dess?si=MDIdeYre1yoDLtwK), [Tawashi](https://youtube.com/@tawashi_cb?si=w4N1QuUjpklSrSUi), [HCZS](https://youtube.com/@hczs_monsterhunter?si=eOzMATEMKc7PRY70), [till eleven](https://youtube.com/@tiieleven?si=PW5rMhhLQLlf91hr), [Nix](https://youtube.com/@mh_nix?si=WScf7g-2rkDP1lr4), [technoraptor](https://youtube.com/@technoraptor99?si=qb-UreWwJlloJ36J), [HunterGuild](https://youtube.com/@hunterguild_rise?si=jPSyRg_ohMb6diGO), [Voorog](https://youtube.com/@voorog?si=Paf4tHztcsBPSdxU), [Lux](https://youtube.com/@buk_mh?si=Jlk_gk6BV8CEfhLx), [Misty](https://youtube.com/@misty_crescent_rays?si=F31FWc8OAsQMTY-k), and [Gazas](https://youtube.com/@gazas21?si=bl2RlL8K0_hoG2b_) (A list of speedrunners recommended by Timmy)
+
+- <strong>The very basics of your weapon</strong>
+
+Your weapon has two modes: Sword (and shield) mode and Axe mode
+
+You can morph between these two states
+
+Here is a table of main elements of this weapon I want to bring up:
+
+<table>
+<tr><th><strong>Category</strong></th><th>Description</th></tr>
+<tr><td>Sword</td><td>Sword (and shield) mode is mainly used to generate energy to create phials for you to spend on either charging your shield or certain powerful axe attacks<br /><strong>This part will be slightly discussed in </strong><strong>[Section 2.3](https://docs.google.com/document/d/10VxSkfByO8UTf9Sye3MhkW2z7xApMsWDTop1WXL6VPk/edit#id.28n3y79isdkm)</strong></td></tr>
+<tr><td>Shield</td><td>Your shield also generates energy when you block an attack, though it shall not be used as the main way to generate energy to create phials<br />Your shield is also one of the main ways (PG) for you to activate or refresh savage (power) axe mode<br />Compared to regular guard, PG also reduces chip damage taken and knockback received from an attack<br /><strong>This part will be discussed in greater detail in </strong><strong>[Section 2.9](https://docs.google.com/document/d/10VxSkfByO8UTf9Sye3MhkW2z7xApMsWDTop1WXL6VPk/edit#id.py51nn2r4m44)</strong></td></tr>
+<tr><td>Axe</td><td>This is almost where all of your damage output comes from. You notably get much more damage with this form, but almost all your attacks have much heavier animation commitment that puts you in a much vulnerable state, your dodges become “clunkier” and you cannot block<br /><strong>This part will be discussed in greater detail in </strong><strong>[Section 2.4](https://docs.google.com/document/d/10VxSkfByO8UTf9Sye3MhkW2z7xApMsWDTop1WXL6VPk/edit#id.50nvk2qs3xwn)</strong> and <strong>[Section 2.5](https://docs.google.com/document/d/10VxSkfByO8UTf9Sye3MhkW2z7xApMsWDTop1WXL6VPk/edit#id.fckqmhq31d22)</strong></td></tr>
+<tr><td>Morph</td><td>You morph from sword mode to axe mode or vice versa. Some of your movesets themselves allow you to morph from one to another<br />Note that it takes time to morph from one state to another (it is an animation commitment)<br /><strong>This part will be slightly discussed in </strong><strong>[Section 2.7](https://docs.google.com/document/d/10VxSkfByO8UTf9Sye3MhkW2z7xApMsWDTop1WXL6VPk/edit#id.rsjnx0frw00c)</strong></td></tr>
+<tr><td>Guard points (GPs)</td><td>Some actions themselves, despite not needing you to guard manually, let you guard upcoming attacks<br /><strong>This part will be discussed in </strong><strong>[Section 2.8](https://docs.google.com/document/d/10VxSkfByO8UTf9Sye3MhkW2z7xApMsWDTop1WXL6VPk/edit#id.vvusy66g1y5e)</strong></td></tr>
+<tr><td>Charging</td><td>Your sword and shield can be charged for extra benefits! [The sword is not worth charging](https://docs.google.com/document/d/10VxSkfByO8UTf9Sye3MhkW2z7xApMsWDTop1WXL6VPk/edit#id.4s9unxve4n8b), but the shield is! You also want your axe to be always charged (savage axe charge) as well!<br /><strong>[Read this in Q&amp;A to know how to charge your shield](https://docs.google.com/document/d/10VxSkfByO8UTf9Sye3MhkW2z7xApMsWDTop1WXL6VPk/edit#id.rm8ykxvf7j2)</strong><br /><strong>[Read this in Q&amp;A to know how to charge your axe](https://docs.google.com/document/d/10VxSkfByO8UTf9Sye3MhkW2z7xApMsWDTop1WXL6VPk/edit#id.egqvynxcluj9)</strong></td></tr>
+</table>
+
+<strong>How does telling me this help me play CB?</strong>
+
+In casual gameplay, you want to identify given windows and get yourself doing as many axe attacks as possible before going back to sword mode to guard upcoming attacks. You charge your sword with energy, camp in sword until you get an opening to do axe attacks, then morph back to sword mode to keep yourself safe
+
+<table>
+<tr><th><em><strong>B…but this is optimisation! Isn’t this guide for casuals instead of speedrunners?????</strong></em></th></tr>
+</table>
+
+<strong>What I have been introducing is basically how the game is played at a fundamental level (looking for openings → knowing how much you can greed → stop attacking → look for openings → repeat)</strong>
+
+You can still be good at the game without being a speedrunner
+
+- <strong>Sword</strong>
+
+<strong>This section will be short, as there is not too much to bring up about the sword</strong>
+
+Your sword is mainly used to generate energy to charge your phials to use them for various purposes
+
+There are two combos I would like to bring up that can easily get overcharged phials from no energy at all:
+
+<table>
+<tr><th>Combo</th><th>Under what conditions should I do this?</th></tr>
+<tr><td>Weak slash → Double charged slash → Roundslash</td><td>With either focus 3 or corrupted mantle</td></tr>
+<tr><td>Weak slash → Double charged slash → Roundslash → Hop → Roundslash</td><td>Without either focus 3 or corrupted mantle</td></tr>
+</table>
+
+Please note that these combos are usually used only if you have done SAEDs in scripted gameplays (gogmazios topple loop)
+
+In general, you fish for AEDs with forward slash so that you would have been slowly generating energy anyway<br />It is recommended to do double charged slash instead of weak slash if you are trying to generate energy in cases where you believe you won’t be getting an AED opening with forward slash
+
+Fade slash can be done as a [micropositioning](https://docs.google.com/document/d/10VxSkfByO8UTf9Sye3MhkW2z7xApMsWDTop1WXL6VPk/edit#id.cs8vehnsgalv) tool, but in general there is not too much practicality in using it
+
+- <strong>EDs and AEDs</strong>
+
+- <strong>Damage numbers </strong>
+
+![Charge Blade](/wilds/charge_blade/images/green-58ce18f0f7ea.png)
+
+Now you have got your essential buffs <strong>(Charged shield buffs your damage and increases guard strength!)</strong>
+
+When you do an axe attack, you can see [a bunch of numbers popping out](https://imgur.com/a/msNXKiR), which could be very confusing at the start
+
+You can see three sets of numbers:
+
+<table>
+<tr><th>Numbers</th><th>What is it? What are they?</th></tr>
+<tr><td>224.5</td><td>Physical connection of your axe onto a part</td></tr>
+<tr><td>39.9</td><td>Savage (power) axe ticks</td></tr>
+<tr><td>65.0</td><td>Phial explosions</td></tr>
+</table>
+
+Here are a few breakdowns of how you get these numbers:
+
+- Any axe attack<strong> always </strong>gives you the damage from the physical connection part
+
+- Activating savage (power) axe charge enables axe attacks to do 0-4 savage (power) axe ticks, <strong>depending on how long you hold down your input keys once the axe has connected to the part you are hitting </strong>
+
+- The longer you hold your axe attacks, the more savage axe ticks they generate. However, if you are hitting with the edge of your axe, you might not get any ticks at all. For more non-casual, high-end gameplay applications, you can check Hitlag Cancel Tech
+
+- For most general cases, impact savage axe damage ticks are slightly higher than elemental savage axe damage ticks
+
+- EDs and AEDs do extra phial explosions
+
+- <strong>Regardless of playing impact or elemental CBs, your non-SAED highest damage move is AEDF, then AED, followed by ED2 and at last ED1</strong>
+
+- EDs and AEDs have different numbers of phial explosions and damage of their phial explosions:
+
+<table>
+<tr><th>Moves</th><th>Number of phial explosions</th><th>Damage of phial explosions</th></tr>
+<tr><td>ED1</td><td>1</td><td rowspan="2">ED1 = ED2</td></tr>
+<tr><td>ED2</td><td>1 per spin (ED2 has 2 spins in total)</td></tr>
+<tr><td>AED</td><td>2</td><td rowspan="2">AED = AEDF<br /><strong>Its phial attacks do more damage than those of EDs</strong></td></tr>
+<tr><td>AEDF</td><td>3</td></tr>
+</table>
+
+- Impact phial explosion damage purely scales with raw attack damage and <strong>ignores hitzones</strong>; Elemental phial explosion damage purely scales with your attributes (elemental) and <strong>is affected by elemental hitzones</strong>
+
+- <strong>For most cases, damage of elemental AEDs &gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt;&gt; Elemental EDs ≈ Impact AEDs &gt; Impact EDs</strong>
+
+- Note that exceptions are monsters like AT ark after energy toppled, where his chainarms have literally 0 elemental hitzone values, thus leading to doing 0 elemental phial explosion damage
+
+- <strong>Phial consumptions</strong>
+
+Without savage axe mode activated,<strong> all EDs and AEDs consume one phial per attack </strong>
+
+With savage axe activated, <strong>EDs consume no phials and AEDs only consume half a phial, where you still do full damage on the physical connection of your axe onto a part and phials as if you have spent a full phial, plus being able to do extra damage with savage axe ticks</strong>
+
+Therefore, even an SAED-focused playstyle does not need your savage axe charge to be activated to initiate, you still want it so that you still dish out 5 phials of damage instead of 4 upon landing SAED (4.5 phials are considered as 5 phials)
+
+<table>
+<tr><th><em><strong>Can’t I just PG → SAED to keep all my phials?</strong></em></th></tr>
+</table>
+
+Doing an AED/AEDF before SAED buffs your SAED damage (unless the damage is 0 at first place)
+
+Plus, putting yourself in wait for an attack to come is not recommended
+
+- <strong>Conclusions</strong>
+
+- <strong>It is not recommended to do ED1 and ED2 with elemental phials outside of scripted and niche scenarios</strong>, as your biggest damage gap with impact phials comes from AED phial explosions. <strong>Sacrificing an opportunity cost to do ED1 and ED2 instead of going for a given (or fishing for) an AED and AEDF opening is pure damage loss. </strong>Doing an AEDF loop (forward slash → Shield thrust → AED → AEDF → morph slash → repeat) is much more preferable
+
+- Impact phials, however, is fine to do ED1 and ED2 as your savage axe ticks occupy a higher proportion of your total damage dealt as your phial explosions don’t do that much damage in comparison to elemental phials
+
+- <strong>AEDF loop offers you the highest immediate damage</strong>, while EDs might have their niche use (Zoh Shia scripted run after getting your second head wound pre-nova) or potentially do more higher DPS with given openings on impact phials
+
+<strong>Therefore, for a casual experience, you should just do AEDF loop as your damaging combo</strong>
+
+- <strong>You should keep an eye out for your savage (power) axe charge and avoid its downtime as much as possible</strong> (unless you are not paying attention or the monster keeps getting toppled without having access to a wound, you are supposed to have &#126;100% savage axe uptime)
+
+- <strong>Non-EDs and -AEDs axe attacks</strong>
+
+- <strong>Damage numbers</strong>
+
+You can see [two sets of numbers](https://imgur.com/a/KLtqqkO) on your axe attacks:
+
+<table>
+<tr><th>Numbers</th><th>What is it? What are they?</th></tr>
+<tr><td>130</td><td>Physical connection of your axe onto a part</td></tr>
+<tr><td>39.9</td><td>Savage (power) axe ticks</td></tr>
+</table>
+
+<strong>Unlike EDs and AEDs, these attacks have no synergy with phials, thus not creating any phial explosions </strong>
+
+Does that mean they are useless? Outside of scripted (Jin Dahaad scripted runs) and niche gameplays (Seregios non-enraged aerial single-swipe), most of them are not that useful when AEDs and EDs exist
+
+<strong>Axe dash slam</strong>, however, is an exception as it offers you great gap-closing capability when you are in axe mode
+
+- Without focus mode locking on a target to give you [extended reach](https://docs.google.com/document/d/10VxSkfByO8UTf9Sye3MhkW2z7xApMsWDTop1WXL6VPk/edit#id.r49leblyajmy), <strong>axe dash slam offers slightly better vertical reach and horizontal reach than rushing ED1</strong>; With focus mode locking on a target to give you [extended reach](https://docs.google.com/document/d/10VxSkfByO8UTf9Sye3MhkW2z7xApMsWDTop1WXL6VPk/edit#id.r49leblyajmy), rushing ED1 instead offers slightly better gap closing
+
+- Focus mode is being brought up because of what it can do to extend your reach of certain moves (This will be discussed in [2.6.2](https://docs.google.com/document/d/10VxSkfByO8UTf9Sye3MhkW2z7xApMsWDTop1WXL6VPk/edit#id.r3w8zjqoixxs)). The debate is whether you should risk not getting your reticle in focus mode locking onto a target.
+
+- You can just turn on focus mode and do a gap close with rushing ED1 that gets you closer. However, if the reticle simply doesn’t lock onto the monster because it’s too far, then you might have given up the opportunity of reaching the monster with your axe dash slam instead
+
+- Axe dash slam and rushing ED1 have similar animation commitment
+
+- <strong>Conclusions        </strong>
+
+It is better to use AEDs (and EDs) instead of other axe attacks as your damage moves
+
+For gap closing, it’s recommended to use axe dash slam instead of rushing ED1 despite doing slightly less damage
+
+<table>
+<tr><th><em><strong>I have also seen some speedrunners doing axe morph slash → AED, which overall does more damage than forward slash → shield thrust → AED. Isn’t that better???</strong></em></th></tr>
+</table>
+
+That damage gain on hitlag cancel, even with hitlag cancel tech, still takes slightly longer than forward slash → shield thrust → AED
+
+In my opinion, <strong>that bit of damage gain is not worth it for casual players</strong>, who are not likely to have a very good grasp of how long each of your moves lasts and how long before the monster hits you, <strong>at risk of losing an AEDF opening after the AED or getting hit during the AED </strong>
+
+On top of that, getting yourself stuck in axe mode as a casual player is going to get you carted much quicker than you can learn anything, and doing axe morph slash → AED is counterintuitive to that point
+
+Not to mention that you cannot [gap close](https://docs.google.com/document/d/10VxSkfByO8UTf9Sye3MhkW2z7xApMsWDTop1WXL6VPk/edit#id.co7r26mh1t8x) with axe morph slash
+
+<strong>You are gambling on getting an extra 2-3 DPS by losing 10-20 DPS unless you really are good enough to identify windows that let you do so</strong>
+
+<table>
+<tr><th><em><strong>I have heard others saying that CB is savage axe (non-AED or non-AEDF loop) gameplay loop? How come it’s AEDF loops???</strong></em></th></tr>
+</table>
+
+<strong>It’s an outdated playstyle.</strong> Multiple title update patches have shifted the meta from savage axe spam to AEDF loop gameplay.
+
+You can also brute force most things without thinking with a paralysis CB with ED (doing better status) in the past, but not for 9&#42; and 10&#42;
+
+<table>
+<tr><th><em><strong>How about savage axe slash from PG? Is it a replacement for ED1 for ED2 follow-ups?</strong></em></th></tr>
+</table>
+
+<strong>It’s too situational and unreliable, as you cannot do this move without doing PG</strong>
+
+<strong>For casual gameplay, use it merely for savage axe charge </strong>
+
+It is, however, noteworthy that it has its own application in very niche windows
+
+Check [2.8.4 GPs for sequenced moves](https://docs.google.com/document/d/10VxSkfByO8UTf9Sye3MhkW2z7xApMsWDTop1WXL6VPk/edit#id.l6vsxg7cj2i) for more details
+
+In extremely niche cases, savage axe slash + ED2 halfspin can even outdamage AED because of where your hits land
+
+A good example would be [Downpour → Wingarm Ground Explosion (savage axe slash → ED2 halfspin version)](https://youtu.be/vbwp3peeBOg) and [Downpour → Wingarm Ground Explosion (AED version)](https://youtu.be/KuoMqeMU_5o)
+
+- <strong>Extended Rea</strong><strong>ch and Gap Closing</strong>
+
+<strong>Note that this is not CB-exclusive knowledge!!! You can translate this knowledge into other weapons as long as you know what you are doing!!!</strong>
+
+Before the initiation of the discussion of gap closing, an important detail, <strong>maximum might (MM) and extended reach,</strong> has to be brought up
+
+- <strong>Maximum Might (MM)</strong>
+
+Let’s give the description a read first:
+
+![Charge Blade](/wilds/charge_blade/images/green-64d37b803150.png)
+
+“A period of time” is a very vague term that doesn’t really tell you anything, neither does it tell you how long before it gets reactivated, so I will break it down for you:
+
+Let’s say you drop your stamina below full after a roll, but then it recovers to full within 2 seconds. Then, you still keep your MM until you use stamina again. If you use stamina again, you will lose it for 3 seconds and get it back <strong>as long as you have kept stamina full during the downtime</strong>
+
+However, you lose much more uptime if you decide to do two rolls instead of one. This is because your stamina will not be able to recover back to full within 2 seconds with how much stamina you have spent
+
+- <strong>Extended Reach</strong>
+
+<strong>Focus mode enables you to reach further with certain gap closing moves</strong>
+
+For CB, notable gap closing moves are forward slash, axe dash slam and rushing ED1 that are showcased in a [video](https://www.youtube.com/watch?v=QZwysMdLIAE) with and without focus mode:
+
+<table>
+<tr><th>Timestamps</th><th>Moves</th></tr>
+<tr><td>0:05-0:14</td><td>Forward slash</td></tr>
+<tr><td>0:22-0:32</td><td>Axe Dash Slam</td></tr>
+<tr><td>0:42-0:52</td><td>Rushing ED1</td></tr>
+</table>
+
+As mentioned in the [last section](https://docs.google.com/document/d/10VxSkfByO8UTf9Sye3MhkW2z7xApMsWDTop1WXL6VPk/edit#id.30y3hurd3853), focus mode enables ED1 to travel further than axe dash slam, <strong>but only when you have locked onto a target with your reticle</strong>
+
+Forward slash starts with sword mode, thus not being compared to axe gap closing moves as you are supposed to use them in [different situations](https://docs.google.com/document/d/10VxSkfByO8UTf9Sye3MhkW2z7xApMsWDTop1WXL6VPk/edit#id.pepgquchpin0)
+
+- <strong>Gap Closing</strong>
+
+You will occasionally find yourself being far away from the monster or a part you want to hit because of mispositioning or the monster’s moves
+
+Your first instinct might be rolling towards the monster, but keep in mind doing more than one roll results in losing your MM<br />MM itself provides you with 30% affinity, which is something you really want to have as much uptime as possible
+
+If you think that you have to roll twice to get close to something, remember that some of your moves enable gap closing
+
+We will discuss the forward slash and axe dash slam first with the help of a test dummy in a [video](https://www.youtube.com/watch?v=kbjfYmZXVyc&feature=youtu.be):
+
+<table>
+<tr><th>Timestamps</th><th>Moves</th></tr>
+<tr><td>0:03-0:07</td><td>Forward slash → Shield Thrust → AED</td></tr>
+<tr><td>0:14-0:18</td><td>Axe Dash Slam → AED</td></tr>
+<tr><td>0:26-0:30</td><td>Roll → Morph Slash → Shield Thrust → AED</td></tr>
+</table>
+
+<strong>Note that focus mode is being used!</strong>
+
+Comparing their functionality and attributes (animation commitment and distance):
+
+<table>
+<tr><th>Moves</th><th>Animation commitment</th><th>Distance</th><th>When should I use it to gap close? Conditions?</th></tr>
+<tr><td>Forward slash → Shield Thrust → AED</td><td>Short</td><td>Short</td><td>If you are in sword mode</td></tr>
+<tr><td>Axe Dash Slam → AED</td><td>Slightly long</td><td>Long</td><td>If you are in axe mode and know that you won’t get hit by anything next</td></tr>
+<tr><td>Roll → Morph Slash → Shield Thrust → AED</td><td>Slightly long (Similar to Axe Dash Slam → AED)</td><td>Moderate</td><td>If you are in axe mode but you need to gap close while returning to sword mode to reach to a move</td></tr>
+</table>
+
+While rushing ED1 is also a gap-closing move, [it has been mentioned why doing axe dash slam is more preferable even when you have your focus mode on](https://docs.google.com/document/d/10VxSkfByO8UTf9Sye3MhkW2z7xApMsWDTop1WXL6VPk/edit#id.1vo6dqu0g1sz)
+
+Roll → Morph Slash → Shield Thrust → AED puts you at risk of losing MM
+
+- <strong>Conclusions</strong>
+
+- Try your best to avoid doing two rolls to gap close. Purely use gap closing moves or at max do one roll then gap closing moves if the monster is really far away. If you reckon that even with that you can’t reach the monster, then just sheathe your weapon and run towards it
+
+- Focus mode enables better gap closing
+
+- Forward slash → Shield Thrust → AED is the quickest move for you to gain access to AED, but it can only done when you are starting with sword mode
+
+- Axe Dash Slam → AED and Roll → Morph Slash → Shield Thrust → AED have very similar animation commitments. Roll → Morph Slash → Shield Thrust → AED has slightly less gap closing capability and makes you susceptible to losing MM if any stamina-consuming moves has to be done next, but putting yourself back to sword mode gives you extra safety
+
+- If you are sure that you can gap close then do as much damage as possible, then gap close only with Forward slash → Shield Thrust → AED (sword mode) or Axe Dash Slam → AED (axe mode)
+
+<table>
+<tr><th><em><strong>Does it matter if I am using impact CB or elemental CB?</strong></em></th></tr>
+</table>
+
+<strong>Yes! </strong>Elemental CB doesn’t really get that many benefits from maximum might because your elemental portion of damage <strong>does not </strong>get benefits from regular affinity. In practice, you would not even get any noticeable damage increase, especially when you don’t even slot in critical boost decorations for elemental CB in most cases
+
+<strong>As much as it is good to keep its uptime for elemental CB, it is relatively not that serious in relative to its uptime for impact CB. </strong>
+
+- <strong>Morph</strong>
+
+<strong>This section will be short, as there is not too much to bring up about morphing outside of rapid morph</strong>
+
+![Charge Blade](/wilds/charge_blade/images/green-09afc59bc323.png)
+
+Unlike MM, RM clearly tells you what it does, but with a few unmentioned details:
+
+- RM will only buff your morph attacks, which means that useful ones are only phial charge → ED1, shield thrust → AED, guard → SAED cancel → AED, and morph slash (morphing from axe to sword)
+
+- It is pretty self-explanatory that RM increases your speed to get to axe attacks from sword, and sword mode to [GP](https://docs.google.com/document/d/10VxSkfByO8UTf9Sye3MhkW2z7xApMsWDTop1WXL6VPk/edit#id.vvusy66g1y5e) or guard an upcoming attack from axe
+
+- It only increases your<strong> raw damage</strong>, so you won’t see it buffing elemental phial explosion damage; <strong>Yet surprisingly, it does not buff your impact phial explosion damage either</strong>. This means that it only increases the damage of your axe physical connect damage and savage axe ticks
+
+- This is also why you would prefer having RM buff (first axe hit from morphing) on your AED because RM only buffs your <strong>raw damage</strong>. ED1 scales more with elemental damage (even on impact phials) than AED1, and ED1 does less damage than AED1, so using RM buff on your ED1 instead of AED is a damage loss
+
+- <strong>Guard Points (GPs)</strong>
+
+<strong>Note that this is not CB-exclusive knowledge!!! You can translate this knowledge into other weapons that also have GPs</strong>
+
+- <strong>Introduction </strong>
+
+Some moves enable automatic guard of upcoming attacks without needing to manually input guard. This is called a guard point (GP)
+
+Incorporating it into your combos enables a smoother flow of attacks, but it requires you to know the timing of when the GP initiates
+
+- <strong>Guard window</strong>
+
+The guard window in a GP has two parts:
+
+![Charge Blade](/wilds/charge_blade/images/green-2b0bf28e6976.png)
+
+Let’s consider A, B and C as different timestamps, where B is a point located between A and C (not necessarily exactly the midpoint):
+
+<table>
+<tr><th>Timestamp intervals</th><th>Description</th><th>Guard window</th></tr>
+<tr><td>A to B</td><td>A is the exact moment when the GP starts<br />Guarding an attack during A to B gives you <strong>PG</strong></td><td><strong>PG window</strong></td></tr>
+<tr><td>B to C</td><td>B is the exact moment when your guard is no longer registered as a <strong>PG</strong></td><td><strong>Regular guard window</strong></td></tr>
+</table>
+
+- <strong>CB moves with GP</strong>
+
+Moves with GPs on CB:
+
+<table>
+<tr><th>Move</th><th>PG window</th><th>Any conditions needed to do this move?</th><th>Do I recommend it?</th></tr>
+<tr><td>[Axe draw](https://imgur.com/a/tyRi9FN)</td><td>Very short (&#126;6 frames = 0.1 second; 60fps)</td><td>Need to have your weapon sheathed first</td><td>No</td></tr>
+<tr><td>[Sword: Morph slash (Sword to axe)](https://imgur.com/a/XfDkw0J)</td><td>Very short (similar to axe draw)</td><td>Need to be in sword mode</td><td>No</td></tr>
+<tr><td>[Shield: Element boost (Followed from shield thrust)](https://imgur.com/a/eLf6vaf)</td><td>Very short (similar to axe draw)</td><td>Followed by a shield thrust, which also needs you to do either a morph slash or forward slash before shield thrust</td><td>No</td></tr>
+<tr><td>[Shield: Element boost (Followed by charging)](https://imgur.com/a/ypIlRvK)</td><td>Very short (similar to axe draw)</td><td>No</td><td>No</td></tr>
+<tr><td>[Sword: Roundslash](https://imgur.com/a/tie7RYi)</td><td>Quite lenient (similar to Axe: Morph Slash)</td><td>Followed by a charged double slash or a hop</td><td><strong>Maybe?</strong></td></tr>
+<tr><td>[Axe: Morph slash (Axe to sword)](https://imgur.com/a/mNXUOHg)</td><td>Quite lenient (at least 22 frames; 60fps)</td><td>Need to be in axe mode</td><td><strong>Yes</strong></td></tr>
+</table>
+
+- <strong>GPs for sequenced moves</strong>
+
+Some monsters will do sequenced moves that you can predict what their upcoming moves are
+
+With trial-and-error testing and experience, you may discover GP openings to chain attacks in between their sequenced attacks
+
+In some cases, you don’t even need to time when to GP because you <strong>always </strong>get it as long as you press morph
+
+Here are a few clip examples to showcase GPs for sequenced moves:
+
+<table>
+<tr><th>Monster</th><th>Moves</th><th>Hitlag cancel tech needed?</th><th>Need to time it?</th></tr>
+<tr><td>Uth Duna</td><td>[Double Belly Slam](https://youtu.be/syHH3REiLWo)</td><td>Yes</td><td>Yes</td></tr>
+<tr><td rowspan="4">Zoh Shia</td><td>[Downpour → Wingarm Ground Explosion (savage axe slash → ED2 halfspin version)](https://youtu.be/vbwp3peeBOg)</td><td>Yes for both savage axe slash and ED2</td><td>No</td></tr>
+<tr><td>[Downpour → Wingarm Ground Explosion (AED version)](https://youtu.be/KuoMqeMU_5o)</td><td>Yes <br /></td><td>No</td></tr>
+<tr><td>[Downpour → Fireball → Downpour](https://youtu.be/9JuPMxEYu8o)</td><td>No for savage axe slash and first spin of ED2<br />Yes for second spin of ED2</td><td>No</td></tr>
+<tr><td>[Downpour → Downpour](https://www.youtube.com/watch?v=hcmqV35Rk2I)</td><td>Yes for savage axe slash</td><td>No</td></tr>
+</table>
+
+Note that other monsters have sequenced moves that enable GPs in between them but these are what come to mind immediately
+
+<strong>You are not expected to figure out GPs for sequenced moves yourself, but you are free to explore them if you are innovative enough</strong>
+
+- <strong>Conclusions</strong>
+
+- GPs enable fluid gameplay by letting you squeeze as many axe attacks as possible before the monster hits you
+
+- [Rapid morph](https://docs.google.com/document/d/10VxSkfByO8UTf9Sye3MhkW2z7xApMsWDTop1WXL6VPk/edit#id.rsjnx0frw00c) affects how quickly you can morph from either mode, which affects one of the most important GP moves, Sword: Morph slash
+
+- <strong>Regarding practicality, only </strong><strong>[Sword: Morph slash (Axe to sword)](https://imgur.com/a/mNXUOHg)</strong><strong> is worth using; Sword: Roundslash shares a similar GP window, but it needs prerequisite moves to work </strong>
+
+- If you don’t think that your GP can guard an attack within the PG window because you are morphing too early, you can extend your PG window by pressing the guard/morph button again
+
+- We have previously discussed guard window in [2.8.2 Guard Window](https://docs.google.com/document/d/10VxSkfByO8UTf9Sye3MhkW2z7xApMsWDTop1WXL6VPk/edit#id.w6kef7awjif7). Despite mentioning that only during A to B is PG window, <strong>you can press guard/morph again during B to C to turn a regular guard into a PG</strong>
+
+Here is a [video](https://www.youtube.com/watch?v=waCtedPuEGw) showcasing that:
+
+<table>
+<tr><th>Timestamps</th><th>PG?</th></tr>
+<tr><td>0:00-0:02</td><td>Yes</td></tr>
+<tr><td>0:09-0:11</td><td>No</td></tr>
+<tr><td>0:18-0:20</td><td>Yes, but with compensatory measures (pressing the guard/morph button)</td></tr>
+</table>
+
+- <strong>Shield</strong>
+
+- <strong>Guard stamina consumption</strong>
+
+No matter whether you have done a PG or a regular guard, <strong>some of your stamina will still be consumed</strong>
+
+Even if you don’t have to do subsequent moves to dodge or guard so your stamina returns to full, [any next moves that consume stamina cause your MM to go away](https://docs.google.com/document/d/10VxSkfByO8UTf9Sye3MhkW2z7xApMsWDTop1WXL6VPk/edit#id.5esls9moj52x)
+
+- <strong>Micropositioning </strong>
+
+<strong>Note that this is a section I originally planned to put into another tab for advanced reading, but I think that you have come this far, so chances are you will also read this section</strong>
+
+<strong>Do not force yourself to learn this unless you are dedicated to take the final leap, as other foundational basics are more important</strong>
+
+<strong>This does not require advanced gameplay knowledge to understand! Whether you can execute it isn't necessarily correlated with whether you can comprehend it! </strong>
+
+<strong>If you are interested, please give it a read!</strong>
+
+<strong>This is not CB-exclusive knowledge either! This works for every weapon!</strong>
+
+As mentioned in the [gap closing section](https://docs.google.com/document/d/10VxSkfByO8UTf9Sye3MhkW2z7xApMsWDTop1WXL6VPk/edit#id.co7r26mh1t8x), some of your moves come with mobility
+
+This means that some of your moves themselves enable you to simply “walk away” from attacks, so you don’t even have to guard them!
+
+To execute this, three sets of skills and knowledge must be understood in advance:
+
+<table>
+<tr><th>Skillset and knowledge</th><th>Why?</th><th>What is it about?</th></tr>
+<tr><td>Macropositioning</td><td>Where you should have been standing; Where to avoid or bait certain attacks</td><td>Making the right judgement and having situational awareness</td></tr>
+<tr><td>Monsters’ movesets</td><td>Knowing which attack you can simply “walk away” from; Knowing how long each window lasts; Knowing which movesets give you an opening</td><td>Integrating experiences to real-time practice</td></tr>
+<tr><td>Timing and distance</td><td>Knowing how long each of your moves lasts; Knowing how far you can travel with particular moves; Identifying how many hits you can land in a given window</td><td>Spatial awareness and sense of rhythm</td></tr>
+</table>
+
+Here are a few clip examples that you might find interesting in what I am talking about:
+
+<table>
+<tr><th>Monster</th><th>Moves</th></tr>
+<tr><td rowspan="5">Arch-tempered Arkveld</td><td>[Uppercut 1](https://www.youtube.com/watch?v=W2RfD6lLX2w)</td></tr>
+<tr><td>[Uppercut 2](https://www.youtube.com/watch?v=x8BaxxoX6xU)</td></tr>
+<tr><td><strong>[Middle double chain slam (without side pairs)](https://youtu.be/03UUXHnOreQ)</strong></td></tr>
+<tr><td><strong>[Middle double chain slam (with side pairs)](https://youtu.be/eZf4oemd0w4)</strong></td></tr>
+<tr><td><strong>[Leap Slam](https://www.youtube.com/watch?v=u1xM5CxXmI4&feature=youtu.be)</strong></td></tr>
+<tr><td>Zoh Shia</td><td>[Single wingarm slam](https://www.youtube.com/watch?v=56_FvglYt6U)</td></tr>
+<tr><td rowspan="5">Rey Dau</td><td>[Double wingarm drag → Glide → Big laser](https://www.youtube.com/watch?v=6jmDAoURoNI)</td></tr>
+<tr><td>[Double wingarm drag](https://www.youtube.com/watch?v=-KmVKrveERI)</td></tr>
+<tr><td><strong>[Downward slam → Head boop → Double wingarm drag](https://www.youtube.com/watch?v=YlHbz6W6EFk&feature=youtu.be)</strong></td></tr>
+<tr><td>[Glide after roaring](https://www.youtube.com/watch?v=8pepp_fVDg8&feature=youtu.be)</td></tr>
+<tr><td>[Flight big laser](https://www.youtube.com/watch?v=FBsJuEh0t_8)</td></tr>
+</table>
+
+<strong>[Leap Slam](https://www.youtube.com/watch?v=u1xM5CxXmI4&feature=youtu.be)</strong>,  <strong>[Middle double chain slam (without side pairs)](https://youtu.be/03UUXHnOreQ)</strong>, <strong>[Middle double chain slam (with side pairs)](https://youtu.be/eZf4oemd0w4)</strong> and <strong>[Downward slam → Head boop → Double wingarm drag](https://www.youtube.com/watch?v=YlHbz6W6EFk&feature=youtu.be)</strong> are very good illustrations
+
+The key takeaway is that if you can “walk away” from something in the first place, and you don’t need PG to activate savage (power) axe charge, then why should you commit your resources (time you have spent to block an attack, an opening opportunity of land attacks without guarding; HP chip damage; stamina)?
+
+- <strong>Multi-hits</strong>
+
+Wilds has a lot of monsters’ attacks carrying multiple hitboxes. For example, Arch-Tempered Arkveld chainarm drag, frenzied state Gore Magala frenzy mines + downslam, Arch-Tempered Rey Dau follow-up ground explosions, Nu Udra spin, Uth Duna (veiled and in aquatic regions) belly slam
+
+Even if you have done a PG on the first hit, <strong>any hits that come after before your character recovers from the guard animation</strong> <strong>will be registered as regular guard</strong>. Therefore, you want to avoid guarding any of these attacks in the first place or guard them in the right position.
+
+Here is a [video](https://www.youtube.com/watch?v=0OFPRABmeR4) of frenzied state Gore Magala frenzy mines + downslam counter to illustrate one of the ways to handle multi-hits with guard
+
+- <strong>Conclusion</strong>
+
+- Identify which moves of the monster are multi-hits and try your best to avoid guarding it in a way where you have to guard multi-hits at once
+
+- <strong>Guarding an attack is a commitment of stamina, time, recovery animation and potentially HP. </strong>It is much more preferable to guard something for an AED/savage axe slash opening. If you don’t have to guard something in the first place, then try your best not to put yourself in that position
+
+- <strong>Sneak attack opener</strong>
+
+- <strong>Introduction</strong>
+
+As this is not a matchup-specific guide, I will not list out every optimal way to do sneak opener. However, I will list out the advantage of doing it:
+
+- You are <strong>guaranteed </strong>to get the following
+
+- Charging your shield with white phials at start
+
+- Getting savage axe charge at start
+
+- <strong>Depending on the matchup and the monster you are doing, </strong>you may get the following
+
+- Charging your shield with overcharged phials at start
+
+- Getting full phials
+
+Note that Focus 3 or corrupted mantle is highly recommended to do the sneak attack opener, as your roundslash followed up by the sneak attack needs either to get to red
+
+<strong>Note that this is a fairly complicated topic as it is highly monster-dependent and script-dependent</strong>
+
+In some cases, earplug is used so that you don’t even bother to get savage axe charge from GPing the roar (Seregios)
+
+In some cases, you don’t even use either Focus 3 or corrupted mantle (Seregios)
+
+For the sake of simplicity, I will not include every sneak attack opener, but some of those common ones
+
+- <strong>Common openers</strong>
+
+Here are a few clip examples that illustrate common openers on some 9&#42; and 10&#42; monsters:
+
+<table>
+<tr><th>Monster</th><th>Opener moves</th><th>Why?</th></tr>
+<tr><td>[Zoh Shia](https://www.youtube.com/watch?v=LGtuNm2EQt0)</td><td>Sneak attack (yellow phial outline) → Roundslash (Red phial outline) → Charge phials (overcharged phials) → Shield thrust → AED → AED cancel roundslash to charge shield→ Double charged slash (Yellow phial outline) → Roundslash (Red phial outline) → Charge phials (overcharged phials) → Roll → PG roar</td><td>Zoh Shia takes forever to turn his body and roar<br />Doing this opener does not require you to charge your shield again before the nova</td></tr>
+<tr><td>[Zoh Shia](https://www.youtube.com/watch?v=-OSAKHCa-2o)</td><td>Sneak attack (yellow phial outline) → Charge phials (white phials) → Shield thrust → AED → AED cancel roundslash to charge shield→ Double charged slash (Yellow phial outline) → Roundslash (Red phial outline) → Charge phials (overcharged phials) → ED1→ morph roundslash to GP the roar</td><td>Zoh Shia takes forever to turn his body and roar<br />Doing this opener requires you to charge your shield again before the nova</td></tr>
+<tr><td>[Arkveld](https://www.youtube.com/watch?v=buUEseQbulE)</td><td rowspan="3">Sneak attack (yellow phial outline) → Roundslash (Red phial outline) → Charge phials (overcharged phials) → Shield thrust → AED → AED cancel roundslash to charge shield → GP the roar</td><td rowspan="3">Unlike Zoh Shia that takes forever to turn his body and roar, you cannot get full phials<br />You can only get a full-duration charged shield and savage axe charge at start</td></tr>
+<tr><td>[Lagiacrus](https://www.youtube.com/watch?v=giOvfe9Fbp4)</td></tr>
+<tr><td>[Gore Magala](https://www.youtube.com/watch?v=Mf1YYdrO2J8)</td></tr>
+</table>
+
+<strong>Note that for some monsters, you must sneak attack them at the right place or they will flinch too far away from you to land the roundslash!</strong>
+
+- <strong>Conclusions</strong>
+
+- Sneak attack opener provides a smoother start to do damage, but how it is done highly depends on the monster you are fighting and the matchup
+
+- You have to sneak some monsters at the right spot, such as Arkveld under his wingarm
+
+### Section 3: Common Q&amp;A
+
+Q1: Where can I find the inputs of different actions?
+
+A1: Please refer to [timmy’s and jerrynt’s guide](https://docs.google.com/document/d/1I9XKBQZLpG0159yPOs2zvPS7wwrzaEPtiMkBfzGzibQ/edit?tab=t.0#heading=h.7hb8jc13wii) and go to the section “3. Inputs and Basics”
+
+Q2: Why is my gogmazios/gogmartian CB having impact/power phials???
+
+A2: When you upgrade your artian CB with gogmazios material, you can choose three pathways![Charge Blade](/wilds/charge_blade/images/green-c156834d1a37.png)
+
+Attack focus gives impact phials, while affinity focus and elemental focus give elemental phials
+
+Note that affinity focus is never used, though
+
+Q3: I don’t have a god weapon/charm??? How am I supposed to play the game?
+
+A3: You don’t need one. You just need decent ones and you still do a hell ton of damage as long as you are playing well. You do lose some  damage from not using god-sets, but the damage difference is not that obvious even for speedrunning unless you are going to do WR-performance runs
+
+If you cannot find a good charm and need to farm one, please check[timmy’s and jerrynt’s guide](https://docs.google.com/document/d/1I9XKBQZLpG0159yPOs2zvPS7wwrzaEPtiMkBfzGzibQ/edit?tab=t.0#heading=h.7hb8jc13wii) for sets without RNG charms needed
+
+Q4: What rolls should I try to get on my gogmartian CB?
+
+A4: For impact CBs, aim to get attack EX&#42;2 + attack III&#42;2 + sharpness EX
+
+For elemental CBs, aim to get elemental EX&#42;2 + elemental II&#42;2 + sharpness EX
+
+If you can’t roll it now, it’s ok but you should try to get one eventually because non-attack/ele rolls are basically just blank rolls
+
+Impact CBs are slightly forgiving, where rolling an affinity roll is still fine while ele CBs basically get nothing from affinity or attack rolls
+
+Q5: How do I get savage (power) axe charge? What if the monster is toppled and my axe mode goes uncharged?
+
+![Charge Blade](/wilds/charge_blade/images/green-37bddf00e295.png)
+
+A5: You can do it in 3 ways ([Click me for visual learning for method 1 and 2](https://www.youtube.com/watch?v=hAMnOmyrQLg))
+
+- PG → Savage axe upslash
+
+- Focus striking a wound
+
+- Mount finisher
+
+<strong>Note that it’s not preferable to do mount finisher for savage axe charge/refresh unless you desperately need that </strong>
+
+It’s recommended to learn monsters’ attack windows to do PG to refresh your savage axe. However, in some cases such as monsters being toppled or no wounds available for you to refresh savage axe, you can also do mini barrel bomb tech instead ([Click me for visual learning](https://www.youtube.com/watch?v=tPYzrtx4wxI))
+
+Note that there’s a GP window at the end of roundslash, thus enabling the PG from the mini barrel bomb (or you can time it like how I did that with the second method)
+
+Q6: How important is loading shells 2?
+
+![Charge Blade](/wilds/charge_blade/images/green-69c05458b870.png)
+
+Load Shells 2 is very important because you want to get overcharged phials (spikey phials)
+
+With load shells 2, it takes you only one cycle two cycles of weak slash → charged double slash → roundslash to get red phial outlines to get 5 overprotected phials
+
+Without load shells 2, it takes you two cycles of weak slash → charged double slash → roundslash to get the same result
+
+Q7: I have done weak slash → charged double slash → roundslash combo but it doesn’t give me red energy phial outlines?
+
+A7: You need Focus 3 or corrupted mantle for that or else you need to land more sword hits or block a few attacks to get to red
+
+<strong>Important Note </strong>
+
+Although focus 3 allows you to get to red as quickly as possible, you will see people never use it in some matchups you don’t really always get the opportunity to spend your phials
+
+A lot of times you will try to get an AED with a forward slash → shield thrust, but then you realise you will get hit if you choose to commit to AED, thus not doing it and waiting for a next opportunity. The forward slash itself is counted as a sword attack, thus slowly building up your energy as well. Same goes with morph roundslash
+
+Q8: How do I charge my shield?
+
+A8: You can do it in 3 ways ([Click me for visual learning](https://www.youtube.com/watch?v=BoHtAwk4CY8))
+
+- Hold down your charge inputs
+
+- Do an AED (regardless of whether a shield thrust or an ED2 follows it up), then cancel it before the axe swing animation comes out with your morph inputs; Also works for SAED if initiated from PG (You cannot cancel SAED if it’s followed with AED or AEDF)
+
+- Shield: Element boost; Do a shield thrust, then input morph + weak slash + charge together to quickly charge your shield
+
+<strong>Important Note</strong>
+
+Method 1 is generally bad because you are basically doing nothing while trying to hold down your charge inputs, while going for an AED cancel to charge your shield at least allows you to dish out damage with a shield thrust or an ED2
+
+It’s also noteworthy that you can charge your phials and still get red outlines on your phials
+
+An additional issue of method 1 is that it consumes your energy on your phial outlines as well while charging for shield, while method 2 and 3 keep them ([Click me for visual learning](https://www.youtube.com/watch?v=NCEXF-c8RHI))
+
+Method 2 grants you an extra roundslash from the AED cancel morph (which gives you sword energy after charging your shield), thus being used in a lot of monster sneak-attack openers
+
+Method 3 is quicker than Method 2, yet does not provide you with a morph roundslash for sword energy (It’s also rarely used)
+
+Q9: Should I charge my sword? I don’t see people doing that
+
+A9: It only gives your sword a pseudo mind’s eye effect so you won’t bounce while hitting the wrong part, having low sharpness or being overenergized
+
+It does boost your sword mode damage by adding extra phial ticks onto your attacks, but it’s not worth
+
+Q10: Is Wilds CB matchups savage axe, AED loop or SAED mainly?
+
+A10: Most matchups prefer you to do AED loops (forward slash → shield thrust → AED → AEDF)
+
+SAED, despite being usable, is not recommended to use outside of a few matchups such as rathalos, duna veils with elemental phials etc ([Read me for more details](https://docs.google.com/document/d/10VxSkfByO8UTf9Sye3MhkW2z7xApMsWDTop1WXL6VPk/edit#id.1g6kuu5p0mhz))
+
+Q11: How do I do an AED after PG? I don’t see such an option
+
+A11: It’s understandable because the game only flashes that input for a brief moment after your input to do an SAED
+
+![Charge Blade](/wilds/charge_blade/images/green-98cd94e87502.png)
+
+You will see this option flashing for a brief moment before your SAED animation comes out<br />It will cancel your SAED and make you do an AED instead ([Click me for visual learning](https://www.youtube.com/watch?v=5lYU8GOh-_I&feature=youtu.be))
+
+Q12: Do I need guard or guard up?
+
+A12: Guard is not used for CB. Using guard up is reasonable, but you should drop it outside of a few particular matchups as you get better
+
+### Section 4: Hitlag Cancel Tech
+
+- <strong>Introduction</strong>
+
+<strong>This tech enables smoother axe attacks by sacrificing a few savage axe ticks</strong>
+
+When you hit a part with axe attacks with savage (power) charge, the game uses your savage axe ticks to determine how long the hitlag is
+
+The longer you hold, the more ticks you get, and the more hitlag you get (with exceptions that will be discussed in [4.3 Utility of it for AEDs](https://docs.google.com/document/d/10VxSkfByO8UTf9Sye3MhkW2z7xApMsWDTop1WXL6VPk/edit#id.er8ykjdudcic))
+
+The rationale behind this is to trick the game into registering an optimal amount of savage axe ticks that has the minimum amount of hitlag
+
+Please note that this is an <strong>advanced tech that casual players don’t really need, yet it is worth learning if you want your gameplay to be smoother</strong>
+
+- <strong>How to do it</strong>
+
+To do it, hold down your input button after the axe connects to the part you are hitting. The longer you hold, the more ticks it generates. The more ticks it generates, the more hitlag it has (except 0)
+
+However, hitlag only starts to have a noticeable effect on slowing your attacks if enough savage axe ticks have been registered
+
+<strong>In other words, you want to do this tech with as many savage axe ticks registered as possible while preventing noticeable hitlag from happening so you can do your next axe attack or morph back to sword mode much quicker</strong>
+
+- <strong>Utility of it for AEDs</strong>
+
+Here is a [video](https://www.youtube.com/watch?v=pAVk7T3TsSA) that demonstrates hitlag cancel tech on AEDs:
+
+<table>
+<tr><th>Timestamps</th><th>Savage (Power) axe ticks</th><th>Noticeable hitlag on AED?</th><th>Noticeable hitlag on AEDF?</th></tr>
+<tr><td>0:01-0:04</td><td>0</td><td><strong>Yes</strong></td><td>No</td></tr>
+<tr><td>0:07-0:10</td><td>1</td><td><strong>No</strong></td><td>No</td></tr>
+<tr><td>0:12-0:15</td><td>2</td><td><strong>No</strong></td><td><strong>No</strong></td></tr>
+<tr><td>0:19-0:21</td><td>3</td><td>Yes</td><td><strong>No</strong></td></tr>
+<tr><td>0:24-0:28</td><td>4</td><td>Yes</td><td>Yes</td></tr>
+</table>
+
+- Although doing 1 tick of savage axe and 2 ticks of it on AED seem to have the same animation commitment, 2 ticks of it actually have 1-2 frames extra animation commitment, <strong>which is borderline imperceptible and extremely unlikely to affect your gameplay outcome simply because of doing an extra tick. </strong>Same concepts apply to AEDF, but it allows a greater number of ticks before getting noticeable hitlag
+
+- You might have noticed that 0 ticks of savage axe, surprisingly, has noticeable hitlag on AED, while 1 tick and 2 ticks of that do not cause any noticeable hitlag. We speculate that this is because the game registers the [physical connection onto a part of your axe attack](https://docs.google.com/document/d/10VxSkfByO8UTf9Sye3MhkW2z7xApMsWDTop1WXL6VPk/edit#id.j84bvkg77p2m) in this case, where it causes more hitlag than 1 tick and 2 ticks of savage axe. However, AEDF does not get hindered that much even when the game decides to use the [physical connection onto a part of your axe attack](https://docs.google.com/document/d/10VxSkfByO8UTf9Sye3MhkW2z7xApMsWDTop1WXL6VPk/edit#id.j84bvkg77p2m) to register the hitlag, thus not having noticeable hitlag
+
+- Doing hitlag cancel tech approximately saves you &#126;0.1sec for each axe swing, which, again, I have mentioned that isn’t that useful for casual players
+
+- <strong>Utility of it for non-AEDs axe attacks</strong>
+
+For hitlag cancel, ED1, savage axe slash and axe dash slam behave like AED, while ED2 behaves like AEDF
+
+Other moves are not tested, and neither is used that much, as mentioned in [2.5.1 Damage numbers](https://docs.google.com/document/d/10VxSkfByO8UTf9Sye3MhkW2z7xApMsWDTop1WXL6VPk/edit#id.umtdb0nvl73u)
+
+- <strong>Impact phials vs Element phials for this tech</strong>
+
+Recall what we have been talking about [savage axe ticks](https://docs.google.com/document/d/10VxSkfByO8UTf9Sye3MhkW2z7xApMsWDTop1WXL6VPk/edit#id.sozp1u3xabzq) and [phial explosions](https://docs.google.com/document/d/10VxSkfByO8UTf9Sye3MhkW2z7xApMsWDTop1WXL6VPk/edit#id.w2vtpwlmrz27)
+
+Outside of very rare exceptions (0 elemental hitzone values), impact phials do less damage with phial explosions compared to elemental phials, so your savage axe ticks contribute a greater proportion of AED damage compared to elemental phials. Elemental phials, on the other hand, do a lot of phial explosion damage in general compared to impact phials
+
+<strong>This means losing savage axe ticks for elemental phials generally isn’t a big deal, but resulting in a moderate amount of damage loss for impact phials. Despite speeding up your animation loops on impact phials, your damage will still be similar to not doing hitlag cancel </strong>
+
+<table>
+<tr><th><em><strong>Does that mean that the cancel hitlag tech is completely useless on impact phials? </strong></em></th></tr>
+</table>
+
+Not really. You don't do impact phial cancel hitlag tech to get more DPS, but rather to grant you the possibility of landing an AEDF or recovering from animations of either AED or AEDF to either GP or dodge an attack
+
+- <strong>Conclusions</strong>
+
+- Hitlag cancel tech allows you to recover from axe attack animations much quicker if used properly
+
+- You don’t have to always do the optimal amount of savage axe ticks because you might miscalculate when the axe part hits a body part, thus not holding the input long enough for it to connect or short enough for it to release before noticeable
+
+- You do that on elemental phials for DPS gain, while you do that on impact phials for the purpose of getting sped-up animations for future moves
+
+- To optimise hitlag cancel AED, you do 2 ticks of savage axe. To optimise hitlag cancel AEDF, you do 3 ticks of savage axe

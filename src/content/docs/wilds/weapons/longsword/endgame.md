@@ -1,286 +1,318 @@
 ---
-title: "Long Sword - Endgame Builds"
-description: "Long Sword endgame builds for Monster Hunter Wilds"
+title: "Longsword — Endgame Builds"
+description: "Longsword — Endgame Builds for Monster Hunter Wilds"
 publication:
   status: available
+  sourceUrl: "https://docs.google.com/document/d/1tt7GZ6XtPe68GvlafxTriKUVt8LeLFVAUNkWb6FMnQM/edit"
+  version: "1.4.1"
 ---
-Written by timmy and Mikalya. Questions, corrections, and feedback are welcome from `@timee_` and `@Mikalya` in the [Monster Hunter Gathering Hall](https://discord.gg/monsterhunter).
+> [Source](https://docs.google.com/document/d/1tt7GZ6XtPe68GvlafxTriKUVt8LeLFVAUNkWb6FMnQM/edit) · timmy and Mikalya · header by T3h Phish · 1.4.1
 
-## 1. A Preface by the Authors
+The cover says 1.4.1. The changelog records 1.4.2 for AT Arkveld.
 
-Wilds Long Sword is so fun and cool and exciting in this perfect game with no flaws, and we love pressing the same two-button combo for the entire hunt.
+## 1. A Preface by the Author
+
+Wilds Longsword is so fun and cool and exciting in this perfect game with no flaws and we love pressing the same 2 button combo the entire hunt
 
 ## 2. Build Guide Assumptions
 
 ### 2.1 Skill Priority
 
-#### Armor skill priority
+Armor Skill Priority
 
-| Priority | Skill | Notes |
-|---:|---|---|
-| 1 | Weakness Exploit | These Affinity skills live on armor. Crit is important for both damage and sharpness maintenance through Master’s Touch. |
-| 1 | Maximum Might | A primary source of Affinity. |
-| 1 | 2-Piece Gore + Antivirus 3 | A primary source of Affinity. |
-| 1 | Agitator | Less Affinity than Weakness Exploit, but also gives Raw. |
-| 1 | Quick Sheathe 3 | Massively speeds up Special Sheathe, making Iai Spirit Slash much easier to use. Its speed is between Iceborne and Sunbreak. |
-| 1 | Counterstrike | Grants +10–25 Raw for 30–45 seconds after a hit that would cause knockback. Hyper armor counts, and the effect can refresh during its duration. |
-| 1 | Burst 1 | Grants +8 Raw and +6 Element for three seconds after hitting a monster five times. This is a very efficient one-point skill. |
-| 2 | Adrenaline Rush | Foresight Slash activates a +10–30 Raw boost for 30 seconds. It cannot refresh until the duration ends, so it is less reliable than Counterstrike. |
-| 2 | Coalescence | Grants +5–15% Element after curing a status. |
-| 2 | Burst 2–5 | Adds 2/2/3/3 Raw for levels 2–5 and 2 Element per level. Only worthwhile for full-Element sets. |
+<table>
+<tr><th>1</th><th>Weakness Exploit</th><th rowspan="3">All these Skills share two crucial things in common: They give affinity and they are on Armor.<br />Crit is very important for Longsword for not only damage but also Sharpness maintenance via Master’s Touch.</th></tr>
+<tr><td>1</td><td>Maximum Might</td></tr>
+<tr><td>1</td><td>2 Piece Gore + Antivirus 3</td></tr>
+<tr><td>1</td><td>Agitator</td><td>Less affinity than Wex, but also gives raw.</td></tr>
+<tr><td>1</td><td>Quick Sheathe 3</td><td>Massively speeds up Special Sheathe with the speed being somewhere between Iceborne and Sunbreak, allowing you to go for ISS much more easily.</td></tr>
+<tr><td>1</td><td>Counterstrike</td><td>+10-25 Raw for 30-45 seconds after getting hit with an attack that would knock you back. Hyper armor counts. Also can be refreshed during its duration, making it easy to maintain.</td></tr>
+<tr><td>1</td><td>Burst 1</td><td>+8/6 Raw/Ele for 3 seconds after hitting a monster 5 times. Very efficient 1 point skill.</td></tr>
+<tr><td>2</td><td>Adrenaline Rush</td><td>Foresight Slash activates Adrenaline Rush which is a 10-30 Raw boost for 30 seconds. Does not refresh until the duration is over, so less reliable than Counterstrike.</td></tr>
+<tr><td>2</td><td>Coalescence</td><td>5-15% Element increase after curing a status.</td></tr>
+<tr><td>2</td><td>Burst 2-5</td><td>Adds 2/2/3/3 raw for lvl 2-5 and 2 ele per level, only worth for full element sets.</td></tr>
+</table>
 
-*Fig. 2.1A — Offensive armor skill priority*
+Fig. 2.1A - Offensive Armor Skill Priority
 
-#### Weapon skill priority
+Weapon Skill Priority
 
-| Priority | Skill | Notes |
-|---:|---|---|
-| 1 | Critical Boost 5 | The strongest skill in the game for Raw sets. |
-| 1 | Master’s Touch | An essential sharpness-management tool because of Long Sword’s optimal combo. |
-| 2 | Element Attack 3 | For Elemental sets only. |
-| 2 | Critical Element 3 | Grants +15% Elemental damage on critical hits. Used only by full-Element sets. |
+<table>
+<tr><th>1</th><th>Critical Boost 5</th><th>The strongest skill in the game for raw sets.</th></tr>
+<tr><td>1</td><td>Master’s Touch</td><td>Extremely important sharpness management tool due to LS’s current optimal combo.</td></tr>
+<tr><td>2</td><td>Ele Attack 3</td><td>For Elemental sets only.</td></tr>
+<tr><td>2</td><td>Critical Elemental 3</td><td>+15% Elemental damage on critical hits. Only used for Full Elemental set.</td></tr>
+</table>
 
-*Fig. 2.1B — Weapon skill priority*
+Fig. 2.1B - Weapon Skill Priority
 
 ### 2.2 Other Considerations
 
-#### Food skills
+Food Skills:<br />First Slot: Meat as a base for food grants +2 Raw. <br />Second Slot: Caprice Meal (Hi) (Airy Egg) gives +15 Raw in random intervals during its duration, which lasts for 10 seconds each. Black Belt (Hi) (Droolshroom) reduces the stamina consumption of Foresight Slash. Paired with Constitution 3, this helps maintain Maximum Might.
 
-- **First slot:** Meat grants +2 Raw.
-- **Second slot:** Caprice Meal (Hi), from Airy Egg, gives +15 Raw at random intervals for 10 seconds. Black Belt (Hi), from Droolshroom, reduces the stamina cost of Foresight Slash; together with Constitution 3, this helps maintain Maximum Might. Tumbler Meal, from Mud and Turbid Shrimp, grants additional dodge iframes. Moxie Meal, from Specialty/Slid Garlic, can prevent one cart.
-- **Third slot:** Depends on the set and location.
+Alternatively, Tumbler Meal (Mud and Turbid Shrimp) grant additional iframes on dodges. <br />Lastly, Moxie Meal (Specialty/Slid Garlic) can prevent one cart.
 
-There is no single meal that makes an enormous impact. Whatever is available, a meal cooked by villagers, or even plain Meat is good enough.
+Third Slot depends on Set and Location.
 
-#### Palico
+Ultimately, there is no stand-out absolute banger meal that will make a ginormous impact, so eating whatever is available or cooked by villagers or even just Meat is good enough.
 
-Use a Lala Barina weapon and cripple monsters lmao.
+Cat:<br /> Just use Lala Barina weapon and cripple monsters lmao
 
-Palico Side Quests unlock extra abilities:
+Cat unlocks extra abilities by doing its Side Quests, namely:
 
-- Revive on cart with half health once per quest
-- Spawn Vigorwasps
+- Revive on cart with half health (once/quest)
+
+- Spawn Vigor Wasps
+
 - Steal materials
 
-Palicos max out at level 30.
+Cats max out at level 30.
 
 ## 3. Meta Build Guide
 
-### 3.1 Weapon Recommendations
+#### 3.1 Weapon Recommendations
 
-Just go Gog; craftables suck lmao.
+just go gog, craftables suck lmao
 
-| Element/Status | Best | Craftable alternative |
-|---|---|---|
-| Fire | Headman’s Hamus | Wyvern Blade “Lily” |
-| Water | Headman’s Hamus | Tamonowo |
-| Thunder | Headman’s Hamus | Heaven’s Thunder |
-| Ice | Headman’s Hamus | None |
-| Dragon | Headman’s Hamus | Blazing Rafel |
-| Paralysis | Headman’s Hamus | Lala Ornithocton |
-| Blast | Headman’s Hamus | None |
+<table>
+<tr><th>Element</th><th>Weapons</th></tr>
+<tr><td>Fire</td><td>Best: Headman’s Hamus<br />Craftable: Wyvern Blade “Lily”</td></tr>
+<tr><td>Water</td><td>Best: Headman’s Hamus<br />Craftable: Tamonowo</td></tr>
+<tr><td>Thunder</td><td>Best: Headman’s Hamus<br />Craftable: Heaven’s Thunder</td></tr>
+<tr><td>Ice</td><td>Best: Headman’s Hamus<br />Craftable: None</td></tr>
+<tr><td>Dragon</td><td>Headman’s Hamus<br />Craftable: Blazing Rafel</td></tr>
+<tr><td>Paralysis</td><td>Best: Headman’s Hamus<br />Craftable:  Lala Ornithocton</td></tr>
+<tr><td>Blast</td><td>Best: Headman’s Hamus<br />Craftable: None</td></tr>
+</table>
 
-*Fig. 3.1A — Weapon recommendations*
+Fig. 3.1A - Weapon Recommendations
 
-### 3.2 Infusions, Reinforcements, and Skills
+#### 3.2 Infusions, Reinforcements, and Skills
 
-#### 3.2.1 Raw
+##### 3.2.1 Raw
 
-![Raw Long Sword infusions and reinforcements](/wilds/longsword/images/longsword-raw-infusions.png)
+![3.2.1 Raw](/wilds/longsword/images/ls-7f8ff41ee02e.png)
 
-*Fig. 3.2A — Raw infusions and reinforcements*
+Fig 3.2A - Raw Infusions and Reinforcements
 
-The pictured roll is optimal, but one Affinity reinforcement is fine—the damage difference is small. Do not use more than one Affinity reinforcement. Although the image shows Paralysis, matching Element to the monster is optimal, which means making one Long Sword for each element.
+While the above roll is optimal, it’s worth noting that having 1 affinity is fine - the damage difference is fairly small. However, you do not want more than 1 affinity reinforcement. While the above roll shows Paralysis, it is <strong>optimal to match Element </strong>for the monster - this means making one Longsword for each element.
 
-Gore + Lord’s Soul is no longer needed; roll for Gore.
+<strong>Gore + Lord’s Soul is no longer needed - just roll for Gore. </strong>
 
-#### 3.2.2 Full Element
+##### 3.2.2 Full Element
 
-![Full Element Long Sword infusions and reinforcements](/wilds/longsword/images/longsword-full-element-infusions.png)
+![3.2.2 Full Element](/wilds/longsword/images/ls-d714bff899ef.png)
 
-*Fig. 3.2B — Full Element infusions and reinforcements*
+Fig 3.2C - Full Element Infusions and Reinforcements
 
-Full Element is only used for Odogaron, Gravios, and Gogmazios. Anti-Gog requires rolling for the Gog set bonus rather than Gore. The Group Skill does not matter.
+Note that full element is only used for Odo, Grav, and Gog.  However, Anti-Gog requires rolling for Gog set bonus, not Gore.  The Group Skill does not matter.
 
-### 3.3 Raw, but Actually Element-Flavored
+#### 3.3 Raw but it’s actually Element flavored
 
-Because Element comes at no cost on Artian/Gog weapons, Raw-focused sets should still match the monster’s Element weakness.
+Because Element comes at no cost on Artian/Gog, it is optimal to go for raw sets while matching element.
 
-#### 3.3.1 Gore/Guts
+##### 3.3.1 Gore/Guts
 
-![Gore and Guts Long Sword set](/wilds/longsword/images/longsword-gore-guts.png)
+![3.3.1 Gore/Guts](/wilds/longsword/images/ls-87c554472b8d.png)
 
-This only requires rolling for Gore. A Raw/Status Long Sword can be used instead, but matching Element is stronger in every matchup. Against Arch-Tempered Arkveld, use Dragon Element and slot Dragon Resistance 3. The Blangonga Waist can be swapped for Lagiacrus β and the Weakness Exploit charm for Agitator to gain an extra level-1 slot, but doing so loses the Dragon Resistance needed for AT Arkveld.
+Only requires rolling for Gore. A raw/status LS can be used instead, but keep in mind that element will be stronger on all matchups. For AT Arkveld specifically, go Dragon Element and slot Dragon Resistance 3. Blango Waist can also be swapped out for Lagi B, and Wex Charm for Agi to gain an extra lvl 1 slot. However, you lose the dragon resistance necessary for AT Arkveld.
 
-#### 3.3.2 Anti-Seregios
+##### 3.3.2 Anti-Seregios
 
-![Anti-Seregios Long Sword set](/wilds/longsword/images/longsword-anti-seregios.png)
+![3.3.2 Anti-Seregios](/wilds/longsword/images/ls-a4ac4bf3b73b.png)
 
-Bleed Resistance 2 against Steve allows nearly 100% Resentment uptime.
+Bleed Res 2 against Steve allows for nearly 100% Resentment uptime.
 
-#### 3.3.3 Anti-Guardian
+##### 3.3.3 Anti-Guardian
 
-![Anti-Guardian Long Sword set](/wilds/longsword/images/longsword-anti-guardian.png)
+![3.3.3 Anti-Guardian](/wilds/longsword/images/ls-2ec97e2635be.png)
 
-Guardians do not remain enraged for long, so Weakness Exploit is used instead of Agitator.
+Guardians don't stay enraged for long, so Wex is used over Agi.
 
-#### 3.3.4 Zoh Shia Long Sword
+##### 3.3.4 Zoh Shia LS
 
-![Zoh Shia Long Sword set](/wilds/longsword/images/longsword-zoh-shia.png)
+![3.3.4 Zoh Shia LS](/wilds/longsword/images/ls-6133abcb0055.png)
 
-This is the best general-use craftable Long Sword. Use it to farm your first Gogmazios Long Sword.
+The best general use craftable LS. You can use this to farm for your first Gogmazios Longsword.
 
-### 3.4 Full Element
+#### 3.4 FULL ELEMENT
 
-#### 3.4.1 Odogaron
+##### 3.4.1 Odogaron
 
-![Anti-Odogaron Long Sword set](/wilds/longsword/images/longsword-odogaron.png)
+![3.4.1 Odogaron](/wilds/longsword/images/ls-833796b4529f.png)
 
-Odogaron is extremely weak to Water, so Element Attack and Critical Element outperform a Raw-focused setup. Weakness Exploit replaces Agitator because Odogaron is a Guardian, and Dragon Resistance 3 prevents Dragonblight.
+Anti-Odogaron set. Odo is super weak to water, so investing in Element Attack/Critical Element will be more damage. Wex is used over Agi since Odo is a Guardian, and Dragon Res 3 is used to prevent Dragonblight.
 
-#### 3.4.2 Gravios
+##### 3.4.2 Gravios
 
-![Anti-Gravios Long Sword set](/wilds/longsword/images/longsword-gravios.png)
+![3.4.2 Gravios](/wilds/longsword/images/ls-4acdfc323458.png)
 
-Gravios is also extremely weak to Water, but Agitator can be used.
+Gravios is super weak to water as well, but Agi can be used.
 
-#### 3.4.3 Gogmazios
+##### 3.4.3 Gogmazios
 
-![Anti-Gogmazios Long Sword set](/wilds/longsword/images/longsword-gogmazios.png)
+![3.4.3 Gogmazios](/wilds/longsword/images/ls-7a96c2db6b57.png)
 
-Gogmazios is an unusual case because its hitzones change through the hunt. At the start, use a standard Attack Focus Fire Long Sword with Mind’s Eye in place of Critical Element. Switch to Dragon once it enters its Liquid/Gaseous state, and aim for the wingarms.
+Gog is an interesting case where his hitzones shift throughout the hunt. At the start, you’ll want to use a standard (Attack Focus) Fire LS with Mind’s Eye (instead of Crit Ele) equipped, then switch to Dragon once he’s in a Liquid/Gaseous state. Aim for the wingarms with Dragon.
 
 ## 4. Meta Matchups
 
-The main target hitzone is the head unless noted otherwise.
+The main target hitzone will be the head unless noted otherwise.
 
-![Long Sword meta matchup table](/wilds/longsword/images/longsword-matchups.png)
+![4. Meta Matchups](/wilds/longsword/images/ls-194b88cf3ef8.png)
 
-*Fig. 4.0A — Meta matchup table*
+Fig. 4.0A - Meta matchup table
 
 ## 5. Meme Builds
 
-### 5.1 Critical Draw
+##### 5.1 CRIT DRAW
 
-![Critical Draw Long Sword set](/wilds/longsword/images/longsword-critical-draw.png)
+![5.1 CRIT DRAW](/wilds/longsword/images/ls-ec6840503b92.png)
 
-As the name suggests, this build uses Critical Draw 3 to reach 100% Affinity, allowing Raw to be stacked for maximum damage. Iai Spirit Slash is stronger than with normal sets, but the build loses damage during topples and longer openings because it relies on Iai Slash for crit. See the [playstyle showcase](https://youtu.be/Ghh80A4IOlc?si=ZKkPTpfYeyPzDNdu).
+As the name suggests, this build uses Crititcal Draw lvl3 in order to reach 100% affinity. As such, we can stack raw in order to maximize damage. However, while ISS will be stronger than normal sets with this build, you lose damage on topples/longer openings due to having to rely on Iai Slash for crit. Showcase of this playstyle [here.](https://youtu.be/Ghh80A4IOlc?si=ZKkPTpfYeyPzDNdu)
 
 ## 6. Update Changes
 
-### Title Update 1
+TU1 added Zoh Shia and Mizutsune.
 
-- Added Zoh Shia and Mizutsune.
-- Zoh Long Sword became the best craftable and competitive with Status Artian.
-- Zoh Helm and Chest became efficient Agitator pieces.
-- Mizutsune Long Sword became the best craftable Water option, though it still loses to Artian.
+- Zoh LS is the new best craftable, and is also competitive with Status Artian.
 
-### Arch-Tempered Rey Dau
+- Zoh Helm and Chest are efficient Agi pieces so they are used.
 
-- Added new armor.
-- The three-piece set bonus, Lord’s Soul, grants a 5% Raw bonus and Guts. The Raw bonus is lost after Guts activates.
-- Its Latent Power is less consistent than two-piece Gore Affinity, but Lord’s Soul can make up the difference.
+- Mizutsune LS is now the best water craftable. Still loses to Artian.
 
-### Title Update 2
+AT Rey update added new armor.
 
-- Added Lagiacrus and Seregios. Their Long Swords are nothing special; Artian and Zoh remain best.
-- Lagiacrus has useful armor pieces, while Seregios armor is not useful.
-- Added the Adrenaline Rush 3 charm for slightly more damage.
-- Buffed Spirit Release Slash and slightly nerfed Crimson I.
+- 3P AT rey set bonus gives Lord’s Soul which is 5% raw bonus and Guts (prevents one cart), making it a strong option. However, the raw bonus is lost after Guts is activated.
 
-### Arch-Tempered Uth Duna
+- While the Latent Power that comes with AT Rey armor is less consistent affinity compared to 2P Gore, the raw bonus from Lord’s Soul can make up for it.
 
-Added new armor; only the legs are useful for Long Sword.
+TU2 added Lagiacrus and Seregios.
 
-### 9★ update
+- Both Longswords are nothing special, Artian and Zoh are still best.
 
-Added new random charms. Good luck!!!
+- Lagiacrus has some good armor pieces, but Seregios armor isn’t useful.
 
-### Final Fantasy XIV collaboration
+- Also added Adrenaline Rush 3 charm which allows for slightly more damage.
 
-- Added new armor sets and weapons.
-- The Bale Armor two-piece bonus does not benefit Long Sword.
-- Savage Omega Armor’s two- and four-piece bonuses provide either 20/40% Affinity or 10/20 Raw under a very specific condition. Its maximum 50% uptime is not guaranteed, making it poor overall but decent in multiplayer.
+- Spirit Release Slash, among other things, received a buff, while Crimson I received a slight nerf.
 
-### Gogmapocalypse update
+AT Uth update added new armor.
 
-- Added Gogmazios Armor, Artian upgrades, and armor transcending.
-- Gogmazios has some decent pieces, but its set bonus is only useful for Full Element.
-- Gogma Artian weapons completely invalidate craftable options.
+- Only the legs are useful for LS.
 
-### Arch-Tempered Jin Dahaad
+9&#42; update added new rng charms. (yay)
 
-Added new armor. It has Foray (it sux).
+- good luck!!!
 
-### Arch-Tempered Arkveld
+FFXIV Collab update added new Armor Sets and weapons.
 
-- Added new armor.
-- Weakness Exploit 3 charm provides minor improvements.
-- Sororal Earrings are a sidegrade to Gore Helm.
-- AT Arkveld armor has some useful pieces, especially the Weakness Exploit 3 helm.
+- The new Bale Armor 2p bonus does not benefit the weapon.
+
+- Savage Omega Armor 2p/4p set bonus provides either 20/40% affinity <strong>or</strong> 10/20 raw with a very specific condition to activate and the uptime (highest 50%) is not guaranteed therefore bad, but it’s decent in MP.
+
+GOGMAPOCALYPSE update added Gogmazios Armor, Artian Upgrades and Armor transcending.
+
+- Gog has some decent pieces, but the set bonus is only useful for full element.
+
+- Gogma artian weapons have completely invalidated the viability of craftable options.
+
+AT Jin update added new armor.
+
+- lmao this armor has FORAY (it sux)
+
+AT Arkveld update added new armor.
+
+- Wex 3 charm for minor improvements
+
+- Sororal Earrings as a sidegrade to Gore Helm
+
+- AT Ark armor has some decent pieces, especially helm with Wex 3
 
 ## 7. FAQs
 
-**Why no Focus or Power Prolonger?**
-Long Sword has enough tools—Spirit Charge, Foresight Slash, Iai Spirit Slash, and Focus Strike—to reach and maintain Red Spirit without them.
+Q: Why no Focus or Power Prolonger?
 
-**Why is Quick Sheathe 3 so important?**
-The best way to gain Spirit Gauge is Special Sheathe → Iai Spirit Slash. Quick Sheathe accelerates the Special Sheathe animation.
+A: LS has enough tools (Spirit Charge, FSS, ISS, Focus Strike) to reach and maintain Red Spirit without  them.
 
-**How does Flayer work?**
-It makes wounds appear faster. It also builds like a status and then deals damage as a small explosion. It does not work with most relevant Long Sword attacks, so it was not worthwhile; TU4 gave it major buffs, so it is good now.
+Q: Why is Quick Sheathe 3 so important?
 
-**How does Whiteflame Torrent work?**
-It has a small chance to deal 50 flat damage on certain attacks with a three-second cooldown, usually proccing every seven to eight seconds.
+A: The best way to gain Spirit Gauge is through Special Sheathe -&gt; ISS. Quick Sheathe speeds up the sheathing animation for Special Sheathe, making it very good for LS.
 
-**Why do the builds have no mantles?**
-Mantles do not reset on Quest Start or Quest End. Use whichever you prefer.
+Q: How does Flayer work?
 
-**Why not Partbreaker when it says it increases Focus Strike damage?**
-It does not currently increase Focus Strike damage. It does increase the damage dealt when wounds break by the amount in the skill description.
+A: It makes wounds appear faster. Also builds up like a status, then does damage as a small explosion. <del>Does not work for most relevant LS attacks, so not worth using. </del> Received big buffs in TU4, so it’s good now.
 
-**Why do the sets overcap Affinity? Frenzy gives 15% and Antivirus 3 says it gives 15%.**
-Frenzy gives 15% when cured. Antivirus only gives 10%; the English description is incorrect.
+Q: How does Whiteflame Torrent work?
 
-**How much does Power Charm add?**
-Power Charm grants +6 Raw.
+A: Has a small chance to deal 50 flat damage on certain attacks, but has a 3s cooldown. Will proc every &#126;7-8s or so.
 
-**How long do Might Seed, Demon Powder, and Demondrug last?**
-Seed and Powder each last three minutes. Demondrug lasts 30 minutes. The timer does not tick down in Base Camp.
+Q: Why do the builds have no mantles?
 
-**How does Self Improvement work?**
-Every five minutes, you gain +5 Raw, up to a cap of +30 Raw after 30 minutes.
+A: Because they don’t reset on Quest Start/End. You’re free to use whichever you like.
 
-**Why do the sets have Constitution?**
-Foresight Slash consumes stamina, while Maximum Might requires it. Constitution helps preserve Maximum Might uptime while using Foresight Slash.
+Q: Why not Partbreaker, it says it increases Focus Strike damage?
 
-**Why no random charms?**
-The odds of rolling charms that noticeably improve over craftable charms are extremely low. If you have a strong random charm, make your own build or ask for help adapting one.
+A: It does currently not increase Focus Strike damage. It does, however, increase damage wounds deal when they are broken, by the specified amount in the skills description.
 
-**Should I play Long Sword?**
-Why are you here?
+Q: Why do the sets overcap affinity? Frenzy gives 15% and Antivirus 3 gives 15%!
+
+A: Frenzy gives 15% when cured. Antivirus only gives 10%. The english description is wrong.
+
+Q: How much does Power Charm add?
+
+A: Power Charm grants +6 Raw.
+
+Q: How long do Might Seed, Demon Powder, and Demondrug last?
+
+A: Seed and Powder last 3 minutes each, drug lasts 30 minutes. The timer does not tick down in Base Camp.
+
+Q: How does Self Improvement work?
+
+A: Every 5 minutes, you gain +5 Raw, until the cap at 30 Raw after 30 Minutes.
+
+Q: Why do the sets have Constitution?
+
+A: Foresight Slash uses stamina, and Maximum Might requires stamina to function. Constitution helps  Maximum Might uptime with FSS.
+
+Q: Why no RNG Charms?
+
+A: The odds of charms that make noticeable improvements over craftable charms are extremely low. If you have good RNG charms, feel free to make your own build or ask.
+
+Q: Should I play Longsword?
+
+A: Why are you here?
 
 ## 8. Resources
 
-- [Wilds Armor Set Search](https://mhwilds.wiki-db.com/sim/?hl=en)
+- [Wilds](https://mhwilds.wiki-db.com/sim/?hl=en)[Ass](https://mhwilds.wiki-db.com/sim/?hl=en)
+
 - [Collection of datamines](https://docs.google.com/document/d/e/2PACX-1vRse5ibKqZTknKomOKtJhAPlX1sRT-UsrMY-OlUwXvzcbq3vIWe1lGOOpZXOw7lTrLNVar6h-jPUr16/pub)
-- [Wilds Builder](https://www.mhwildshub.com/builder)
+
+- [Wilds](https://www.mhwildshub.com/builder)[Builder](https://www.mhwildshub.com/builder)
+
 - [Kiranico Wilds Database](https://mhwilds.kiranico.com/)
+
 - [Math Hunter](https://www.mathhunter.ca/index.html)
 
 ## 9. Acknowledgements
 
-Thanks to:
+I’d like to thank:
 
 - Sasch, Kat, and Upgreid for heading the Wiggler Project
-- Zero for helping format the guide
-- Pilgrim for creating Math Hunter
-- jerrynt for turning the matchup table into a chart
-- suzi, Ithmari, FJC, and the rest of `#long_sword` for the discussions, suggestions, and feedback
-- The rest of the Wiggler Team
 
-## 10. Final Words
+- Zero, who helped format this guide
 
-![Zero](/wilds/longsword/images/longsword-zero.png)
+- Pilgrim, who created the very helpful math hunter site
 
-Zero.
+- jerrynt, who turned the matchup table into an actual chart
+
+- suzi, Ithmari, FJC, and the rest of #long&#95;sword chat for all the helpful discussions, suggestions, and feedback
+
+- the rest of the Wiggler Team
+
+## 10. Final words
+
+![10. Final words](/wilds/longsword/images/ls-21af6c50e14d.png)
+
+- Zero

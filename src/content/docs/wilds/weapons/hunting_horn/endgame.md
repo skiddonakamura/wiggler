@@ -145,6 +145,8 @@ Fig. 3A - Weapon Requirements
 
 #### 3.1.1 About Artians
 
+> Upgreid’s December 16, 2025 pin prioritizes elemental horns. Either Ebony Odogaron’s Power or Lord’s Soul is enough to start. The AT Arkveld guide below makes the pin’s final reinforcement target optional and gives a separate raw/status route.
+
 Since there are so many Artian weapons to upgrade, setting everything up can be time consuming and difficult if you don’t route your upgrades efficiently. Generally speaking, you should finish each step on all of your horns before proceeding to the next.
 
 First things first: **No, you can’t change the songs.** If you're focused on the meta you wouldn’t want to anyway; the Elemental Melody used by Artians is the highest DPS song combo of any songlist in the game. It’s perfectly built for slamming out massive amounts of damage at a constant, reliable pace.
