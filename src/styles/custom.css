@@ -165,6 +165,15 @@ img {
 
 
 
+/* Imported demonstrations have intrinsic dimensions for stable layout. */
+.sl-markdown-content .guide-video {
+	display: block;
+	max-inline-size: 100%;
+	block-size: auto;
+	margin-inline: auto;
+	background: #151715;
+}
+
 /* Keep standalone data tables compact and centered. */
 table {
 	width: fit-content;
@@ -234,13 +243,4 @@ table {
 	font-style: italic;
 	line-height: 1.45;
 	text-align: center;
-}
-
-/* Imported demonstrations have intrinsic dimensions for stable layout. */
-.sl-markdown-content .guide-video {
-	display: block;
-	max-inline-size: 100%;
-	block-size: auto;
-	margin-inline: auto;
-	background: #151715;
 }

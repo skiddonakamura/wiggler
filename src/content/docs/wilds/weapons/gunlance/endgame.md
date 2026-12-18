@@ -3,10 +3,10 @@ title: "Gunlance — Endgame Builds"
 description: "Gunlance — Endgame Builds for Monster Hunter Wilds"
 publication:
   status: available
-  sourceUrl: "https://docs.google.com/document/d/1vAn8fTDPXB4OZg6GEKXOuDjB22NCiCMhx70OMauzX70/edit"
+  sourceUrl: "https://docs.google.com/document/d/1vAn8fTDPXB4OZg6GEKXOuDjB22NCiCMhx70OMauzX70/edit?tab=t.2nwzosd6gweo"
   version: "1.2.3"
 ---
-> [Source](https://docs.google.com/document/d/1vAn8fTDPXB4OZg6GEKXOuDjB22NCiCMhx70OMauzX70/edit) · Lemon, NotDio and tokendoor
+> [Source](https://docs.google.com/document/d/1vAn8fTDPXB4OZg6GEKXOuDjB22NCiCMhx70OMauzX70/edit?tab=t.2nwzosd6gweo) · Lemon, NotDio and tokendoor
 
 Part 3: Endgame Build Guide <strong>(TU4)</strong>
 

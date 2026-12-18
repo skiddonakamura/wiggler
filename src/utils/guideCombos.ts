@@ -33,6 +33,14 @@ const chargedChop = hold(dual, 'hold');
 const reaper = context(dual, '', ' (Spinning Reaper)');
 const timed = context(primary, '', ' (timed)');
 
+const guardSlash = compact(special, secondary);
+const threeChops = chain(primary, primary, primary);
+const rushStart = context(chain(primary, primary), 'Backhop > ');
+const rushMiddle = chain(rushStart, primary);
+const rushEnd = chain(rushMiddle, primary);
+const chargedSlash = hold(secondary, 'hold');
+const guardCounter = chain(guardSlash, primary);
+
 export const guideCombos = {
 	both, triple, focusStrike, triplePrimary,
 	holdPrimary: hold(primary),
@@ -96,7 +104,38 @@ export const guideCombos = {
 	shieldReaper: chain(bash, dual),
 	directionalReaper: context(dual, 'D+'),
 	slidingSwipe: compact(special, primary),
-	guardSlash: compact(special, secondary),
+	guardSlash,
+	// BK's MV and rotation tables. Keep the route separate from the
+	// timing and damage observations in each spreadsheet row.
+	threeChops, bash, chargedChop, rushStart,
+	attackOptions: either(primary, secondary, shield),
+	doubleShield: chain(shield, shield),
+	chopsToLateral: chain(primary, primary, secondary),
+	lateralRoundslash: chain(secondary, dual),
+	chopRising: chain(chop, triple),
+	chopGuardCounter: chain(chop, guardCounter),
+	perfectGuardCounter: chain(special, primary),
+	lateralChops: chain(lateral, chop),
+	chargedBash: chain(chargedSlash, secondary),
+	chargedPlunge: chain(chargedSlash, dual),
+	quickCharge: chain(primary, chargedChop),
+	lateralQuickCharge: chain(secondary, chargedChop),
+	rushBash: chain(rushEnd, secondary),
+	rushPlunge: chain(rushEnd, dual),
+	rushRoundslash: chain(rushMiddle, dual),
+	rushRoundslashCharge: chain(rushMiddle, dual, chargedChop),
+	rushCharge: chain(rushMiddle, chargedChop),
+	vitalBash: chain(focusStrike, secondary),
+	vitalSlash: chain(focusStrike, primary),
+	vitalDual: chain(focusStrike, dual),
+	vitalDualCharge: chain(focusStrike, dual, chargedChop),
+	vitalCharge: chain(focusStrike, chargedChop),
+	lateralChargeGuardCounter: chain(lateral, dual, chargedChop, guardCounter),
+	chopChargeChop: chain(chop, chargedChop, primary),
+	lateralChargeChop: chain(lateral, chargedChop, primary),
+	shieldChargeChop: chain(bash, chargedChop, primary),
+	chopReaperChargeChop: chain(chop, dual, chargedChop, primary),
+	lateralReaperChargeChop: chain(lateral, dual, chargedChop, primary),
 	chopCharge: chain(chop, chargedChop),
 	lateralCharge: chain(lateral, chargedChop),
 	shieldCharge: chain(bash, chargedChop),

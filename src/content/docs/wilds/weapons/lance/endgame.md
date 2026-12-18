@@ -355,13 +355,7 @@ A modified 4 pc AT Arkveld comfortable set to use vs Omega and Gogmazios, due to
 
 ## Archive · Syltphademus, version 2.0
 
-[Earlier endgame guide](https://docs.google.com/document/d/1W3PiIVwlEX5yem-vlIAb8GBkGon-m2Gi81Ka9foKADQ/edit). These sets predate the AT Arkveld recommendations above.
-
-Monster Hunter Wilds Lance Endgame Builds
-
-Version 2.0
-
-By Syltphademus
+[Earlier endgame guide](https://docs.google.com/document/d/1W3PiIVwlEX5yem-vlIAb8GBkGon-m2Gi81Ka9foKADQ/edit?tab=t.0). These sets predate the AT Arkveld recommendations above.
 
 ![Lance](/wilds/lance/images/sy-4c8cb4c7ac57.png)
 

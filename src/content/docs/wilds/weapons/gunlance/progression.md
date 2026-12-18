@@ -3,10 +3,10 @@ title: "Gunlance — Progression"
 description: "Gunlance — Progression for Monster Hunter Wilds"
 publication:
   status: available
-  sourceUrl: "https://docs.google.com/document/d/1vAn8fTDPXB4OZg6GEKXOuDjB22NCiCMhx70OMauzX70/edit"
+  sourceUrl: "https://docs.google.com/document/d/1vAn8fTDPXB4OZg6GEKXOuDjB22NCiCMhx70OMauzX70/edit?tab=t.c2wofi2xqu7o"
   version: "1.0"
 ---
-> [Source](https://docs.google.com/document/d/1vAn8fTDPXB4OZg6GEKXOuDjB22NCiCMhx70OMauzX70/edit) · Lemon, NotDio and tokendoor · TU4
+> [Source](https://docs.google.com/document/d/1vAn8fTDPXB4OZg6GEKXOuDjB22NCiCMhx70OMauzX70/edit?tab=t.c2wofi2xqu7o) · Lemon, NotDio and tokendoor · TU4
 
 Part 2: Progression Guide
 

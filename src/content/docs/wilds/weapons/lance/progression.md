@@ -359,21 +359,11 @@ The ultimate challenge awaits in the form of Arch Tempered Apex monsters, whose 
 
 ## Archive · Syltphademus, version 2.0
 
-[Earlier progression guide](https://docs.google.com/document/d/1gctIy9sf70wayozuAeoGvuDzMD8dyLJPIwQrJajeVxM/edit). These sets predate the AT Arkveld recommendations above.
+[Earlier progression guide](https://docs.google.com/document/d/1gctIy9sf70wayozuAeoGvuDzMD8dyLJPIwQrJajeVxM/edit?tab=t.0). These sets predate the AT Arkveld recommendations above.
 
-Monster Hunter Wilds Lance Progression Builds
+Syltphademus created these sets to fill a gap in progression advice and shared them by request. See the [author’s preface and feedback details](/wilds/weapons/lance/endgame/#archive--syltphademus-version-20).
 
-Version 2.0
-
-By Syltphademus
-
-Preface from the Author
-
-Hello. My name is Syltphademus. I have no particular accomplishments to my name other than a massive amount of free time and a crippling need to do math calculations in Google Sheets. Given the lack of any real progression guides so far, I chose to make this for myself and then share it when enough people asked for it.
-
-Many of you may have seen the old guide. It was kind of a mess. This is my attempt to rectify that. If you have any feedback, please reach out to me on Discord or through the Monster Hunter Gathering Hall’s Lance channel. I’m generally available to answer any questions as well.
-
-And if it wasn’t obvious, <strong>SPOILERS AHEAD</strong>
+<strong>SPOILERS AHEAD</strong>
 
 ### 1. Build Guide Assumptions
 
@@ -499,28 +489,10 @@ To be added as questions arise
 
 ### 4. Resources
 
-- [Maxroll.gg Build Planner](https://maxroll.gg/monster-hunter-wilds/planner)
-
 - [Sasch’s Swaxe guide as a template](https://docs.google.com/document/d/1Hd_wznWk-MA926rktQaKLK-ALKAjFU7I8ROvycoCaBI/edit?tab=t.0#heading=h.s317xx183azf)
 
-- [Kiranico](https://mhwilds.kiranico.com)
-
-- [Dot&#95;Execute’s calculator](https://docs.google.com/spreadsheets/d/1rLmn3sO7HrdtiSiK60FC2mneoQCJ8roP2nNSNNmvjE0/edit?gid=614892569#gid=614892569)
-
-- [Monster Hunter Gathering Hall Discord](https://discord.com/invite/monsterhunter)
+The [shared Lance resources](/wilds/weapons/lance/endgame/#8-resources) include Maxroll, Kiranico, Dot_Execute’s calculator and the Gathering Hall.
 
 ### 5. Acknowledgements
 
-- Dot&#95;execute for the calculator, testing, advice, and all around good person
-
-- Upgreid, Sasch, and Kat for building the backend of the calculator that became the Lance Calculator
-
-- Upgreid for the Wiggler Standard template that served as the basis for this guide
-
-- The Wiggler Discord for providing feedback and advice on various aspects of the guide
-
-- Labbed for the original google doc that ended up becoming this
-
-- Sasch for providing resources for guide building and templating
-
-- Everyone who has contributed in the Lance channel (this could be you!)
+See the [shared credits](/wilds/weapons/lance/endgame/#9-acknowledgements) for the calculator team, guide template, original document and community feedback. Syltphademus also thanks everyone who contributed in the Lance channel.

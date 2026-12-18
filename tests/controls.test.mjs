@@ -330,3 +330,65 @@ test('all 801 guide displays resolve across four schemes including nested button
 		}
 	}
 });
+
+const weaponPage = (path) =>
+	readFileSync(new URL('../src/content/docs/wilds/weapons/' + path, import.meta.url), 'utf8');
+
+// Capcom 4/3 (SnS), 4/5 (Hammer), 4/6 (Horn) and Steam 3/3.
+// The manual covers the underlying actions. BK supplies the experimental routes.
+test('reference tables and Hammer endgame follow all four layouts', () => {
+	const bindings = {
+		attack_primary: ['X', 'Triangle', 'Y', 'Left Click'],
+		attack_secondary: ['A', 'Circle', 'B', 'Right Click'],
+		special_attack: ['ZR', 'R2', 'RT', 'R'],
+		move: ['Left Stick', 'Left Stick', 'Left Stick', 'WASD'],
+		focus_mode: ['ZL', 'L2', 'LT', 'Alt'],
+		focus_strike: ['R', 'R1', 'RB', 'Shift'],
+	};
+	const actions = (text) => [...text.matchAll(/<ControlDisplay action="(\w+)" \/>/g)].map(m => m[1]);
+	for (const [path, count] of [
+		['hammer/endgame.mdx', 3], ['hunting_horn/data.mdx', 5], ['sword_and_shield/data.mdx', 343],
+	]) {
+		const source = expandCombos(weaponPage(path));
+		assert.equal(source.match(/<ControlSchemeSwitcher \/>/g)?.length, 1);
+		assert.doesNotMatch(source, /<ControlCombo|<ControlDisplay [^>]*scheme=|\b(?:RT|R[12]|ZR|X\+A)\b/);
+		assert.equal(actions(source).length, count, path);
+		for (const action of actions(source)) {
+			assert.deepEqual(controlSchemes.map(scheme =>
+				resolveControlDisplay({ game: 'wilds', action }, scheme).value), bindings[action], action);
+		}
+	}
+	const primary = 'attack_primary';
+	const secondary = 'attack_secondary';
+	assert.deepEqual(actions(expandCombos(weaponPage('hunting_horn/data.mdx'))),
+		[primary, secondary, primary, secondary, 'special_attack']);
+	const hammer = expandCombos(weaponPage('hammer/endgame.mdx'));
+	assert.deepEqual(actions(hammer.split('Overhead Smash combo')[1]), [primary, primary, primary]);
+	const rows = expandCombos(weaponPage('sword_and_shield/data.mdx')).split('\n');
+	const row = label => actions(rows.find(line => line.startsWith('| ' + label + ' |')));
+	assert.deepEqual(row('Sliding Swipe 1'), ['special_attack', primary]);
+	assert.deepEqual(row('Spinning Reaper'), [primary, secondary, primary, secondary, secondary]);
+	assert.deepEqual(row('Hard Bash'), [secondary, secondary, secondary]);
+	assert.deepEqual(row('Charged Chop 1st Hit'), [primary, secondary]);
+	assert.deepEqual(row('46'), ['focus_mode', 'focus_strike', secondary]);
+	assert.deepEqual(row('58'), [primary, primary, primary, primary, 'special_attack', primary, secondary]);
+});
+
+test('bowgun captions identify source WIP and post-fire correction is visible', () => {
+	for (const [weapon, count] of [['light_bowgun', 11], ['heavy_bowgun', 5]]) {
+		const text = readGuide(weapon);
+		assert.doesNotMatch(text, /image needed/i);
+		assert.equal(text.match(/Figure 5\..*illustration pending in the authors’ v1\.4\.5 guide/g)?.length, count);
+	}
+	const light = readGuide('light_bowgun').replace(/\{\/\*[\s\S]*?\*\/\}/g, '');
+	assert.match(light, /Burst Step correction.*manual\.capcom\.com\/mhwilds\/en\/ps5\/page\/4\/12\/.*movement plus evade/);
+});
+
+test('versioned data separates unavailable entries and recorded zeroes', () => {
+	const history = weaponPage('hunting_horn/data.mdx').split('## Motion value history')[1];
+	assert.ok(history.includes('| Perform | 29 | 29 | 0 | 29 | — | — | — | — | — |'));
+	assert.ok(history.includes('| Sonic Waves | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |'));
+	assert.ok(history.includes('| Echo Wave (Poison) | 45 | 45 | 0 | 45 | 45 | 0 | 45 | 45 | 0 |'));
+	assert.doesNotMatch(history, /^\| Echjo/m);
+	assert.match(weaponPage('greatsword/data.md'), /main tab’s game version is unknown/);
+});

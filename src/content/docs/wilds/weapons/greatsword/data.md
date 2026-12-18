@@ -7,7 +7,7 @@ publication:
 ---
 > [Source](https://docs.google.com/spreadsheets/d/1XnD1sU60ifQRUNd8OBMxidZ4Zlk0vNhRtxqMgn6ONME/edit#gid=0) · Datamined by dtlnor and compiled by cryptidtracker
 
-The main tab and the 1.041 archive differ. For example, Overhead Slash has 97 raw MV on the main tab and 81 in 1.041. Match the table to your version. The guide version is separate from the game patch.
+The main tab and the 1.041 archive differ. For example, Overhead Slash has 97 raw MV on the main tab and 81 in 1.041. **The main tab’s game version is unknown.** Use the numbered patch tabs for version-specific comparisons. The guide version is separate from the game patch.
 
 ## Great Sword · main tab
 

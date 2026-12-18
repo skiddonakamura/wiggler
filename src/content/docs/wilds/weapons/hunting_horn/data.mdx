@@ -5,16 +5,22 @@ publication:
   status: available
   version: "1.7.0"
 ---
+import ControlSchemeSwitcher from '@components/ControlSchemeSwitcher.astro';
+import ControlDisplay from '@components/ControlDisplay.astro';
+import ControlCombo from '@components/ControlCombo.astro';
+
 This page collects the quick-reference material used throughout the [Hunting Horn guide](/wilds/weapons/hunting_horn/guide/). The full guide is updated for AT Arkveld, version 1.7.0.
 
 ## Note Inputs
 
-| Input | PlayStation | Xbox | Keyboard and mouse |
-| --- | --- | --- | --- |
-| Note 1 | Triangle | Y | Left click |
-| Note 2 | Circle | B | Right click |
-| Note 3 | Triangle + Circle | Y + B | Both attack buttons |
-| Perform | R2 | RT | R |
+<ControlSchemeSwitcher />
+
+| Action | Input |
+| --- | --- |
+| Note 1 | <ControlDisplay action="attack_primary" /> |
+| Note 2 | <ControlDisplay action="attack_secondary" /> |
+| Note 3 | <ControlCombo name="both" /> |
+| Perform | <ControlDisplay action="special_attack" /> |
 
 “Neutral” means no direction is being pressed. A flourish can queue one additional note during the attack, while note-storage moves accept several inputs during one animation.
 
@@ -250,20 +256,21 @@ See [Optimal Damage Combos and Damage Loops](/wilds/weapons/hunting_horn/guide/#
 
 ## Motion value history
 
-[Trasiva’s history](https://docs.google.com/spreadsheets/d/1lWV6K-ijZCRXdPs_foG4F2ne2ivhU6eJb8aWeyGbFfo/edit#gid=0) covers 1.000 through 1.011. These differences describe earlier patches.
+[Trasiva’s history](https://docs.google.com/spreadsheets/d/1lWV6K-ijZCRXdPs_foG4F2ne2ivhU6eJb8aWeyGbFfo/edit#gid=0) covers 1.000 through 1.011. A dash (—) means the move has no entry under that name in the patch tab or the change cannot be calculated. A zero is a recorded value or no change.
+
+Perform splits into directional entries in 1.010. The 1.001 tab spells Echo Wave (Poison) “Echjo Wave (Poison)”. Its attack ID (121) and value (45) match the other tabs.
 
 | Move | 1.000 | 1.001 | Change | 1.001 | 1.010 | Change | 1.010 | 1.011 | Change |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Backwards Strike | 46 | 46 | 0 | 46 | 46 | 0 | 46 | 46 | 0 |
-| Corrupted Mantle Backwards Strike Extra Hit | 0 | 0 | 0 | 0 | 10 | +10 (100%) | 10 | 10 | 0 |
-| Corrupted Mantle Flourish (2nd Hit) Extra Hit | 0 | 0 | 0 | 0 | 7 | +7 (100%) | 7 | 7 | 0 |
-| Corrupted Mantle Forward Slam Extra Hit | 0 | 0 | 0 | 0 | 9 | +9 (100%) | 9 | 9 | 0 |
-| Corrupted Mantle Left Swing Extra Hit | 0 | 0 | 0 | 0 | 8 | +8 (100%) | 8 | 8 | 0 |
-| Corrupted Mantle Overhead Smash (2nd HIt) Extra Hit | 0 | 0 | 0 | 0 | 11 | +11 (100%) | 11 | 11 | 0 |
-| Corrupted Mantle Overhead Smash Followup Extra Hit | 0 | 0 | 0 | 0 | 8 | +8 (100%) | 8 | 8 | 0 |
-| Corrupted Mantle Right Swing Extra Hit | 0 | 0 | 0 | 0 | 9 | +9 (100%) | 9 | 9 | 0 |
+| Corrupted Mantle Backwards Strike Extra Hit | — | — | — | — | 10 | — | 10 | 10 | 0 |
+| Corrupted Mantle Flourish (2nd Hit) Extra Hit | — | — | — | — | 7 | — | 7 | 7 | 0 |
+| Corrupted Mantle Forward Slam Extra Hit | — | — | — | — | 9 | — | 9 | 9 | 0 |
+| Corrupted Mantle Left Swing Extra Hit | — | — | — | — | 8 | — | 8 | 8 | 0 |
+| Corrupted Mantle Overhead Smash (2nd HIt) Extra Hit | — | — | — | — | 11 | — | 11 | 11 | 0 |
+| Corrupted Mantle Overhead Smash Followup Extra Hit | — | — | — | — | 8 | — | 8 | 8 | 0 |
+| Corrupted Mantle Right Swing Extra Hit | — | — | — | — | 9 | — | 9 | 9 | 0 |
 | Dismount Attack | 45 | 45 | 0 | 45 | 45 | 0 | 45 | 45 | 0 |
-| Echjo Wave (Poison) | 0 | 45 | +45 (100%) | 45 | 0 | -45 (-100%) | 0 | 0 | 0 |
 | Echo Bubble (on Attacks) | 5 | 5 | 0 | 5 | 5 | 0 | 5 | 5 | 0 |
 | Echo Bubble (on Melodys) | 12 | 12 | 0 | 12 | 12 | 0 | 12 | 12 | 0 |
 | Echo Bubble (Placement) | 30 | 30 | 0 | 30 | 30 | 0 | 30 | 45 | +15 (50%) |
@@ -285,7 +292,7 @@ See [Optimal Damage Combos and Damage Loops](/wilds/weapons/hunting_horn/guide/#
 | Echo Wave (Paralysis) | 45 | 45 | 0 | 45 | 45 | 0 | 45 | 45 | 0 |
 | Echo Wave (Paralysis) (Encored x2) | 65 | 65 | 0 | 65 | 65 | 0 | 65 | 65 | 0 |
 | Echo Wave (Paralysis) (Encored x3) | 85 | 85 | 0 | 85 | 85 | 0 | 85 | 85 | 0 |
-| Echo Wave (Poison) | 45 | 0 | -45 (-100%) | 0 | 45 | +45 (100%) | 45 | 45 | 0 |
+| Echo Wave (Poison) | 45 | 45 | 0 | 45 | 45 | 0 | 45 | 45 | 0 |
 | Echo Wave (Poison) (Encored x2) | 65 | 65 | 0 | 65 | 65 | 0 | 65 | 65 | 0 |
 | Echo Wave (Poison) (Encored x3) | 85 | 85 | 0 | 85 | 85 | 0 | 85 | 85 | 0 |
 | Echo Wave (Sleep) | 45 | 45 | 0 | 45 | 45 | 0 | 45 | 45 | 0 |
@@ -305,7 +312,7 @@ See [Optimal Damage Combos and Damage Loops](/wilds/weapons/hunting_horn/guide/#
 | Encore (hit 2, Success Timing) | 50 | 50 | 0 | 50 | 50 | 0 | 50 | 75 | +25 (50%) |
 | Flourish (hit 1) | 15 | 15 | 0 | 15 | 15 | 0 | 15 | 15 | 0 |
 | Flourish (hit 2) | 25 | 25 | 0 | 25 | 25 | 0 | 25 | 25 | 0 |
-| Focus Strike: Reverb (Extra Hit) | 0 | 0 | 0 | 0 | 20 | +20 (100%) | 20 | 20 | 0 |
+| Focus Strike: Reverb (Extra Hit) | — | — | — | — | 20 | — | 20 | 20 | 0 |
 | Focus Strike: Reverb (initial hit) | 20 | 20 | 0 | 20 | 20 | 0 | 20 | 20 | 0 |
 | Focus Strike: Reverb (note inputs) | 10 | 10 | 0 | 10 | 10 | 0 | 10 | 25 | +15 (150%) |
 | Focus Strike: Reverb (Success Finisher) | 50 | 50 | 0 | 50 | 50 | 0 | 50 | 70 | +20 (40%) |
@@ -324,13 +331,13 @@ See [Optimal Damage Combos and Damage Loops](/wilds/weapons/hunting_horn/guide/#
 | Overhead Smash (hit 1) | 14 | 14 | 0 | 14 | 14 | 0 | 14 | 14 | 0 |
 | Overhead Smash (hit 2) | 42 | 42 | 0 | 42 | 42 | 0 | 42 | 42 | 0 |
 | Overhead Smash Follow-up Attack | 65 | 65 | 0 | 65 | 65 | 0 | 65 | 65 | 0 |
-| Perform | 29 | 29 | 0 | 29 | 0 | -29 (-100%) | 0 | 0 | 0 |
-| Perform (Back) | 0 | 0 | 0 | 0 | 29 | +29 (100%) | 29 | 60 | +31 (107%) |
-| Perform (Forward) | 0 | 0 | 0 | 0 | 29 | +29 (100%) | 29 | 35 | +6 (21%) |
-| Perform (Idle) | 0 | 0 | 0 | 0 | 29 | +29 (100%) | 29 | 35 | +6 (21%) |
+| Perform | 29 | 29 | 0 | 29 | — | — | — | — | — |
+| Perform (Back) | — | — | — | — | 29 | — | 29 | 60 | +31 (107%) |
+| Perform (Forward) | — | — | — | — | 29 | — | 29 | 35 | +6 (21%) |
+| Perform (Idle) | — | — | — | — | 29 | — | 29 | 35 | +6 (21%) |
 | Perform (Melody) | 10 | 10 | 0 | 10 | 10 | 0 | 10 | 10 | 0 |
 | Perform (shockwave damage) | 27 | 27 | 0 | 27 | 27 | 0 | 27 | 27 | 0 |
-| Perform (Side) | 0 | 0 | 0 | 0 | 29 | +29 (100%) | 29 | 45 | +16 (55%) |
+| Perform (Side) | — | — | — | — | 29 | — | 29 | 45 | +16 (55%) |
 | Performance Beat (1st Beat, Failed Timing) | 29 | 29 | 0 | 29 | 29 | 0 | 29 | 29 | 0 |
 | Performance Beat (1st Beat, Success Timing) | 35 | 35 | 0 | 35 | 35 | 0 | 35 | 35 | 0 |
 | Performance Beat (2nd Beat Success Timing) | 45 | 45 | 0 | 45 | 45 | 0 | 45 | 45 | 0 |
@@ -346,4 +353,4 @@ See [Optimal Damage Combos and Damage Loops](/wilds/weapons/hunting_horn/guide/#
 | Right Swing | 33 | 33 | 0 | 33 | 33 | 0 | 33 | 33 | 0 |
 | Sneak Attack | 106 | 106 | 0 | 106 | 106 | 0 | 106 | 106 | 0 |
 | Sonic Waves | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
-| Wallrun Attack | 0 | 0 | 0 | 0 | 30 | +30 (100%) | 30 | 30 | 0 |
+| Wallrun Attack | — | — | — | — | 30 | — | 30 | 30 | 0 |
