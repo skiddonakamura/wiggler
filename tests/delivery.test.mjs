@@ -75,3 +75,13 @@ test('sitemap filtering is registered after integrations added during Starlight 
 	assert.equal(integrations.at(-1).name, 'wiggler-sitemap-finalize');
 	assert.equal(typeof integrations.at(-1).hooks['astro:build:done'], 'function');
 });
+
+test('all 14 sidebar icons match the original weapon artwork in the pinned archive', async () => {
+	const { weaponConfigs } = await import('../src/utils/siteConfig.ts');
+	const { revision } = JSON.parse(readFileSync('scripts/legacy-snapshot.json', 'utf8'));
+	assert.equal(weaponConfigs.length, 14);
+	for (const { slug } of weaponConfigs) {
+		const original = execFileSync('git', ['show', `${revision}:images/${slug}.webp`]);
+		assert.deepEqual(readFileSync(`public/weapon-icons/${slug}.webp`), original, slug);
+	}
+});

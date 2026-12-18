@@ -7,20 +7,20 @@ export const gameConfigs = [
 ] as const;
 
 export const weaponConfigs = [
-	{ slug: 'greatsword', label: 'Greatsword', glyph: 'GS' },
-	{ slug: 'longsword', label: 'Longsword', glyph: 'LS' },
-	{ slug: 'sword_and_shield', label: 'Sword and Shield', glyph: 'SnS' },
-	{ slug: 'dual_blades', label: 'Dual Blades', glyph: 'DB' },
-	{ slug: 'hammer', label: 'Hammer', glyph: 'HAM' },
-	{ slug: 'hunting_horn', label: 'Hunting Horn', glyph: 'HH' },
-	{ slug: 'lance', label: 'Lance', glyph: 'LAN' },
-	{ slug: 'gunlance', label: 'Gunlance', glyph: 'GL' },
-	{ slug: 'switch_axe', label: 'Switch Axe', glyph: 'SA' },
-	{ slug: 'charge_blade', label: 'Charge Blade', glyph: 'CB' },
-	{ slug: 'insect_glaive', label: 'Insect Glaive', glyph: 'IG' },
-	{ slug: 'light_bowgun', label: 'Light Bowgun', glyph: 'LBG' },
-	{ slug: 'heavy_bowgun', label: 'Heavy Bowgun', glyph: 'HBG' },
-	{ slug: 'bow', label: 'Bow', glyph: 'BOW' },
+	{ slug: 'greatsword', label: 'Greatsword' },
+	{ slug: 'longsword', label: 'Longsword' },
+	{ slug: 'sword_and_shield', label: 'Sword and Shield' },
+	{ slug: 'dual_blades', label: 'Dual Blades' },
+	{ slug: 'hammer', label: 'Hammer' },
+	{ slug: 'hunting_horn', label: 'Hunting Horn' },
+	{ slug: 'lance', label: 'Lance' },
+	{ slug: 'gunlance', label: 'Gunlance' },
+	{ slug: 'switch_axe', label: 'Switch Axe' },
+	{ slug: 'charge_blade', label: 'Charge Blade' },
+	{ slug: 'insect_glaive', label: 'Insect Glaive' },
+	{ slug: 'light_bowgun', label: 'Light Bowgun' },
+	{ slug: 'heavy_bowgun', label: 'Heavy Bowgun' },
+	{ slug: 'bow', label: 'Bow' },
 ] as const;
 
 export const sectionConfigs = [

@@ -81,7 +81,13 @@ function sectionHref(section: SectionSlug) {
 									href={withBasePath(weaponHref(weapon.slug))}
 									aria-current={guideRoute?.weapon === weapon.slug ? 'page' : undefined}
 								>
-									<span class="weapon-glyph" aria-hidden="true">{weapon.glyph}</span>
+									<img
+										class="weapon-icon"
+										src={withBasePath(`/weapon-icons/${weapon.slug}.webp`)}
+										width="24"
+										height="24"
+										alt=""
+									/>
 									<span>{weapon.label}</span>
 								</a>
 							);
@@ -194,23 +200,12 @@ function sectionHref(section: SectionSlug) {
 		color: var(--sl-color-white);
 	}
 
-	.weapon-glyph {
-		align-items: center;
-		background: var(--sl-color-gray-6);
-		border-radius: 0.28rem;
-		color: var(--sl-color-gray-3);
-		display: inline-flex;
-		flex: 0 0 2.15rem;
-		font-family: var(--sl-font-mono);
-		font-size: 0.58rem;
-		height: 1.55rem;
-		justify-content: center;
-		line-height: 1;
-	}
-
-	.weapon-link[aria-current='page'] .weapon-glyph {
-		background: var(--sl-color-accent);
-		color: var(--sl-color-black);
+	.weapon-icon {
+		flex: none;
+		margin: 0;
+		width: 1.5rem;
+		height: 1.5rem;
+		object-fit: contain;
 	}
 
 	.game-chip:focus-visible,
