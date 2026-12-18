@@ -57,6 +57,7 @@ export default defineConfig({
 				...gameConfigs.map((game) => ({ label: game.label, link: `/${game.slug}/` })),
 			],
 			components: {
+				MarkdownContent: './src/components/MarkdownContent.astro',
 				Sidebar: './src/components/GuideSidebar.astro',
 				PageTitle: './src/components/GuidePageTitle.astro',
 			},
