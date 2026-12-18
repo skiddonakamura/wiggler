@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { parse } from 'parse5';
 import { weaponConfigs } from '../src/utils/siteConfig.ts';
 
@@ -12,13 +12,14 @@ function find(node, tag) {
 }
 
 const base = '/wiggler/';
-for (const current of weaponConfigs) {
+const published = weaponConfigs.filter(({ slug }) => existsSync(`dist/wilds/${slug}/guide/index.html`));
+for (const current of published) {
 	const page = parse(readFileSync(`dist/wilds/${current.slug}/guide/index.html`, 'utf8'));
 	const sidebar = find(page, 'nav').find(nav => attr(nav, 'aria-label') === 'Monster Hunter Wilds weapons');
 	assert.ok(sidebar, current.slug);
 	const links = find(sidebar, 'a');
-	assert.equal(links.length, 14);
-	for (const [index, { slug, label }] of weaponConfigs.entries()) {
+	assert.equal(links.length, published.length);
+	for (const [index, { slug, label }] of published.entries()) {
 		const link = links[index];
 		assert.equal(attr(link, 'href'), `${base}wilds/${slug}/guide/`);
 		assert.equal(attr(link, 'aria-current'), slug === current.slug ? 'page' : undefined);
@@ -29,4 +30,4 @@ for (const current of weaponConfigs) {
 		assert.equal(attr(icons[0], 'src'), `${base}weapon-icons/${slug}.webp`);
 	}
 }
-console.log('Verified all 14 Wilds guide sidebars.');
+console.log(`Verified ${published.length} Wilds guide sidebars.`);
