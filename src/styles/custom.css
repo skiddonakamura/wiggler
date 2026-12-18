@@ -54,6 +54,13 @@ main :is(h2, h3, h4) {
 	scroll-margin-top: 5rem;
 }
 
+/* Keep a linked balance note visible below the sticky navigation. */
+.sl-markdown-content li > span[id^="mv-"]:target {
+	scroll-margin-top: 7rem;
+	background-color: var(--sl-color-accent-low);
+	color: var(--sl-color-accent-high);
+}
+
 main h2 {
 	border-top: 1px solid var(--sl-color-gray-5);
 	margin-top: 3.25rem;
@@ -243,4 +250,104 @@ table {
 	font-style: italic;
 	line-height: 1.45;
 	text-align: center;
+}
+
+/* Keep each attack, its versioned values and the cited lines together. */
+.sl-markdown-content table.mv-history {
+	width: 100%;
+	container-type: inline-size;
+}
+
+.mv-history thead {
+	position: absolute;
+	clip-path: inset(50%);
+	width: 1px;
+	height: 1px;
+	overflow: hidden;
+}
+
+.sl-markdown-content .mv-history tbody {
+	display: block;
+}
+
+.sl-markdown-content .mv-history tbody tr {
+	display: grid;
+	grid-template-columns: minmax(9rem, 1fr) repeat(var(--mv-count), minmax(0, 3.65rem));
+	align-items: center;
+	padding-block: .75rem;
+	border-bottom: 1px solid var(--sl-color-gray-5);
+	row-gap: .35rem;
+}
+
+.sl-markdown-content .mv-history td {
+	padding: 0;
+	border: 0;
+	margin: 0;
+	text-align: left;
+	overflow-wrap: anywhere;
+}
+
+.mv-history td:first-child {
+	grid-row: 1;
+	grid-column: 1;
+	font-weight: 600;
+	padding-inline-end: .5rem;
+}
+
+.mv-history td[data-label="Group · RSID"] {
+	grid-column: 1;
+	grid-row: 2;
+	color: var(--sl-color-gray-3);
+	font-size: .85rem;
+}
+
+.sl-markdown-content .mv-history td.mv-value {
+	grid-row: 1;
+	text-align: center;
+	font-variant-numeric: tabular-nums;
+}
+
+.mv-history td.mv-value > span {
+	display: block;
+	color: var(--sl-color-gray-3);
+	font-size: .8rem;
+}
+
+.mv-history td:last-child {
+	grid-column: 1 / -1;
+	font-size: .95rem;
+}
+
+.sl-markdown-content .mv-history .mv-note {
+	padding-inline-start: .75rem;
+	border-inline-start: 2px solid var(--sl-color-accent);
+	margin-block: .25rem;
+	line-height: 1.45;
+}
+
+.sl-markdown-content .mv-note :is(q, small) {
+	display: block;
+	margin-top: .125rem;
+}
+
+.mv-note small, .mv-status {
+	color: var(--sl-color-gray-3);
+}
+
+@container (width < 38rem) {
+	.sl-markdown-content .mv-history tbody tr {
+		grid-template-columns: repeat(var(--mv-mobile), minmax(0, 1fr));
+	}
+	.mv-history td:first-child, .mv-history td[data-label="Group · RSID"] {
+		grid-column: 1 / -1;
+	}
+	.sl-markdown-content .mv-history td.mv-value {
+		grid-row: auto;
+	}
+}
+
+.sl-markdown-content .mv-history .mv-gap {
+	display: block;
+	margin-top: .25rem;
+	color: var(--sl-color-gray-3);
 }
