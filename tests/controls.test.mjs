@@ -133,7 +133,7 @@ test('all current guide controls resolve to known inputs and available icon asse
 
 test('Wilds weapon guides offer a switcher and inputs in every layout', () => {
 	const weapons = new URL('../src/content/docs/wilds/', import.meta.url);
-	const folders = readdirSync(weapons, { withFileTypes: true }).filter((item) => item.isDirectory());
+	const folders = readdirSync(weapons, { withFileTypes: true }).filter((item) => item.isDirectory() && item.name !== 'patches');
 	assert.equal(folders.length, 14);
 	for (const { name } of folders) {
 		const guide = expandCombos(readFileSync(new URL(name + '/guide.mdx', weapons), 'utf8'));
