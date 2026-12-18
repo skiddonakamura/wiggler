@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guide workshop · Wiggler</title>
+<link rel="stylesheet" href="/style.css">
+<header><strong>✳ &nbsp; Wiggler</strong><span>Guide workshop</span><small>● &nbsp; Local only</small></header>
+<main>
+<h1>Update a guide</h1>
+<p>Work from the current source. Review your changes and save a proposal for a maintainer.</p>
+<section id="selection">
+<label>Game<select id="game"></select></label>
+<label>Weapon<select id="weapon"></select></label>
+<label>Section<select id="section"></select></label>
+<button id="load">Open guide →</button>
+</section>
+<p id="message" role="status">Loading guides…</p>
+<div id="work" hidden>
+<div class="columns" id="panels">
+<section>
+<div class="row"><h2>Markdown source</h2><button id="download">↓ Original</button></div>
+<label class="upload">↑ &nbsp; Upload updated .md<input id="file" type="file" accept=".md"></label>
+<p>Or edit below. Keep the header intact. UTF-8 up to 256 KiB. Existing local images only.</p>
+<textarea id="source" spellcheck="false" aria-label="Markdown source"></textarea>
+<div class="row"><small id="base"></small><button id="render">Review changes →</button></div>
+</section>
+<section>
+<div class="row"><h2>Review</h2><div><button id="preview" aria-pressed="true">Preview</button> <button id="changes" aria-pressed="false">Diff</button></div></div>
+<p id="notice" role="status">Make an edit, then choose Review changes.</p>
+<article id="result"></article><pre id="diff" hidden></pre>
+</section>
+</div>
+<section id="proposal" hidden>
+<h2>Prepare a review proposal</h2>
+<p id="explanation">Check the full diff for stale edits, lost credits, missing images, equations and formatting. No GitHub connection. This saves a local JSON file only.</p>
+<div id="warnings"></div>
+<div id="links" hidden>
+<h3>Math Hunter links changed</h3>
+<p>Compare the full destinations in guide order. Open Diff above to check the surrounding set names and any replacement links.</p>
+<strong>Before</strong><pre class="remove" id="before"></pre>
+<strong>After</strong><pre class="add" id="after"></pre>
+<label><input type="checkbox" id="approveLinks"> I intend these Math Hunter additions, replacements or removals.</label>
+</div>
+<label>What changed and where did it come from?<input id="note" type="text" maxlength="800" placeholder="Describe the update and cite its source"></label>
+<label><input type="checkbox" id="confirm"> <span id="consent">I compared this revision with the original and reviewed all warnings.</span></label>
+<button id="save" disabled>Download proposal</button>
+<span id="saved" role="status"></span>
+</section>
+</div>
+<footer>Markdown updates or note-only requests · No Google Docs sync, DOCX, PDF, HTML, MDX or image uploads. No changes are written to the repository.</footer>
+</main>
+<script type="module" src="/app.js"></script>
+</html>

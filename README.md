@@ -34,6 +34,8 @@ The scoped overrides in `package.json` keep both math plugins on the same patche
 
 ## Content
 
+Run `npm run author` for the [local guide workshop and review proposal workflow](author-tool/README.md).
+
 - `src/content/docs/`: Markdown and MDX guides.
 - `src/components/`, `src/layouts/`, `src/utils/`: shared UI and behavior.
 - `src/styles/custom.css`: site styles.
