@@ -6,6 +6,10 @@ export const gameConfigs = [
 	{ slug: 'world', label: 'Monster Hunter World: Iceborne', navLabel: 'World' },
 ] as const;
 
+/** The newest game. The right-hand column links to its Endgame Sets; change this when a new game ships. */
+export const LATEST_GAME_SLUG: (typeof gameConfigs)[number]['slug'] = 'wilds';
+export const latestGame = gameConfigs.find((game) => game.slug === LATEST_GAME_SLUG)!;
+
 export const weaponConfigs = [
 	{ slug: 'greatsword', label: 'Greatsword' },
 	{ slug: 'longsword', label: 'Longsword' },

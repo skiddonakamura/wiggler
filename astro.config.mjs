@@ -59,6 +59,7 @@ export default defineConfig({
 			components: {
 				Sidebar: './src/components/GuideSidebar.astro',
 				PageTitle: './src/components/GuidePageTitle.astro',
+				PageSidebar: './src/components/PageSidebar.astro',
 			},
 			editLink: {
 				baseUrl: 'https://github.com/skiddonakamura/wiggler/edit/main/',

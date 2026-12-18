@@ -351,3 +351,90 @@ table {
 	margin-top: .25rem;
 	color: var(--sl-color-gray-3);
 }
+
+/* Latest endgame sets (right-hand column). */
+.latest-endgame {
+	display: none;
+	border-top: 1px solid var(--sl-color-gray-6);
+	margin: 0 var(--sl-sidebar-pad-x);
+	padding: 1rem 0 1.5rem;
+}
+.latest-endgame .group {
+	color: var(--sl-color-white);
+	font-size: var(--sl-text-base);
+	font-weight: 600;
+	line-height: 1.4;
+	margin: 0;
+	padding: 0.2em var(--sl-sidebar-item-padding-inline);
+}
+.latest-endgame .game {
+	color: var(--sl-color-gray-3);
+	font-size: var(--sl-text-xs);
+	margin: 0 0 0.5rem;
+	padding: 0 var(--sl-sidebar-item-padding-inline);
+}
+.latest-endgame ul {
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+	list-style: none;
+	margin: 0;
+	padding: 0;
+}
+.latest-endgame a {
+	align-items: center;
+	border-radius: 0.25rem;
+	color: var(--sl-color-gray-2);
+	display: flex;
+	gap: 0.6rem;
+	font-size: var(--sl-text-sm);
+	line-height: 1.4;
+	padding: 0.3em var(--sl-sidebar-item-padding-inline);
+	text-decoration: none;
+}
+.latest-endgame .weapon-icon {
+	flex: none;
+	height: 1.35rem;
+	margin: 0;
+	object-fit: contain;
+	width: 1.35rem;
+}
+.latest-endgame a:hover,
+.latest-endgame a:focus {
+	color: var(--sl-color-white);
+}
+.latest-endgame a[aria-current='page'],
+.latest-endgame a[aria-current='page']:hover {
+	background-color: var(--sl-color-text-accent);
+	color: var(--sl-color-text-invert);
+	font-weight: 600;
+}
+
+@media (min-width: 72rem) {
+	.latest-endgame {
+		display: block;
+	}
+}
+
+/* Wide screens (1440px+): the list becomes its own column on the far right, like the left sidebar.
+   Narrower than that it stays under "On this page" in the right-hand column. */
+@media (min-width: 90rem) {
+	body:has(.latest-endgame) .main-frame {
+		padding-inline-end: 15rem;
+	}
+
+	.latest-endgame {
+		background-color: var(--sl-color-bg-sidebar);
+		border-inline-start: 1px solid var(--sl-color-hairline-shade);
+		border-top: 0;
+		bottom: 0;
+		margin: 0;
+		overflow-y: auto;
+		padding: calc(var(--sl-nav-height) + 1rem) 0.75rem 1.5rem;
+		position: fixed;
+		right: 0;
+		top: 0;
+		width: 15rem;
+		z-index: 1;
+	}
+}
