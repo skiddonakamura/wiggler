@@ -40,7 +40,7 @@ The scoped overrides in `package.json` keep both math plugins on the same patche
 - `public/`: static guide media, fonts, and controller icons.
 - `guide-template/`: templates for new guides.
 
-Create a guide with `npm run new-guide -- wilds charge_blade`; see [the guide template](guide-template/README.md) for authoring details. Write content links and image paths relative to the site root, such as `/wilds/weapons/charge_blade/guide/`. The build adds the configured `/wiggler/` prefix. Components should use `withBasePath` from `src/utils/paths.ts` for root-relative URLs.
+Create a guide with `npm run new-guide -- wilds charge_blade`; see [the guide template](guide-template/README.md) for authoring details. Write content links and image paths relative to the site root, such as `/wilds/charge_blade/guide/`. The build adds the configured `/wiggler/` prefix. Components should use `withBasePath` from `src/utils/paths.ts` for root-relative URLs.
 
 ## Legacy content
 

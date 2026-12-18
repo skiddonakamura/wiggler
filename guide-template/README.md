@@ -11,7 +11,7 @@ Use one of `wilds`, `rise`, or `world`, then a weapon slug from `src/utils/siteC
 The command creates a guide at:
 
 ```text
-src/content/docs/<game>/weapons/<weapon>/
+src/content/docs/<game>/<weapon>/
 ```
 
 1. Replace every `TODO` value in `index.mdx`.

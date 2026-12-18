@@ -14,7 +14,7 @@ async function walk(directory) {
 export function legacyTarget(filename, publishedRoutes, base = '/') {
 	const prefix = base.replace(/\/$/, '');
 	const match = filename.match(/^(wilds|rise|world)\/(guide|progression|endgame)\/([\w_]+)\.html$/);
-	const route = match ? `/${match[1]}/weapons/${match[3]}/${match[2]}/` : null;
+	const route = match ? `/${match[1]}/${match[3]}/${match[2]}/` : null;
 	return prefix + (route && publishedRoutes.has(route) ? route : `/legacy/${filename}`);
 }
 

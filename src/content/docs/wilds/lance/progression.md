@@ -361,7 +361,7 @@ The ultimate challenge awaits in the form of Arch Tempered Apex monsters, whose 
 
 [Earlier progression guide](https://docs.google.com/document/d/1gctIy9sf70wayozuAeoGvuDzMD8dyLJPIwQrJajeVxM/edit?tab=t.0). These sets predate the AT Arkveld recommendations above.
 
-Syltphademus created these sets to fill a gap in progression advice and shared them by request. See the [author’s preface and feedback details](/wilds/weapons/lance/endgame/#archive--syltphademus-version-20).
+Syltphademus created these sets to fill a gap in progression advice and shared them by request. See the [author’s preface and feedback details](/wilds/lance/endgame/#archive--syltphademus-version-20).
 
 <strong>SPOILERS AHEAD</strong>
 
@@ -491,8 +491,8 @@ To be added as questions arise
 
 - [Sasch’s Swaxe guide as a template](https://docs.google.com/document/d/1Hd_wznWk-MA926rktQaKLK-ALKAjFU7I8ROvycoCaBI/edit?tab=t.0#heading=h.s317xx183azf)
 
-The [shared Lance resources](/wilds/weapons/lance/endgame/#8-resources) include Maxroll, Kiranico, Dot_Execute’s calculator and the Gathering Hall.
+The [shared Lance resources](/wilds/lance/endgame/#8-resources) include Maxroll, Kiranico, Dot_Execute’s calculator and the Gathering Hall.
 
 ### 5. Acknowledgements
 
-See the [shared credits](/wilds/weapons/lance/endgame/#9-acknowledgements) for the calculator team, guide template, original document and community feedback. Syltphademus also thanks everyone who contributed in the Lance channel.
+See the [shared credits](/wilds/lance/endgame/#9-acknowledgements) for the calculator team, guide template, original document and community feedback. Syltphademus also thanks everyone who contributed in the Lance channel.

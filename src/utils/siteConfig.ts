@@ -91,7 +91,7 @@ export function getGuideNavigationConfig(game: GameSlug) {
 }
 
 export function getGuideHref(game: GameSlug, weapon: WeaponSlug, section: SectionSlug) {
-	return withBasePath(`/${game}/weapons/${weapon}/${section}/`);
+	return withBasePath(`/${game}/${weapon}/${section}/`);
 }
 
 /** Temporary original-library destinations for sections still being prepared. */
@@ -123,7 +123,7 @@ export function parseGameOverviewPath(pathname: string): GameSlug | null {
 
 export function parseWeaponPagePath(pathname: string) {
 	const normalizedPath = normalizePathname(pathname);
-	const match = normalizedPath.match(/^\/(\w+)\/weapons\/([\w_]+)\/(guide|progression|endgame|data)$/);
+	const match = normalizedPath.match(/^\/(\w+)\/([\w_]+)\/(guide|progression|endgame|data)$/);
 
 	if (!match) {
 		return null;

@@ -132,8 +132,8 @@ test('all current guide controls resolve to known inputs and available icon asse
 });
 
 test('Wilds weapon guides offer a switcher and inputs in every layout', () => {
-	const weapons = new URL('../src/content/docs/wilds/weapons/', import.meta.url);
-	const folders = readdirSync(weapons, { withFileTypes: true }).filter((item) => item.isDirectory());
+	const weapons = new URL('../src/content/docs/wilds/', import.meta.url);
+	const folders = readdirSync(weapons, { withFileTypes: true }).filter((item) => item.isDirectory() && item.name !== 'patches');
 	assert.equal(folders.length, 14);
 	for (const { name } of folders) {
 		const guide = expandCombos(readFileSync(new URL(name + '/guide.mdx', weapons), 'utf8'));
@@ -194,7 +194,7 @@ for (const [weapon, actions] of Object.entries({
 		guard: rangedSpecial, select_ammo: cycle,
 	},
 })) {
-	const guide = expandCombos(readFileSync(new URL('../src/content/docs/wilds/weapons/' + weapon + '/guide.mdx', import.meta.url), 'utf8'));
+	const guide = expandCombos(readFileSync(new URL('../src/content/docs/wilds/' + weapon + '/guide.mdx', import.meta.url), 'utf8'));
 	for (const [index, scheme] of ['switch', 'playstation', 'xbox', 'keyboard'].entries()) {
 		test(weapon + ' inputs on ' + scheme, () => {
 			for (const [suffix, expected] of Object.entries(actions)) {
@@ -207,7 +207,7 @@ for (const [weapon, actions] of Object.entries({
 }
 
 const readGuide = (weapon) =>
-	expandCombos(readFileSync(new URL('../src/content/docs/wilds/weapons/' + weapon + '/guide.mdx', import.meta.url), 'utf8'));
+	expandCombos(readFileSync(new URL('../src/content/docs/wilds/' + weapon + '/guide.mdx', import.meta.url), 'utf8'));
 
 // Exercise the bindings that appear next to the original move names. A separate
 // switchable summary must never satisfy these checks.
@@ -332,7 +332,7 @@ test('all 801 guide displays resolve across four schemes including nested button
 });
 
 const weaponPage = (path) =>
-	readFileSync(new URL('../src/content/docs/wilds/weapons/' + path, import.meta.url), 'utf8');
+	readFileSync(new URL('../src/content/docs/wilds/' + path, import.meta.url), 'utf8');
 
 // Capcom 4/3 (SnS), 4/5 (Hammer), 4/6 (Horn) and Steam 3/3.
 // The manual covers the underlying actions. BK supplies the experimental routes.

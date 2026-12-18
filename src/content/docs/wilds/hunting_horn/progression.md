@@ -109,6 +109,6 @@ G. Resounding Galahad can cover every matchup until you get your hands on a dece
 
 You should be done farming Ebony Odogaron at this point, so no Guardian WEX variant is needed. At this point, the set is so strong you’ll bully it anyway.
 
-Focus on getting to HR 100 to unlock AT Nu Udra, AT Jin Dahaad, and Gogmazios weapons and armor, then follow the [Endgame Build Guide.](/wilds/weapons/hunting_horn/endgame/)
+Focus on getting to HR 100 to unlock AT Nu Udra, AT Jin Dahaad, and Gogmazios weapons and armor, then follow the [Endgame Build Guide.](/wilds/hunting_horn/endgame/)
 
 ![Hunting Horn mid post-game 2 OdoGuts set](/wilds/hunting_horn/images/mid-post-game.webp)

@@ -83,7 +83,7 @@ export function processWeaponData(content: WeaponContent[]): WeaponData[] {
 	// Populate weapon data from content files
 	content.forEach((item) => {
 		// Extract weapon name and section from file path
-		// Example: /src/content/docs/wilds/weapons/bow/guide.md
+		// Example: /src/content/docs/wilds/bow/guide.md
 		const pathParts = item.file.split('/');
 		const weaponName = pathParts[pathParts.length - 2]; // bow
 		const sectionFile = pathParts[pathParts.length - 1]; // guide.md

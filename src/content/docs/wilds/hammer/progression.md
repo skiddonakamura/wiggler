@@ -11,7 +11,7 @@ publication:
 
 This progression Guide is aimed at players who are new to the franchise, feel overwhelmed by all the options and choices the game offers, and those who are just looking for a refresher or need some pointers for what to look out for during progression.
 
-The Sets themselves aim to support you, from the start of the game all the way until the Endgame. From there, you should be in a great spot to follow the Endgame sets, available on the [endgame page](/wilds/weapons/hammer/endgame/).
+The Sets themselves aim to support you, from the start of the game all the way until the Endgame. From there, you should be in a great spot to follow the Endgame sets, available on the [endgame page](/wilds/hammer/endgame/).
 
 Do note that the entirety of this guide consists mainly of Spoilers! Proceed at your own digression.
 
