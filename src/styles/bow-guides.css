@@ -1,0 +1,130 @@
+/* Tidus69's comparison rows and progression timeline. */
+.sl-markdown-content :is(.bow-card, .bow-build, .bow-hunt) {
+	background: #282620;
+	color: #f1e6cc;
+	border: 1px solid #635a44;
+	border-radius: .8rem;
+	margin-block: 1rem;
+	padding: .9rem;
+	overflow-wrap: anywhere;
+}
+.sl-markdown-content :is(.bow-card, .bow-hunt, .bow-build) :is(a, strong, b, h3) {
+	color: #f7d998;
+}
+.sl-markdown-content .bow-card > .sl-heading-wrapper {
+	background: #1e1c17;
+	margin: -.9rem -.9rem 0;
+	padding: .7rem .9rem;
+	border-radius: .8rem .8rem 0 0;
+}
+.sl-markdown-content .bow-card h3 { font-size: 1.15rem; margin: 0; }
+.sl-markdown-content .bow-route {
+	margin: .9rem 0 0;
+	border: 0;
+	border-top: 1px solid #635a44;
+	background: transparent;
+	border-radius: 0;
+	padding: .85rem 0 0;
+}
+.sl-markdown-content .bow-route summary { font-weight: normal; list-style: none; }
+/* The sequence carries its own rotating cue. Suppress Starlight’s masked arrow. */
+.sl-markdown-content .bow-route > summary::before { content: none; }
+.bow-route summary::-webkit-details-marker { display: none; }
+.bow-route .bow-sequence > .bow-chevron {
+	font: bold 1.3rem/1 sans-serif;
+	margin-inline: 0 .25rem;
+	color: #f7d998;
+}
+.bow-route[open] .bow-chevron { transform: rotate(90deg); }
+.sl-markdown-content :is(.bow-route, .bow-switch, .bow-hunt, .bow-build) :focus-visible {
+	outline: 3px solid #f7d998;
+	outline-offset: 3px;
+}
+.bow-comparisons .bow-legend,
+.bow-comparisons .bow-switch,
+.bow-comparisons .bow-cost {
+	display: flex;
+	flex-wrap: wrap;
+	gap: .5rem 1rem;
+	align-items: center;
+}
+.bow-comparisons .bow-switch {
+	min-inline-size: 0;
+	border: 0;
+	padding: 0;
+}
+.bow-switch label {
+	padding: .5rem .75rem;
+	background: var(--sl-color-gray-6);
+	border: 2px solid var(--sl-color-gray-5);
+	border-radius: 2rem;
+	cursor: pointer;
+}
+.bow-switch label:has(:checked) {
+	border-color: var(--sl-color-accent);
+	background: var(--sl-color-accent-low);
+}
+.bow-switch input { accent-color: var(--sl-color-accent); }
+.sl-markdown-content .bow-switch input:focus-visible { outline-color: var(--sl-color-white); }
+.bow-comparisons .bow-sequence > span {
+	display: inline-block;
+	white-space: nowrap;
+	margin: .15rem 0 .15rem .3rem;
+}
+.bow-comparisons .bow-step {
+	display: inline-block;
+	background: #1f1f1f;
+	border: 1px solid #817458;
+	padding: .25em .45em;
+	border-radius: .4rem;
+	font-size: .86rem;
+	line-height: 1.2;
+	color: #f1e6cc;
+}
+.bow-comparisons .movement { background: transparent; }
+.bow-comparisons .finisher { background: #795116; color: white; }
+.bow-comparisons :is(.bow-metrics, .bow-cost) {
+	margin-top: .6rem;
+	font-size: .875rem;
+	font-variant-numeric: tabular-nums;
+}
+.bow-comparisons .bow-metrics {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1.5fr)) repeat(2, minmax(0, 1fr));
+	gap: .4rem .8rem;
+}
+.bow-comparisons .bow-mode-label { grid-column: 1 / -1; color: #ded1b2; }
+.bow-comparisons .bow-metrics b { float: inline-end; }
+.bow-comparisons :is(.bow-metrics, .bow-cost) i {
+	display: block;
+	height: .45rem;
+	margin-block-start: .25rem;
+	border-radius: .4rem;
+	background: linear-gradient(to right, var(--bar, #8cbf2e) var(--fill), #504e46 var(--fill));
+}
+.bow-comparisons .bow-metrics .element { --bar: #6aa3e0; }
+.bow-comparisons .bow-cost i { flex: 1; --bar: #edbf66; }
+.bow-comparisons .bow-cost { border-top: 1px dashed #635a44; padding-top: .35rem; }
+@supports selector(:has(*)) {
+	.bow-comparisons:has([value="close"]:checked) [data-coating="pierce"],
+	.bow-comparisons:has([value="pierce"]:checked) [data-coating="close"] { display: none; }
+}
+@supports not selector(:has(*)) {
+	.bow-comparisons .bow-switch { display: none; }
+}
+@media (max-width: 40rem) {
+	.bow-comparisons .bow-metrics { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+	.bow-comparisons .bow-cost { gap: .4rem; }
+}
+.bow-counter { display: grid; grid-template-columns: 1fr 1fr; text-align: center; }
+.bow-counter span { padding: .4rem; border-top: .6rem solid #6aa3e0; }
+.bow-counter span:first-child { border-color: #8cbf2e; }
+.bow-counter strong { display: block; }
+.sl-markdown-content .bow-hunt { border-inline-start: .3rem solid #d4a24b; }
+.bow-hunt summary img {
+	display: inline-block;
+	vertical-align: middle;
+	margin: 0 .3rem;
+	max-width: 2.75rem;
+}
+.bow-hunt summary span img { width: 1.2rem; }

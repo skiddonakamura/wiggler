@@ -1,0 +1,102 @@
+@import './bow-guides.css';
+@import './lance-guides.css';
+
+@font-face {
+	font-family: 'Didact Gothic';
+	font-display: swap;
+	src: url('/fonts/didact-gothic.woff2') format('woff2');
+}
+
+/* The title and article are in separate Starlight panels. Keep these
+   document styles off the surrounding navigation and all data pages. */
+main:has([data-source-style]) .sl-markdown-content {
+	line-height: 1.5;
+	--indent: clamp(1.25rem, 5vw, 3rem);
+	--source-red: #ff9898;
+}
+[data-theme='light'] main:has([data-source-style]) .sl-markdown-content {
+	--source-red: #a31313;
+}
+main:has([data-source-style^="doc"]) .sl-markdown-content {
+	font-family: 'Didact Gothic', sans-serif;
+}
+main:has([data-source-style="doc-hammer-progression"]) .sl-markdown-content,
+main:has([data-source-style="glaive"]) .sl-markdown-content {
+	font-family: Arial, sans-serif;
+}
+main:has([data-source-style="blades"]) .sl-markdown-content {
+	font-family: Calibri, 'Lato', sans-serif;
+}
+main:has([data-source-style="blades"]) .sl-markdown-content :is(h2,h3) {
+	font-family: 'Source Serif Pro', Georgia, serif;
+}
+main:has([data-source-style]) .sl-markdown-content :is(h2,h3,h4) {
+	border: none;
+	padding-top: 0;
+	line-height: 1.35;
+	text-wrap: balance;
+}
+main:has([data-source-style]) .sl-markdown-content h2 {
+	margin-top: 1.8rem;
+	font-size: 1.5rem;
+}
+main:has([data-source-style]) .sl-markdown-content h3 { font-size: 1.25rem; }
+main:has([data-source-style]) .sl-markdown-content h4 { font-size: 1.1rem; }
+main:has([data-source-style^="doc"]) .sl-markdown-content .level-h2,
+main:has([data-source-style="legacy"]) .sl-markdown-content .level-h2 {
+	text-align: center;
+}
+main:has([data-source-style="doc-heavy_bowgun"]) .sl-markdown-content h2 {
+	font-size: 1.667rem;
+}
+main:has([data-source-style="legacy"]) .sl-markdown-content .level-h2 {
+	background: var(--sl-color-gray-6);
+	border-bottom: 2px solid var(--sl-color-accent-low);
+	padding: .6rem;
+	margin-block-start: 1.75rem;
+}
+main:has([data-source-style="legacy"]) .sl-markdown-content h2 { margin-top: 0; }
+
+/* Paragraph runs marked from the exported document, excluding captions,
+   lists, controls, equations and non-indented paragraphs. */
+.sl-markdown-content .source-indent > p {
+	text-indent: var(--indent);
+	margin-block: 0;
+}
+@media (min-width: 50rem) {
+	.sl-markdown-content .source-justify > p { text-align: justify; }
+}
+.sl-markdown-content .source-loop {
+	text-align: center;
+	font-size: 1.1rem;
+	line-height: 1.65;
+	text-underline-offset: .2em;
+	text-wrap: balance;
+}
+main:has([data-source-style]) .sl-markdown-content :is(ul,ol) {
+	padding-inline-start: clamp(1.25rem, 4vw, 2.5rem);
+}
+main:has([data-source-style]) .sl-markdown-content li > :is(ul,ol,p) { margin-block: .25rem; }
+main:has([data-source-style]) .sl-markdown-content li + li { margin-top: .35rem; }
+.sl-markdown-content .glaive-usage { color: var(--source-red); }
+main:has([data-source-style^="doc"]) .sl-markdown-content :is(th,td) {
+	border: 1px solid var(--sl-color-gray-4);
+	vertical-align: middle;
+	line-height: 1.4;
+}
+main:has([data-source-style^="doc"]) .sl-markdown-content th {
+	background: var(--sl-color-gray-6);
+	text-align: center;
+}
+main:has([data-source-style="doc-gunlance"]) .sl-markdown-content th,
+main:has([data-source-style="doc-hammer"]) .sl-markdown-content th {
+	background: #434343;
+	color: #f3f3f3;
+}
+main:has([data-source-style="doc-hunting_horn"]) .sl-markdown-content table:has(.horn-combo),
+main:has([data-source-style="doc-hunting_horn"]) .sl-markdown-content .media-figure:has(.horn-combo) {
+	inline-size: 100%;
+}
+.sl-markdown-content td:has(.horn-combo) { min-inline-size: 10rem; }
+.sl-markdown-content td:has(.horn-combo) + td { min-inline-size: 8rem; }
+.sl-markdown-content td:has(.horn-combo) ~ td:last-child { min-inline-size: 15rem; text-align: left; }

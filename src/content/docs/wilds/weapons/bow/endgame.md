@@ -87,79 +87,115 @@ If you're looking for the absolute best damage, the <strong>Gore</strong> builds
 
 ### Meta builds
 
-**Gogmazios 4P Mutual Hostility 2 Scorcher 1 Burst Boost 1**
+#### Gogmazios 4P Mutual Hostility 2 Scorcher 1 Burst Boost 1
 
 Gogmazios Greaves can be α or β
 
-Gogmazios 4P (Constitution 3)
+<details class="bow-build">
+<summary>Gogmazios 4P (Constitution 3)</summary>
 
 ![DPS set: Calamitous Angel with G. Rathalos Helm β, Gogmazios Mail β, G. Ebony Braces β, Gogmazios Coil α, Gogmazios Greaves and Agitator Charm III. Weakness Exploit 5, Peak Performance 5, Agitator 5.](/wilds/bow/images/bow-dps_build.webp)
 
 Gogmazios builds offer high elemental damage with lower affinity. Overall damage is very competitive while offering the best defensive tool in the game in the form of the <strong>Gogmazios Barrier</strong>. For more info, check the [skill notes page](https://mhwildsbow.com/#skills/mutual-hostility-2).
 
-Gogmazios 4P (Constitution 5)
+</details>
+
+<details class="bow-build">
+<summary>Gogmazios 4P (Constitution 5)</summary>
 
 ![Comfort set: Calamitous Angel with G. Ebony Helm β, Gogmazios Mail β, G. Rath Braces β, Gogmazios Coil α, Gogmazios Greaves and Agitator III. Weakness Exploit 5, Constitution 5, Stamina Surge 3.](/wilds/bow/images/bow-comfort_build.webp)
 
-Gogmazios 4P (God Charm)
+</details>
+
+<details class="bow-build">
+<summary>Gogmazios 4P (God Charm)</summary>
 
 ![Gogmazios 4P DPS with a God Charm: Constitution 5, Affinity EX instead of Attack III, Critical III weapon deco, Expert jewels in the talisman slots.](/wilds/bow/images/bow-gogma_dps_god_build_v3.webp)
 
-**Gore Magala Black Eclipse 1 Scorcher 1 Mutual Hostility 1**
+</details>
 
-Gore Magala (Constitution 2)
+#### Gore Magala Black Eclipse 1 Scorcher 1 Mutual Hostility 1
+
+<details class="bow-build">
+<summary>Gore Magala (Constitution 2)</summary>
 
 ![DPS set: Calamitous Angel with Sororal Earrings A, Gogmazios Mail B, G. Rath Braces B, Dahaad Shardcoil Y, Gogmazios Greaves and Weakness Exploit III talisman. Flawless jewels instead of Counter. Weakness Exploit 5, Agitator 5, Peak Performance 5, Adrenaline Rush 4, Constitution 2, Burst 1.](/wilds/bow/images/bow-gore_dps_build_v4.webp)
 
 Generally higher damage than the <strong>Gogmazios 4P</strong> build. Additionally, it gains more from a <strong>God Charm</strong>. Although the damage is slightly higher, you lose the <strong>Gogmazios Barrier</strong>.
 
-Gore Magala (Constitution 5)
+</details>
+
+<details class="bow-build">
+<summary>Gore Magala (Constitution 5)</summary>
 
 ![Comfort set: Calamitous Angel with Arkvulcan Helm Y, Gogmazios Mail B, G. Rath Braces B, Gore Coil A, Gogmazios Greaves and Agitator III talisman. Flawless jewels instead of Counter. Weakness Exploit 5, Agitator 5, Constitution 5, Peak Performance 5, Adrenaline Rush 3.](/wilds/bow/images/bow-gore_comfort_build_v3.webp)
 
-Gore Magala (God Charm)
+</details>
+
+<details class="bow-build">
+<summary>Gore Magala (God Charm)</summary>
 
 ![Gore Magala DPS with a God Charm: Sororal Earrings α, Gogmazios Mail β, G. Rathalos Vambraces β, Dahaad Shardcoil γ, Gogmazios Greaves α and a Spread/Agitator 1 charm. Agitator 5, Constitution 5, Weakness Exploit 5, Critical Boost 4, Peak Performance 4.](/wilds/bow/images/bow-gore_dps_god_build_v3.webp)
 
-**Gore/Soul Black Eclipse 1 Mutual Hostility 1 Lord's Soul**
+</details>
+
+#### Gore/Soul Black Eclipse 1 Mutual Hostility 1 Lord's Soul
 
 Any Gogmazios piece can be α or β
 
-Gore/Soul (Constitution 3)
+<details class="bow-build">
+<summary>Gore/Soul (Constitution 3)</summary>
 
 ![Gore/Soul, Constitution 3: Calamitous Angel with Sororal Earrings α, Gogmazios Mail α, Arkvulcan Vambraces γ, Dahaad Shardcoil γ, Gogmazios Greaves α and Weakness Exploit III talisman. Weakness Exploit 5, Agitator 5, Adrenaline Rush 4, Peak Performance 4, Constitution 3. Set bonuses Gogmapocalypse, Gore Magala's Tyranny, Lord's Soul.](/wilds/bow/images/bow-gore_souls_con3_build_v2.webp)
 
 Theoretically the <strong>highest damage build</strong> in the game, although the RNG to get this build is very difficult: you need both <strong>Lord's Soul</strong> and <strong>Gore Magala</strong> on the weapon, and you also need a <strong>God Charm</strong>. Also, only top-level players will be able to use this build at its peak. For average to below-average players, <strong>Scorcher</strong> will be a higher value set bonus than Lord's Soul.
 
-Gore/Soul (God Charm)
+</details>
+
+<details class="bow-build">
+<summary>Gore/Soul (God Charm)</summary>
 
 ![Gore/Soul, God Charm: the same build with a custom charm.](/wilds/bow/images/bow-gore_souls_god_build_v3.webp)
 
-**Convert Element Black Eclipse 1 Scorcher 1 Lord's Soul**
+</details>
 
-Convert Element (Constitution 3)
+#### Convert Element Black Eclipse 1 Scorcher 1 Lord's Soul
+
+<details class="bow-build">
+<summary>Convert Element (Constitution 3)</summary>
 
 ![Convert Element, Constitution 3: Calamitous Angel with Arkvulcan Helm γ, Arkvulcan Mail γ, G. Rath Braces β, Rathalos Coil β, Gore Greaves β and Agitator III talisman. Weakness Exploit 5, Agitator 5, Constitution 3, Antivirus 3, Counterstrike 3, Convert Element 3, Adrenaline Rush 2. Set bonuses Scorcher, Gore Magala's Tyranny, Lord's Soul.](/wilds/bow/images/bow-convert_element_con3_build_v2.webp)
 
 This build is made for <strong>Dragon matchups</strong>, excluding AT Arkveld. While it works well on AT Arkveld, we have more specific builds for him right under this one. Some notable matchups for this build are <strong>Rathalos</strong>, <strong>Rathian</strong> and <strong>Zoh Shia</strong>.
 
-Convert Element (Constitution 5)
+</details>
+
+<details class="bow-build">
+<summary>Convert Element (Constitution 5)</summary>
 
 ![Convert Element, Constitution 5: the same build with Tenderizer on the chest and Rathalos Vambraces β. Weakness Exploit 5, Constitution 5, Agitator 4, Antivirus 3, Counterstrike 3, Convert Element 3, Adrenaline Rush 2.](/wilds/bow/images/bow-convert_element_con5_build_v2.webp)
 
-**Anti-AT Arkveld Black Eclipse 1 Lord's Soul**
+</details>
+
+#### Anti-AT Arkveld Black Eclipse 1 Lord's Soul
 
 Any Gogmazios piece can be α or β
 
-Anti-AT Arkveld (DPS)
+<details class="bow-build">
+<summary>Anti-AT Arkveld (DPS)</summary>
 
 ![Anti-AT Arkveld DPS: Calamitous Angel &#40;Attack EX ×2, Attack III ×2, Affinity EX&#41; with Arkvulcan Helm γ, Gogmazios Mail β, Arkvulcan Vambraces γ, Gore Coil β, Gogmazios Greaves β and a Spread/Power Shots + Convert Element talisman. Constitution 5, Peak Performance 5, Weakness Exploit 5, Agitator 3, Antivirus 3, Adrenaline Rush 2, Flayer 2, Speed Eating 2. Set bonuses Gogmapocalypse, Gore Magala's Tyranny, Lord's Soul.](/wilds/bow/images/bow-anti_at_arkveld_dps_build_v2.webp)
 
 For the DPS version, we use the <strong>Convert Element 1</strong> charm, which can be difficult to get. If you don't have this charm, you can use the Comfort version of this build, which is very flexible and has <strong>Evade Window 2</strong>. While the Comfort build card shows a random charm, you can replace it with the <strong>Agitator III</strong> charm.
 
-Anti-AT Arkveld (Comfort)
+</details>
+
+<details class="bow-build">
+<summary>Anti-AT Arkveld (Comfort)</summary>
 
 ![Anti-AT Arkveld Comfort: Calamitous Angel with Arkvulcan Helm γ, Arkvulcan Mail γ, G. Rathalos Vambraces β, Gore Coil α, Rathalos Greaves β and a Spread/Power Shots + Agitator talisman. Constitution 5, Weakness Exploit 5, Agitator 3, Antivirus 3, Convert Element 3, Peak Performance 3, Evade Window 2, Blight Resistance 1. Set bonuses Arkveld's Hunger, Gore Magala's Tyranny, Rathalos's Flare, Lord's Soul.](/wilds/bow/images/bow-anti_at_arkveld_comfort_build_v2.webp)
+
+</details>
 
 ## Match-ups
 

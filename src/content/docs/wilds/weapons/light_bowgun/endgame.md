@@ -10,9 +10,13 @@ publication:
 
 ## 1. Build Guide Assumptions
 
+<div class="source-indent source-justify">
+
 This chapter of the guide assumes that you have, at a minimum, made it to HR100+ and completed the builds in Chapter 2. By this point, you should have at least a basic understanding of LBG’s mechanics and kit, as well as the ability to grind for any gear pieces or decos you may be missing.
 
 All builds in this guide will assume the use of the Village food buff (+5 raw), as well as the Powercharm (+6 raw, acquired by completing the “As Gatekeepers” Optional Quest from Rex in Suja.) Builds also assume the use of Mega Demondrug (+7 raw), Might Seed (+10 raw), and Demon Powder (+10 raw). Despite this assumption, builds will function without these buffs unless specifically stated. All builds assume the use of Corrupted Mantle when available.
+
+</div>
 
 ### 1.1 Skill Priority
 
@@ -70,13 +74,21 @@ Figure 1.1.2B, Elemental Armor Skill Priority Table
 
 ### 1.2 RNG Talismans
 
+<div class="source-indent source-justify">
+
 To upgrade from a craftable charm, an RNG talisman must gain a useful weapon skill for free while keeping the same armor skills (e.g. Tetrad Shot 1 + Max Might 2 + lvl 2 armor slot) or gain enough equivalent points of useful weapon skills to outweigh the loss of two points of an armor skill (e.g. Rapid Fire Up + Agitator 1 + lvl 1 weapon slot). Optimal charms will be listed in the Meta Build Guide section, but that exact charm is often not the only way to construct the same set. For example, a point of Agitator is typically interchangeable with a point of Burst and occasionally a point of Maximum Might or Coalescence. Because of this, there are too many possible talismans to list every useful combination, so you’ll have to use your best judgment based on what you have in your box. Use the skill priority section above as reference, and when in doubt, put your talismans into the [set searcher](https://mhwilds.wiki-db.com/sim/) and let it do the thinking for you.
+
+</div>
 
 ## 2. Elemental Weapons
 
 In Wilds, armor and weapon skills have been split. This means that armor sets for each element are no longer needed, and you will instead only need to switch your weapon and weapon deco setups. This section will detail the best craftable options for Bowguns of each element as well as explain the mechanics of crafting Artian weapons, which are currently the strongest options for elemental bowguns. (For raw guns, the armor sets in Section 3 for their respective ammos will feature the corresponding weapon).
 
+<div class="source-indent source-justify">
+
 Running two guns of the same element in each loadout is recommended, as Rapid-Fire gauge is not shared between guns. This means that switching weapons mid-hunt will effectively give an immediate gauge refresh, although the secondary gun will need to recharge for up to 4 minutes before doing this again. This allows Light Bowgun to output unparalleled damage without ever having to leave Rapid Fire mode, when used in tandem with Adhesive Ammo. Figure 2 shows the optimal gun choices for gun 1 and gun 2 (oops, all Gogmartians!). Their stat package vastly exceeds other weapons, while also having the ability to run Special Ammo Capacity on their 2nd Bowgun mod, which is crucial for maintaining Rapid Fire uptime.
+
+</div>
 
 <table>
 <tr><th></th><th>Gun 1</th><th>Gun 2</th></tr>
@@ -91,7 +103,11 @@ Figure 2, Best Bowguns Per Element
 
 ### 2.1 Craftable Bowgun Setups
 
+<div class="source-indent source-justify">
+
 The subsections in this section cover the craftable Bowgun options for each element and their recommended Decos. Decos are somewhat negotiable, but you should at a minimum be prioritizing:
+
+</div>
 
 - Element Attack 3
 
@@ -149,7 +165,11 @@ Bowgun Mods: Elemental Boost Magazine, Special Ammo Capacity
 
 <strong>Pending rewrite for Gogmartians.</strong>
 
+<div class="source-indent source-justify">
+
 Artian weapons are among the strongest options currently available for elemental builds in Wilds due to their potential for high stats combined with unrivaled slot economy. Artian weapons have to be forged using Artian parts, and have an RNG element in the form of reinforcement. While this may seem daunting at first, there are strategies that can be applied to make this a fairly simple process. This section will explain how to gather the materials and efficiently craft optimal Artian LBGs for each element.
+
+</div>
 
 #### 2.2.1 Forging Artian Weapons
 
@@ -157,7 +177,11 @@ Artian weapons are among the strongest options currently available for elemental
 
 Figure 2.2.1, the Artian Forging Interface
 
+<div class="source-indent source-justify">
+
 Artian weapons are forged at the smithy using parts obtained from hunting Tempered Monsters, of which there are four types:
+
+</div>
 
 - Tubes
 
@@ -207,21 +231,21 @@ Figure 2.2.3, “God Roll” Artian LBG
 
 Because Artian reinforcements are determined when the weapon is forged and not when the weapon is reinforced, this allows for a simple strategy to maximize return of your time, Artian parts, and reinforcement materials:
 
-- Save the game.
-
-- Forge an Artian LBG using useless parts. These include status, Affinity infusion, or dragon parts.
-
-- Reinforce the Artian you crafted.
-
-- If the reinforcement bonuses rolled aren’t usable, dismantle the weapon and repeat from Step 1.
-
-- If the reinforcement bonuses rolled are usable for a build, return to the title menu without saving and then craft an Artian LBG using 3 parts with the desired Element plus Attack infusions, and then reinforce it.
+1. Save the game.
+2. Forge an Artian LBG using useless parts. These include status, Affinity infusion, or dragon parts.
+3. Reinforce the Artian you crafted.
+   - If the reinforcement bonuses rolled aren’t usable, dismantle the weapon and repeat from Step 1.
+   - If the reinforcement bonuses rolled are usable for a build, return to the title menu without saving and then craft an Artian LBG using 3 parts with the desired Element plus Attack infusions, and then reinforce it.
 
 By repeating this process, you can quickly craft Artian weapons for each element.
 
 #### 2.2.4 Artian Decos
 
+<div class="source-indent source-justify">
+
 Because they have 3-3-3 deco slots, Artian weapons have better skill economy than any currently craftable Bowguns. This subsection offers a few different deco setups that can be employed depending on which decos you have available.
+
+</div>
 
 Bowgun Mods used  for Artian LBGs are Elemental Ammo Powder and Rapid Fire Magazine.
 
@@ -253,7 +277,11 @@ Figure 3.1B, Elemental God Build
 
 <strong>Dragon guns should be Attack Focus with 1x capEX, 2x atkEX, and 2x atk3.</strong>
 
+<div class="source-indent source-justify">
+
 Elemental ammo is the strongest choice against every single monster excluding non-AT Arkveld. The addition of Gogmazios’s ridiculously overtuned armor has only further cemented Elemental Ammo’s dominance at the top of the Wilds meta, and its access to Mutual Hostility’s one-shot protection makes it extremely easy and forgiving to use as well. Using raw ammo types for casual hunting is still viable and saves some hassle from material collection and mid-hunt ammo crafting, but you can expect your hunts to take 1.5-2x as long as they would with Element in most matchups. The mantle used is <strong>Corrupted Mantle</strong>.
+
+</div>
 
 The build shown is recommended because Elemental Absorption can activate reliably when i-framing attacks that have an elemental blight attached to them - only if Adrenaline Rush is also included on the build. Adrenaline Rush adds a hitbox detector to your character when dodging, and without it, Elemental Absorption requires you to actually get hit by a blight-inflicting attack. If this is interaction is not important to you, consider the following build variations which have their own respective upsides:
 
@@ -265,7 +293,11 @@ The build shown is recommended because Elemental Absorption can activate reliabl
 
 &#42;Azuz Meal brings this to Evade Window 5.
 
+<div class="source-indent source-justify">
+
 Figure 3.4C shows the best weapon choices for each element (oops, all Gog!).
+
+</div>
 
 <table>
 <tr><th></th><th>Gun 1</th><th>Gun 2</th></tr>
@@ -286,6 +318,8 @@ Figure 3.2A, Craftable Normal Ammo Build
 
 Figure 3.2A, God Charm Normal Ammo Build
 
+<div class="source-indent source-justify">
+
 Normal Ammo makes its triumphant return in Title Update 4. Multiple compounding buffs have made the ammo the highest DPS raw ammo while being comfortable and easy to execute. There’s just one catch, though: higher FPS corresponds to higher fire rate. This is technically true for all ammos but is minor enough to be ignored by all but the most hardcore speedrunners. For Normal, however, the difference is extremely pronounced: at 30 FPS, Normal Ammo shoots its rapid-fire volleys <strong>22% slower</strong> than at 60 FPS. At 90 FPS, it fires <strong>8%</strong> <strong>faster</strong>. Scaling has been documented as high as 150 FPS (only because the best contemporary hardware is largely incapable of running the game at framerates any higher). Below 40 FPS, Pierce Ammo may outperform in some matchups.
 
 The Peak Performance in the set is not something you need to go out of your way to maintain. Simply play as usual; against the hardest monsters in the game, you’ll typically need to heal after taking one hit anyway (i.e., everything 2-shots you). If you haven’t already, now is a great time to switch from using Mega Potions to Max Potions (+ mats in pouch to craft more via the Radial Menu). <strong>DO NOT RELY ON 2PC ARK TO HEAL YOU. IT SUCKS. </strong>It is ONLY good at healing off the VERY SMALL amount of Corrupted Mantle chip you will incur towards the beginning of the hunt, which is one of the few times LBG actually takes chip damage that it can safely ignore without risking the next monster attack being lethal. Don’t forget that Atk Focus Gogmartian has Recovery Ammo, which you can shoot at your feet for a quick &#126;30% heal. Peak Performance was calculated at 80% uptime with this set for it to be at the top of the meta, which means you can ignore it for one minute out of every five, with any further uptime being a bonus. If you find your Peak uptime to be lower, consult the Alternative Builds section for a competitive non-peak reliant Normal build (albeit more RNG-intensive, with GoreSoul being a requirement as opposed to just Gore).
@@ -293,6 +327,8 @@ The Peak Performance in the set is not something you need to go out of your way 
 Against Rey Dau, Gypceros, and Yian Kut-Ku, Normal Ammo can almost equal Elemental Ammo’s DPS when playing at 60+ FPS, thanks to their excellent raw hitzones. (If playing at 35 FPS, Elemental wins convincingly.)
 
 The mantle used is <strong>Corrupted</strong><strong> Mantle</strong>.
+
+</div>
 
 ### 3.3 Pierce Ammo
 
@@ -302,9 +338,13 @@ The mantle used is <strong>Corrupted</strong><strong> Mantle</strong>.
 
 Pierce is a competitive ammo type in Title Update 4, thanks to the incredible Gogmartian base raw, a clip size of 6, and the overarching buffs to Rapid-Fire mode and Adhesive ammo. Its gameplay loop consists of chaining Burst Steps, resulting in an extremely mobile playstyle.
 
+<div class="source-indent source-justify">
+
 The Peak Performance in the set is not something you need to go out of your way to maintain. Simply play as usual; against the hardest monsters in the game, you’ll typically need to heal after taking one hit anyway (i.e., everything 2-shots you). If you haven’t already, now is a great time to switch from using Mega Potions to Max Potions (+ mats in pouch to craft more via the Radial Menu). <strong>DO NOT RELY ON 2PC ARK TO HEAL YOU. IT SUCKS. </strong>It is ONLY good at healing off the VERY SMALL amount of Corrupted Mantle chip you will incur towards the beginning of the hunt, which is one of the few times LBG actually takes chip damage that it can safely ignore without risking the next monster attack being lethal. Peak Performance was calculated at 80% uptime with this set for it to be at the top of the meta, which means you can ignore it for one minute out of every five, with any further uptime being a bonus.
 
 The mantle used is <strong>Corrupted</strong><strong> Mantle.</strong>
+
+</div>
 
 ### 3.4 Spread Ammo
 
@@ -312,11 +352,15 @@ The mantle used is <strong>Corrupted</strong><strong> Mantle.</strong>
 
 Figure 3.4B, God Charm Spread Ammo Build
 
+<div class="source-indent source-justify">
+
 <strong>Eat for Azuz Meal (Tumbler Hi). </strong>This acts as 3 additional points of evade window.
 
 Spread is a powerful raw ammo type. However, due to the high recoil, it is also the most dangerous to play. It is best suited for aggressive matchups which allow for constant Bladescale Loading procs. It is simply too powerful a skill to forfeit, even with Gogmartians being able to run spread ammo with vastly higher raw.
 
 The Mantle used is <strong>Corrupted Mantle, </strong>but <strong>Evasion Mantle</strong> is also viable.
+
+</div>
 
 ## 4. Alternative Builds
 
@@ -346,7 +390,11 @@ Don’t have your optimal Gog rolls yet but still want to use your shiny new Gog
 
 Figure 5.1, Budget Elemental
 
+<div class="source-indent source-justify">
+
 Every 3rd roll, every 4th Burst Step, or some combination thereof will afflict the player with Bubbleblight, which results in a free coalescence proc every 30 seconds. Make sure to get Bubbleblight on yourself every 30 seconds or so to maximize Coalescence uptime.
+
+</div>
 
 ### 5.2 Budget Normal
 
@@ -410,6 +458,8 @@ Figure 6.2, Matchup Table
 
 ## 7. I’ve Been Away. What’s Changed?
 
+<div class="source-indent source-justify">
+
 Title Update 1 brought us two new guns, a major nerf to the corrupted mantle and three new armor sets. The Corrupted Mantle nerf means Focus is now more useful than ever before on elemental builds, as it allows normal chasers to fill the gauge in three clips instead of four <strong>(editor’s note: normal chasers are no longer considered optimal for element)</strong>. With this emphasis on Focus 3 for elemental sets, Artian bowguns are still the best for element. However, the Zoh Shia and Mizu guns are the best craftable options for fire, water, and thunder. The new armor brought slight improvements to meta sets. After TU1, Light Bowgun was still one of the strongest weapons in the game. However, it could fall slightly behind Heavy Bowgun in some Elemental matchups.<br /><br />        Title update 1.5 buffed Normal and Spread ammo. The buff to Spread ammo was particularly significant. Pierce ammo was changed to charge RF gauge slower. Overall, Spread became stronger than Pierce, albeit with a risky playstyle. Elemental ammo got a slight rework. Its maximum ticks were reduced to  6 (previously 7), but gained an increased modifier (from 0.55 to 0.58). <br /><br />        Title Update 2 brought 2 new guns, a new Spread gun and a new Thunder gun. The Seregios gun is the new best spread gun. The Lagiacrus gun is the best craftable thunder gun. They also come with new armor pieces that have niche uses.
 
 Title Update 2.5 increased LBG’s elemental damage by 3%. It also adjusted Ballistics values for raw ammo, and in particular, finally enabled Spread to have point-blank shots at Ballistics 2. The update also introduced RNG talismans, which improved LBG’s damage ceiling by 2-5%. The rates are nowhere near as bad as in Rise. Finally, it added the ability for status ammos to regen gauge at varying rates depending on the type, which enables poison to refill the rapid fire gauge in a mere 5-6 seconds, with exhaust trailing slightly behind.
@@ -417,6 +467,8 @@ Title Update 2.5 increased LBG’s elemental damage by 3%. It also adjusted Ball
 Title Update 3 introduced the Omega raid, whose armor does not affect LBG sets outside of niche resentment builds. It also featured no weapon balance changes. However, this is when poison/exhaust tech was actually added to the guide, despite it technically being discovered in TU2.5.  Arch-Tempered Nu Udra introduced some sidegrade sets that gain 2 points of Counterstrike in exchange for losing 2 points of Evade Window.
 
 Title Update 4 introduced Gogma Artians, whose superior stat packages and ability to count as pieces towards set bonuses and group skills swept the meta except <em>maybe </em>Spread (but have fun with the brutal RNG involved in making one normal, one pierce, and two of each element Gogmartian).  Normal received significant motion value buffs, and now Normal/Pierce/Spread are on roughly equal footing in terms of meta strength, with Normal being slightly better than Pierce, which is slightly better than Spread. But element is so strong now (thanks to 4pc Gog’s ridiculous set bonus) that everything except Arkveld is an element matchup.  Dragon ammo got significant buffs to its mid-hunt crafting yield, pierce tick rate, and range, making it a brutally powerful albeit limited ammo which shifts Gravios, the Raths, and Zoh Shia to dragon matchups (provided you bring a secondary gun of another appropriate element to use once you run out of Dragon). Adhesive ammo was changed to regen gauge during its explosion ticks, which proved to be so powerful that every gun runs Special Ammo Capacity if possible. Focus strikes now regenerate gauge when detonating wounds. Less Rapid Fire gauge is consumed per shot for all ammos. All this combined results in us being able to stay in Rapid Fire Mode almost indefinitely.
+
+</div>
 
 ## 8. FAQs
 

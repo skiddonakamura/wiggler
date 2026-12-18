@@ -18,10 +18,12 @@ Wilds Longsword is so fun and cool and exciting in this perfect game with no fla
 
 ### 2.1 Skill Priority
 
-Armor Skill Priority
+#### Armor Skill Priority
 
 <table>
-<tr><th>1</th><th>Weakness Exploit</th><th rowspan="3">All these Skills share two crucial things in common: They give affinity and they are on Armor.<br />Crit is very important for Longsword for not only damage but also Sharpness maintenance via Master’s Touch.</th></tr>
+<thead><tr><th>Priority</th><th>Skill</th><th>Notes</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>Weakness Exploit</td><td rowspan="3">All these Skills share two crucial things in common: They give affinity and they are on Armor.<br />Crit is very important for Longsword for not only damage but also Sharpness maintenance via Master’s Touch.</td></tr>
 <tr><td>1</td><td>Maximum Might</td></tr>
 <tr><td>1</td><td>2 Piece Gore + Antivirus 3</td></tr>
 <tr><td>1</td><td>Agitator</td><td>Less affinity than Wex, but also gives raw.</td></tr>
@@ -31,24 +33,32 @@ Armor Skill Priority
 <tr><td>2</td><td>Adrenaline Rush</td><td>Foresight Slash activates Adrenaline Rush which is a 10-30 Raw boost for 30 seconds. Does not refresh until the duration is over, so less reliable than Counterstrike.</td></tr>
 <tr><td>2</td><td>Coalescence</td><td>5-15% Element increase after curing a status.</td></tr>
 <tr><td>2</td><td>Burst 2-5</td><td>Adds 2/2/3/3 raw for lvl 2-5 and 2 ele per level, only worth for full element sets.</td></tr>
+</tbody>
 </table>
 
 Fig. 2.1A - Offensive Armor Skill Priority
 
-Weapon Skill Priority
+#### Weapon Skill Priority
 
 <table>
-<tr><th>1</th><th>Critical Boost 5</th><th>The strongest skill in the game for raw sets.</th></tr>
+<thead><tr><th>Priority</th><th>Skill</th><th>Notes</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>Critical Boost 5</td><td>The strongest skill in the game for raw sets.</td></tr>
 <tr><td>1</td><td>Master’s Touch</td><td>Extremely important sharpness management tool due to LS’s current optimal combo.</td></tr>
 <tr><td>2</td><td>Ele Attack 3</td><td>For Elemental sets only.</td></tr>
 <tr><td>2</td><td>Critical Elemental 3</td><td>+15% Elemental damage on critical hits. Only used for Full Elemental set.</td></tr>
+</tbody>
 </table>
 
 Fig. 2.1B - Weapon Skill Priority
 
 ### 2.2 Other Considerations
 
+<div class="source-indent">
+
 Food Skills:<br />First Slot: Meat as a base for food grants +2 Raw. <br />Second Slot: Caprice Meal (Hi) (Airy Egg) gives +15 Raw in random intervals during its duration, which lasts for 10 seconds each. Black Belt (Hi) (Droolshroom) reduces the stamina consumption of Foresight Slash. Paired with Constitution 3, this helps maintain Maximum Might.
+
+</div>
 
 Alternatively, Tumbler Meal (Mud and Turbid Shrimp) grant additional iframes on dodges. <br />Lastly, Moxie Meal (Specialty/Slid Garlic) can prevent one cart.
 
@@ -70,7 +80,7 @@ Cats max out at level 30.
 
 ## 3. Meta Build Guide
 
-#### 3.1 Weapon Recommendations
+### 3.1 Weapon Recommendations
 
 just go gog, craftables suck lmao
 
@@ -87,9 +97,9 @@ just go gog, craftables suck lmao
 
 Fig. 3.1A - Weapon Recommendations
 
-#### 3.2 Infusions, Reinforcements, and Skills
+### 3.2 Infusions, Reinforcements, and Skills
 
-##### 3.2.1 Raw
+#### 3.2.1 Raw
 
 ![3.2.1 Raw](/wilds/longsword/images/ls-7f8ff41ee02e.png)
 
@@ -99,7 +109,7 @@ While the above roll is optimal, it’s worth noting that having 1 affinity is f
 
 <strong>Gore + Lord’s Soul is no longer needed - just roll for Gore. </strong>
 
-##### 3.2.2 Full Element
+#### 3.2.2 Full Element
 
 ![3.2.2 Full Element](/wilds/longsword/images/ls-d714bff899ef.png)
 
@@ -107,49 +117,49 @@ Fig 3.2C - Full Element Infusions and Reinforcements
 
 Note that full element is only used for Odo, Grav, and Gog.  However, Anti-Gog requires rolling for Gog set bonus, not Gore.  The Group Skill does not matter.
 
-#### 3.3 Raw but it’s actually Element flavored
+### 3.3 Raw but it’s actually Element flavored
 
 Because Element comes at no cost on Artian/Gog, it is optimal to go for raw sets while matching element.
 
-##### 3.3.1 Gore/Guts
+#### 3.3.1 Gore/Guts
 
 ![3.3.1 Gore/Guts](/wilds/longsword/images/ls-87c554472b8d.png)
 
 Only requires rolling for Gore. A raw/status LS can be used instead, but keep in mind that element will be stronger on all matchups. For AT Arkveld specifically, go Dragon Element and slot Dragon Resistance 3. Blango Waist can also be swapped out for Lagi B, and Wex Charm for Agi to gain an extra lvl 1 slot. However, you lose the dragon resistance necessary for AT Arkveld.
 
-##### 3.3.2 Anti-Seregios
+#### 3.3.2 Anti-Seregios
 
 ![3.3.2 Anti-Seregios](/wilds/longsword/images/ls-a4ac4bf3b73b.png)
 
 Bleed Res 2 against Steve allows for nearly 100% Resentment uptime.
 
-##### 3.3.3 Anti-Guardian
+#### 3.3.3 Anti-Guardian
 
 ![3.3.3 Anti-Guardian](/wilds/longsword/images/ls-2ec97e2635be.png)
 
 Guardians don't stay enraged for long, so Wex is used over Agi.
 
-##### 3.3.4 Zoh Shia LS
+#### 3.3.4 Zoh Shia LS
 
 ![3.3.4 Zoh Shia LS](/wilds/longsword/images/ls-6133abcb0055.png)
 
 The best general use craftable LS. You can use this to farm for your first Gogmazios Longsword.
 
-#### 3.4 FULL ELEMENT
+### 3.4 FULL ELEMENT
 
-##### 3.4.1 Odogaron
+#### 3.4.1 Odogaron
 
 ![3.4.1 Odogaron](/wilds/longsword/images/ls-833796b4529f.png)
 
 Anti-Odogaron set. Odo is super weak to water, so investing in Element Attack/Critical Element will be more damage. Wex is used over Agi since Odo is a Guardian, and Dragon Res 3 is used to prevent Dragonblight.
 
-##### 3.4.2 Gravios
+#### 3.4.2 Gravios
 
 ![3.4.2 Gravios](/wilds/longsword/images/ls-4acdfc323458.png)
 
 Gravios is super weak to water as well, but Agi can be used.
 
-##### 3.4.3 Gogmazios
+#### 3.4.3 Gogmazios
 
 ![3.4.3 Gogmazios](/wilds/longsword/images/ls-7a96c2db6b57.png)
 
@@ -165,7 +175,7 @@ Fig. 4.0A - Meta matchup table
 
 ## 5. Meme Builds
 
-##### 5.1 CRIT DRAW
+### 5.1 CRIT DRAW
 
 ![5.1 CRIT DRAW](/wilds/longsword/images/ls-ec6840503b92.png)
 

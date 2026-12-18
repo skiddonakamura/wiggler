@@ -47,29 +47,21 @@ If you want to stick with raw weapons, blast is generally the best option, thoug
 
 ### RNG Charms
 
-The August update added a new RNG charm system. These charms allow you to potentially get more weapon skills. Aim for a level 1 weapon slot combined with skills like<b>Critical Eye 3</b>, <b>Offensive Guard 3</b>, <b>Master's Touch 1</b>, or <b>Razor Sharp 3</b> on the charm.
+The August update added a new RNG charm system. These charms allow you to potentially get more weapon skills. Aim for a level 1 weapon slot combined with skills like <b>Critical Eye 3</b>, <b>Offensive Guard 3</b>, <b>Master's Touch 1</b>, or <b>Razor Sharp 3</b> on the charm.
 
-- 🛡️
+- 🛡️ **Weapon 1 Slot**<br />
+  to fit a level of crit boost or element attack
 
-Weapon 1 Slot
-
-to fit a level of crit boost or element attack
-
-- 🗡️
-
-Weapon Skills
-
-All 3 levels of Critical Eye, Offensive Guard, Razor Sharp or  1 level of Master's Touch
+- 🗡️ **Weapon Skills**<br />
+  All 3 levels of Critical Eye, Offensive Guard, Razor Sharp or  1 level of Master's Touch
 
 This usually allows you to slot in more Crit Boost or get extra affinity from Critical Eye.
 
 For fights where you want <strong>Guard Up</strong> (Gogmazios, Zoh Shia, AT Nu Udra), drop Critical Eye first. A Guard Up 3 charm works well here since it's lower rarity and easier to roll. With combo decos like OFG or GU, you can also pick between Guard or Element Attack in the second slot depending on whether you want more comfort or damage.
 
-🦠
-
 ### Gorcher
 
-This is theoretically the highest damage set available. It utilizes <b>Lord's Soul</b> and <b>Bloodlust</b>to reach massive raw and affinity numbers. It maxes out every core skill Lance wants, and as a bonus, also unlocks Binding Counter and Scorcher.
+🦠 This is theoretically the highest damage set available. It utilizes <b>Lord's Soul</b> and <b>Bloodlust</b> to reach massive raw and affinity numbers. It maxes out every core skill Lance wants, and as a bonus, also unlocks Binding Counter and Scorcher.
 
 The Transcended Guardian Rathalos pieces are incredibly efficient, letting us max out the core skills and squeeze in a level of <b>Scorcher</b>, which got significant buffs in title update 4. It now deals fixed damage and has lower cooldown for procs, making it a powerful damage skill (even against fire resistant monsters).
 
@@ -85,39 +77,22 @@ Since the Gore armor is relatively skill inefficient but the series bonus is inc
 
 The Transcended Guardian Rathalos pieces round out the set, covering our remaining core skills and adding Scorcher on top.
 
-charm
+**Charm** · Any charm that maxes out a weapon skill (crit eye 3, master's touch 1, offensive guard 3) with a 1 slot works.
 
-Any charm that maxes out a weapon skill (crit eye 3, master's touch 1, offensive guard 3) with a 1 slot works.
-
-<strong>EFFECTIVE RAW</strong>
-
-⚔️
-
-557
-
-<strong>fire ELEMENT</strong>
-
-🔥
-
-51
-
-<strong>AVG AFFINITY</strong>
-
-🎯
-
-84%
-
-**SHARPNESS** · 210 white hits
+<dl class="lance-stats">
+  <div><dt>Effective raw</dt><dd><span aria-hidden="true">⚔️</span> 557</dd></div>
+  <div><dt>Fire element</dt><dd><span aria-hidden="true">🔥</span> 51</dd></div>
+  <div><dt>Avg affinity</dt><dd><span aria-hidden="true">🎯</span> 84%</dd></div>
+  <div><dt>Sharpness</dt><dd>210 white hits</dd></div>
+</dl>
 
 [open in mathhunter](https://www.mathhunter.ca/lance.html?id=aetherpike;fireattackinfusion;fireattackinfusion;fireattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;grathaloshelmbeta;dahaadshardmailgamma;grathalosvambracesbeta;dahaadshardcoilgamma;goregreavesbeta;criticaleye;3;?;0;?;0;criticaljeweliii;masteryjewel;guardianironwalljwl;tenderizerjewel;tenderizerjewel;?;mightyjewel;mightyjewel;?;chainjewel;mightyjewel;shockproofjewel;?;?;?;tenderizerjewel;sanejewel;sanejewel;criticaljewel;?;?;elementfocus;goremagalastyranny;lordssoul;2;;2;;;?)
 
-Note: The displayed EFR does not include the damage from Scorcher. Although the number appears lower than other sets, Scorcher 1 adds around <strong>2-3% more effective damage</strong>in theory, and even more in practice.
-
-🔥
+Note: The displayed EFR does not include the damage from Scorcher. Although the number appears lower than other sets, Scorcher 1 adds around <strong>2-3% more effective damage</strong> in theory, and even more in practice.
 
 ### Scorcher
 
-You can also fully lean into <b>Scorcher</b> and reach level 2 by running 3 pieces of G. Rathalos and 1 point on your weapon. Since Scorcher deals fixed damage, it's great against monsters with bad raw hitzones (like Gore). It also scales with fire damage and the monster's fire weakness, making it able to outdamage Gorcher in certain matchups.
+🔥 You can also fully lean into <b>Scorcher</b> and reach level 2 by running 3 pieces of G. Rathalos and 1 point on your weapon. Since Scorcher deals fixed damage, it's great against monsters with bad raw hitzones (like Gore). It also scales with fire damage and the monster's fire weakness, making it able to outdamage Gorcher in certain matchups.
 
 The tradeoff is lower overall affinity, which means faster sharpness loss. The math gets complicated quickly. There are a lot of variables at play: monster hitzone values, hit uptime, internal skill cooldowns, and more. That said, Gorcher tends to be the more consistent choice across most matchups, whereas Full Scorcher shines against monsters with low raw hitzone values or when your hit uptime drops.
 
@@ -131,37 +106,20 @@ The new AT Jin pieces allow us to easily max out Agitator and get Binding Counte
 
 We use the 3 most efficient G. Rathalos pieces and together with the point from the weapon we unlock Scorcher 2
 
-charm
+**Charm** · Any charm that maxes out a weapon skill (crit eye 3, master's touch 1, offensive guard 3) with a 1 slot works.
 
-Any charm that maxes out a weapon skill (crit eye 3, master's touch 1, offensive guard 3) with a 1 slot works.
-
-<strong>EFFECTIVE RAW</strong>
-
-⚔️
-
-536
-
-<strong>fire ELEMENT</strong>
-
-🔥
-
-51
-
-<strong>AVG AFFINITY</strong>
-
-🎯
-
-81%
-
-**SHARPNESS** · 180 white hits
+<dl class="lance-stats">
+  <div><dt>Effective raw</dt><dd><span aria-hidden="true">⚔️</span> 536</dd></div>
+  <div><dt>Fire element</dt><dd><span aria-hidden="true">🔥</span> 51</dd></div>
+  <div><dt>Avg affinity</dt><dd><span aria-hidden="true">🎯</span> 81%</dd></div>
+  <div><dt>Sharpness</dt><dd>180 white hits</dd></div>
+</dl>
 
 [open in mathhunter](https://www.mathhunter.ca/lance.html?id=aetherpike;fireattackinfusion;fireattackinfusion;fireattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;grathaloshelmbeta;dahaadshardmailgamma;grathalosvambracesbeta;dahaadshardcoilgamma;grathalosgreavesbeta;criticaleye;3;?;0;?;0;criticaljeweliii;masteryjewel;guardianironwalljwl;tenderizerjewel;tenderizerjewel;?;mightyjewel;mightyjewel;?;chainjewel;mightyjewel;shockproofjewel;?;?;?;flayerjewel;?;?;criticaljewel;?;?;elementfocus;rathalossflare;lordssoul;2;;2;;2;?)
 
-💸
-
 ### Poverty Scorcher
 
-This set does <b>not require any skills</b> on your Gogma weapon, it works right out of the box. Because of this restriction, we can't run Bloodlust, so the focus is on getting <b>Lord's Soul</b> and <b>Scorcher</b> instead.
+💸 This set does <b>not require any skills</b> on your Gogma weapon, it works right out of the box. Because of this restriction, we can't run Bloodlust, so the focus is on getting <b>Lord's Soul</b> and <b>Scorcher</b> instead.
 
 We use 2 AT Jin Dahaad pieces to unlock <b>Binding Counter</b>, and the new AT Arkveld legs to activate Lord's Soul. As an easy optional upgrade, rolling for <b>Arkveld's Hunger</b> on your weapon gives you some nice healing since you're already running the legs anyway.
 
@@ -173,41 +131,22 @@ We use 2 AT jin pieces and 1 AT arkveld piece to max out Agitator, Weakness Expl
 
 Then we use 2 transcended Guardian Rathalos to round out the set and add Scorcher.
 
-optional
+**Optional** · The build works without any weapon skills. Rolling for Arkveld's Hunger is an easy upgrade since you're already running the AT Arkveld legs, but it's not required.
 
-The build works without any weapon skills. Rolling for Arkveld's Hunger is an easy upgrade since you're already running the AT Arkveld legs, but it's not required.
+**Charm** · Any charm that maxes out a weapon skill (crit eye 3, master's touch 1, offensive guard 3) with a 1 slot works.
 
-charm
-
-Any charm that maxes out a weapon skill (crit eye 3, master's touch 1, offensive guard 3) with a 1 slot works.
-
-<strong>EFFECTIVE RAW</strong>
-
-⚔️
-
-532
-
-<strong>fire ELEMENT</strong>
-
-🔥
-
-51
-
-<strong>AVG AFFINITY</strong>
-
-🎯
-
-69%
-
-**SHARPNESS** · 160 white hits
+<dl class="lance-stats">
+  <div><dt>Effective raw</dt><dd><span aria-hidden="true">⚔️</span> 532</dd></div>
+  <div><dt>Fire element</dt><dd><span aria-hidden="true">🔥</span> 51</dd></div>
+  <div><dt>Avg affinity</dt><dd><span aria-hidden="true">🎯</span> 69%</dd></div>
+  <div><dt>Sharpness</dt><dd>160 white hits</dd></div>
+</dl>
 
 [open in mathhunter](https://www.mathhunter.ca/lance.html?id=aetherpike;fireattackinfusion;fireattackinfusion;fireattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;grathaloshelmbeta;dahaadshardmailgamma;grathalosvambracesbeta;dahaadshardcoilgamma;arkvulcangreavesgamma;criticaleye;3;?;0;?;0;criticaljeweliii;masteryjewel;guardianironwalljwl;tenderizerjewel;tenderizerjewel;?;mightyjewel;mightyjewel;?;chainjewel;mightyjewel;shockproofjewel;?;?;?;tenderizerjewel;chainjewel;?;criticaljewel;?;?;elementfocus;arkveldshunger;?;2;;2;;;?)
 
-❤️‍🩹
-
 ### Comfy Healing
 
-This is essentially the same set as Gorcher, with the same armor pieces and core damage skills, but instead of Scorcher we run <b>Arkveld's Hunger</b> for constant healing. It also only needs <b>1 skill on the weapon</b> (just Gore for the series bonus), since Lord's Soul is already covered by the armor. That makes it significantly less demanding to roll than Gorcher.
+❤️‍🩹 This is essentially the same set as Gorcher, with the same armor pieces and core damage skills, but instead of Scorcher we run <b>Arkveld's Hunger</b> for constant healing. It also only needs <b>1 skill on the weapon</b> (just Gore for the series bonus), since Lord's Soul is already covered by the armor. That makes it significantly less demanding to roll than Gorcher.
 
 Arkveld's Hunger works similarly to Whiteflame Torrent or Scorcher: after 5 hits (with an internal cooldown), you heal for a small amount (6 HP at level 1, 10 HP at level 2).
 
@@ -225,37 +164,20 @@ The 2 AT Arkveld pieces unlock Arkveld's Hunger, while the 2 Jin Dahaad pieces g
 
 A single point of Gore on the weapon and the Gore Greaves round out the remaining core skills.
 
-charm
+**Charm** · Any charm that maxes out a weapon skill (crit eye 3, master's touch 1, offensive guard 3) with a 1 slot works.
 
-Any charm that maxes out a weapon skill (crit eye 3, master's touch 1, offensive guard 3) with a 1 slot works.
-
-<strong>EFFECTIVE RAW</strong>
-
-⚔️
-
-557
-
-<strong>fire ELEMENT</strong>
-
-🔥
-
-51
-
-<strong>AVG AFFINITY</strong>
-
-🎯
-
-84%
-
-**SHARPNESS** · 210 white hits
+<dl class="lance-stats">
+  <div><dt>Effective raw</dt><dd><span aria-hidden="true">⚔️</span> 557</dd></div>
+  <div><dt>Fire element</dt><dd><span aria-hidden="true">🔥</span> 51</dd></div>
+  <div><dt>Avg affinity</dt><dd><span aria-hidden="true">🎯</span> 84%</dd></div>
+  <div><dt>Sharpness</dt><dd>210 white hits</dd></div>
+</dl>
 
 [open in mathhunter](https://www.mathhunter.ca/lance.html?id=aetherpike;fireattackinfusion;fireattackinfusion;fireattackinfusion;attackboostex;attackboostex;attackboostiii;attackboostiii;sharpnessammoboostex;arkvulcanhelmgamma;dahaadshardmailgamma;arkvulcanvambracesgamma;dahaadshardcoilgamma;goregreavesbeta;criticaleye;3;?;0;?;0;guardianironwalljwl;masteryjewel;criticaljeweliii;mightyjewel;shockproofjewel;?;mightyjewel;mightyjewel;?;sanejewel;sanejewel;?;recoveryjewel;?;?;chainjewel;recoveryjewel;recoveryjewel;criticaljewel;?;?;elementfocus;goremagalastyranny;?;;;;;;?)
 
-🔱
-
 ### Anti Gogmazios
 
-Gogmazios has an extreme dragon weakness in phase 3, making it one of the few matchups where going full element is clearly worth it. Running 4 Gogmazios pieces unlocks <b>Mutual Hostility</b> level 2, which gives a massive element boost while the monster is enraged. You also get a temporary shield, making some of his scarier one-shot attacks much more manageable.
+🔱 Gogmazios has an extreme dragon weakness in phase 3, making it one of the few matchups where going full element is clearly worth it. Running 4 Gogmazios pieces unlocks <b>Mutual Hostility</b> level 2, which gives a massive element boost while the monster is enraged. You also get a temporary shield, making some of his scarier one-shot attacks much more manageable.
 
 Since Gogmazios weapons require materials that only drop from this fight, crafting a dedicated dragon weapon makes sense once you're farming him regularly. For the build to work you only need Gore on the weapon, which is more forgiving to roll than a fully optimized Gorcher setup. With element reinforcements (2x Element EX, 2x Element II), you're looking at around 20% more damage in phase 3 compared to Gorcher.
 
@@ -269,33 +191,16 @@ We use 4 Gogmazios pieces to unlock Mutual Hostility 2.
 
 The Nadia head piece gives us the second point of Bloodlust, with the first coming from the weapon.
 
-sharpness
+**Sharpness** · Because of the phase transitions, it's very easy to sharpen so we rather use Razor Sharp Combo Deco to max out the elemental attack
 
-Because of the phase transitions, it's very easy to sharpen so we rather use Razor Sharp Combo Deco to max out the elemental attack
+**Charm** · Any charm that maxes out a weapon skill (crit eye 3, razor sharp 3, offensive guard 3) with a 1 slot works.
 
-charm
-
-Any charm that maxes out a weapon skill (crit eye 3, razor sharp 3, offensive guard 3) with a 1 slot works.
-
-<strong>EFFECTIVE RAW</strong>
-
-⚔️
-
-401
-
-<strong>dragon ELEMENT</strong>
-
-🐉
-
-146
-
-<strong>AVG AFFINITY</strong>
-
-🎯
-
-62%
-
-**SHARPNESS** · 140 white hits
+<dl class="lance-stats">
+  <div><dt>Effective raw</dt><dd><span aria-hidden="true">⚔️</span> 401</dd></div>
+  <div><dt>Dragon element</dt><dd><span aria-hidden="true">🐉</span> 146</dd></div>
+  <div><dt>Avg affinity</dt><dd><span aria-hidden="true">🎯</span> 62%</dd></div>
+  <div><dt>Sharpness</dt><dd>140 white hits</dd></div>
+</dl>
 
 [open in mathhunter](https://www.mathhunter.ca/lance.html?id=aetherpike;dragonattackinfusion;dragonattackinfusion;dragonattackinfusion;elementboostex;elementboostex;elementboostii;elementboostii;sharpnessammoboostex;sororalearringsalpha;gogmaziosmailalpha;gogmaziosvambracesalpha;gogmazioscoilalpha;gogmaziosgreavesalpha;criticaleye;3;?;0;?;0;shielddragonjwl;rzrsharpdragonjwl;critelemdragonjwl;chainjewel;sanejewel;sanejewel;throttlejewel;phoenixjewel;?;mightyjewel;sanejewel;?;phoenixjewel;?;?;chainjewel;phoenixjewel;?;expertjewel;?;?;elementfocus;goremagalastyranny;?;;;;;;?)
 
@@ -307,15 +212,17 @@ In phases 1 and 2 run <strong>Mind's Eye</strong> on your fire set. In phase 3, 
 
 ### Introduction
 
-Note: If you have trouble seeing the contents of an image, click the link for better visual clarity:<br /><strong><br /></strong>The endgame for Wilds is Elemental Gogmazios weapons combined with Arch Tempered Monsters, so this will assume you can craft their armor and have engaged with the Gogmazios Artian System. Make sure to match the elemental weakness of the monster you are fighting. <br /><br />Note that while most rolls work for Gogmazios weapons as long as you roll at least +50 Sharpness, Affinity rolls are very much not desired due to our ability to reach 100% affinity through skills instead. <br /><br />For all sets, you can trade in Mastery Jewel or Crit Jewel for Razor Sharp/Ironwall or Ironwall decoration respectively, trading in some sharpness/damage for an extra level of comfort. One slot recommendations are Recovery Speed 3 + Immunizers or Speed Eating. Also don't forget Shockproof for Multiplayer sets.<br /><br />Recovery Speed 3 + Immunizer interaction is especially worthy of note in Wilds due to the buffs Immunizers received compared to past games. The first change was that the rate of healing was increased from 2x to 3x healing of red health. The second change was that the healing starts applying immediately when you receive red health. In past games, the healing only applied when you were not in a knockdown state. Thanks to these buffs, and thanks to the fact that Immunizers multiplicatively stack with Recovery Speed 3, you'll heal red health 12x as fast as soon as you take any kind of damage. <br /><br />Also for all sets, the preferred offensive mantle is still the Corrupted Mantle, as it gives an additional hit for Mid Thrusts, Triple Thrust, Perfect Guard, and Return Thrust. Defensive options include Mending Mantle for the increased healing capabilities.<br />
+Note: If you have trouble seeing the contents of an image, click the link for better visual clarity:<br /><strong><br /></strong> The endgame for Wilds is Elemental Gogmazios weapons combined with Arch Tempered Monsters, so this will assume you can craft their armor and have engaged with the Gogmazios Artian System. Make sure to match the elemental weakness of the monster you are fighting. <br /><br />Note that while most rolls work for Gogmazios weapons as long as you roll at least +50 Sharpness, Affinity rolls are very much not desired due to our ability to reach 100% affinity through skills instead. <br /><br />For all sets, you can trade in Mastery Jewel or Crit Jewel for Razor Sharp/Ironwall or Ironwall decoration respectively, trading in some sharpness/damage for an extra level of comfort. One slot recommendations are Recovery Speed 3 + Immunizers or Speed Eating. Also don't forget Shockproof for Multiplayer sets.<br /><br />Recovery Speed 3 + Immunizer interaction is especially worthy of note in Wilds due to the buffs Immunizers received compared to past games. The first change was that the rate of healing was increased from 2x to 3x healing of red health. The second change was that the healing starts applying immediately when you receive red health. In past games, the healing only applied when you were not in a knockdown state. Thanks to these buffs, and thanks to the fact that Immunizers multiplicatively stack with Recovery Speed 3, you'll heal red health 12x as fast as soon as you take any kind of damage. <br /><br />Also for all sets, the preferred offensive mantle is still the Corrupted Mantle, as it gives an additional hit for Mid Thrusts, Triple Thrust, Perfect Guard, and Return Thrust. Defensive options include Mending Mantle for the increased healing capabilities.<br />
 
 ### Skill Priority for Charm/Weapon Decos
 
-<strong>Skill Priority for Charm/Weapon Decos: (Ordered)</strong><br /><br />Don't worry if you can't perfectly match the charm in the provided sets. Just work your way down the list in regards to weapon decorations and you will be fine.<br />
+**Ordered by priority**
+
+Don't worry if you can't perfectly match the charm in the provided sets. Just work your way down the list in regards to weapon decorations and you will be fine.<br />
 
 ### Offensive Guard
 
-<br /><strong>Offensive Guard: </strong>The single most important weapon skill for Lance, granting us an additional 15% damage at lv 3 for a well-timed block. With how many different ways we can trigger this skill, as well as the very lenient timing, we will have a very high uptime of this skill. <br /><br /><strong>Sharpness Reduction:</strong> (Masters Touch or Razor Sharp)<br />With how important White Sharpness is for damage, we want to keep it as long as we can before we have to Sharpen. Masters Touch is good for high affinity builds, Razor Sharp is better for lower affinity builds or running Minds Eye, or if you want an extra level of guard thx to the Razor Sharp/Guard combo decoration. <br /><br /><strong>Critical Boost: </strong>Increases the default damage multiplier when landing a critical hit. This skill is a primary reason why we aim for 100% affinity/crit chance by any means. A simple but effective damage boost<br /><br /><strong>Critical Eye: </strong>A simple but effective way to boost our affinity, even if it is low impact. <br /><br /><strong>Minds Eye: </strong>A situational skill, but when it comes into play, it does the job well, having higher effectiveness than Critical Eye. The 30% damage bonus to parts with a hitzone value of under 45 cannot be understated. Very useful vs:<br /><br />        <strong>Gore Magala:</strong> Only his tiny head is immune to Mind's Eye.<br />        <strong>Arch Tempered Rey Dau: </strong>Often forces you to attack his legs due to his lingering lightning hitboxes covering him. <br />        <br />        <strong>Omega’s Nerscyllas:</strong> Gotta clear the DPS check during the big fight or the quest is practically failed. Amidst all of the chaos, you may find it's hard to consistently hit its good hitzones. <br /><br />        <strong>Lagicrus: </strong>You might be attacking his legs more than his head and chest, though if you can consistently hit his weak points, no need to bring Minds Eye at all.<br /><br />        <strong>Mizutsune:</strong> May often be attacking his forelegs rather than his head.<br />        <strong>Gogmazios during Phase 1:</strong> His massive body and how he moves around a lot means you can be hitting parts other than his Head and Wingarms.
+The single most important weapon skill for Lance, granting us an additional 15% damage at lv 3 for a well-timed block. With how many different ways we can trigger this skill, as well as the very lenient timing, we will have a very high uptime of this skill. <br /><br /><strong>Sharpness Reduction:</strong> (Masters Touch or Razor Sharp)<br />With how important White Sharpness is for damage, we want to keep it as long as we can before we have to Sharpen. Masters Touch is good for high affinity builds, Razor Sharp is better for lower affinity builds or running Minds Eye, or if you want an extra level of guard thx to the Razor Sharp/Guard combo decoration. <br /><br /><strong>Critical Boost: </strong> Increases the default damage multiplier when landing a critical hit. This skill is a primary reason why we aim for 100% affinity/crit chance by any means. A simple but effective damage boost<br /><br /><strong>Critical Eye: </strong> A simple but effective way to boost our affinity, even if it is low impact. <br /><br /><strong>Minds Eye: </strong> A situational skill, but when it comes into play, it does the job well, having higher effectiveness than Critical Eye. The 30% damage bonus to parts with a hitzone value of under 45 cannot be understated. Very useful vs:<br /><br />        <strong>Gore Magala:</strong> Only his tiny head is immune to Mind's Eye.<br />        <strong>Arch Tempered Rey Dau: </strong> Often forces you to attack his legs due to his lingering lightning hitboxes covering him. <br />        <br />        <strong>Omega’s Nerscyllas:</strong> Gotta clear the DPS check during the big fight or the quest is practically failed. Amidst all of the chaos, you may find it's hard to consistently hit its good hitzones. <br /><br />        <strong>Lagicrus: </strong> You might be attacking his legs more than his head and chest, though if you can consistently hit his weak points, no need to bring Minds Eye at all.<br /><br />        <strong>Mizutsune:</strong> May often be attacking his forelegs rather than his head.<br />        <strong>Gogmazios during Phase 1:</strong> His massive body and how he moves around a lot means you can be hitting parts other than his Head and Wingarms.
 
 The provided sets assume ideal Gogmazios RNG rolls as well as a standard RNG charm. As said in the previous section, don't worry about getting everything ideal, there is plenty of wiggle room for you to play around with. <br /><br />The only real requirements here from Gogmazios rolls are the set bonus skills and at least +50 Sharpness from all rolls combined, both of which are already a daunting task given you have to do it 5-6 times. (1 for every element + Blast) <br /><br />It might be better for you to make the Blast Lance first to have a general set, then Fire, Thunder, and Dragon, then Ice, and finally Water so you can match elemental weaknesses. <br /><br />Attack rolls are better than Element rolls but both are perfectly fine for elemental sets. The only real bad rolls are affinity rolls as we already have plenty of sources for affinity, as well as three or more Sharpness rolls. Element rolls on a Status Lance are also bad. <br /><br />Elemental sets assume an elemental focus, while Raw sets assume an attack focus. <br /><strong><br />If you are unable to get a good RNG charm, Weakness Exploit 3 and Latent Power 3 craftable charms, from AT Arkveld and AT Rey Dau respectively, are only slightly worse than a Critical Eye 3 + 1 weapon slot charm. Make sure Weakness Exploit is maxed out.</strong>
 
@@ -359,7 +266,9 @@ A modified 4 pc AT Arkveld comfortable set to use vs Omega and Gogmazios, due to
 
 ![Lance](/wilds/lance/images/sy-4c8cb4c7ac57.png)
 
-Preface from the Author
+Fig. 0.0 - Your new endgame
+
+**Preface from the Author**
 
 Hello. My name is Syltphademus. I have no particular accomplishments to my name other than a massive amount of free time and a crippling need to do math calculations in Google Sheets. Given the lack of any real endgame guides so far, I chose to make this for myself and then share it when enough people asked for it.
 
@@ -369,7 +278,7 @@ And if it wasn’t obvious, <strong>SPOILERS AHEAD</strong>
 
 ### 1. Build Guide Assumptions
 
-All Sets listed below assume that players have a general understanding of how to play Lance and relative matchup knowledge. It also assumes the player has reached HR 41 and unlocked all available monsters to hunt. It does <strong>not </strong>take into account speedrunning or deliberately abusing certain mechanics in order to achieve better damage or uptime on skills.
+All Sets listed below assume that players have a general understanding of how to play Lance and relative matchup knowledge. It also assumes the player has reached HR 41 and unlocked all available monsters to hunt. It does <strong>not </strong> take into account speedrunning or deliberately abusing certain mechanics in order to achieve better damage or uptime on skills.
 
 Due to the nature of Wilds’ skill system, this guide will be split between Armor and Weapons. All weapons can go with any armor set, and any exceptions will be noted.
 

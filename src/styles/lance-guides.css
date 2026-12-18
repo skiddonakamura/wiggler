@@ -1,0 +1,65 @@
+/* Keep each J9 example's measurements, clip and inputs together. */
+.sl-markdown-content .lance-combo {
+	container-type: inline-size;
+	border: 1px solid var(--sl-color-hairline);
+	border-radius: .65rem;
+	padding: clamp(.75rem, 2vw, 1.25rem);
+}
+
+.sl-markdown-content .lance-tags {
+	display: flex;
+	flex-wrap: wrap;
+	gap: .45rem;
+}
+
+.sl-markdown-content .lance-tags span {
+	margin: 0;
+	padding: .15rem .65rem;
+	background: var(--sl-color-accent-low);
+	color: var(--sl-color-accent-high);
+	font-size: var(--sl-text-sm);
+	border-radius: 1rem;
+}
+
+.sl-markdown-content .lance-stats {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(min(100%, 8rem), 1fr));
+	gap: .5rem;
+}
+
+.sl-markdown-content .lance-stats > div {
+	margin: 0;
+	padding: .65rem;
+	background: var(--sl-color-bg-nav);
+	border-inline-start: .2rem solid var(--sl-color-accent);
+}
+
+.sl-markdown-content .lance-stats dt {
+	font-size: var(--sl-text-sm);
+	color: var(--sl-color-gray-2);
+}
+
+.sl-markdown-content .lance-stats dd {
+	margin: 0;
+	font-weight: 600;
+	font-variant-numeric: tabular-nums;
+}
+
+.sl-markdown-content .lance-stats small {
+	color: var(--sl-color-gray-2);
+	margin-inline-start: .3rem;
+	font-weight: 400;
+}
+
+@container (min-width: 36rem) {
+	.sl-markdown-content .lance-example {
+		display: grid;
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		align-items: start;
+		gap: 1rem;
+	}
+
+	.sl-markdown-content .lance-example > div {
+		margin: 0;
+	}
+}

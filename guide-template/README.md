@@ -27,3 +27,13 @@ Templates start as drafts with `pagefind: false`, `sidebar.hidden: true`, and a 
 Within `publication`, use optional `sourceUrl`, `version`, and `updated` (`YYYY-MM-DD`) only when the source or review record supports them. Preserve author credits and source caveats in the guide. Never infer a review date or claim a newer patch version merely because the file was edited.
 
 These files are MDX: ordinary Markdown works everywhere, while the few angle-bracket blocks are reusable Wiggler components. Copy a component block as needed rather than changing its implementation.
+
+## Math in Markdown and MDX
+
+Use single dollars for inline calculations such as $40 + 40 + 45 = 125\,\mathrm{MV}$. Keep slashes inline when the source uses them. For a standalone equation in a bullet, indent the body and closing delimiter to match the list content.
+
+- $$
+  20 + (\textbf{Fire hit zone} \times (0.24 \times \text{Fire Element boosts}))
+  $$
+
+The existing remark-math and rehype-katex plugins produce visual HTML and accessible MathML at build time. Use \text{...} for labels, \textbf{...} for bold red emphasis, \times for multiplication and \% for percentages. Preserve source grouping, rounding, conditions and credits. Keep choices, inputs and explanatory prose outside equations. Check both ends of long formulas on a narrow screen.

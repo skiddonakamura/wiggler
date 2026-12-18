@@ -27,19 +27,11 @@ Your starting Hope Lance and armor will carry you through the opening quests jus
 
 Your starting gear with the Hope Lance upgraded to tier II. Simple but effective.
 
-<strong>EFFECTIVE RAW</strong>
-
-⚔️
-
-100
-
-<strong>AVG AFFINITY</strong>
-
-🎯
-
-0%
-
-**SHARPNESS** · 60 green hits
+<dl class="lance-stats">
+  <div><dt>Effective raw</dt><dd><span aria-hidden="true">⚔️</span> 100</dd></div>
+  <div><dt>Avg affinity</dt><dd><span aria-hidden="true">🎯</span> 0%</dd></div>
+  <div><dt>Sharpness</dt><dd>60 green hits</dd></div>
+</dl>
 
 The first chapter takes you through the forbidden lands, introducing you to seikret mechanics and the local ecosystem while you tackle new monsters across the plains and forest locales.
 
@@ -47,13 +39,11 @@ The first chapter takes you through the forbidden lands, introducing you to seik
 
 Two weapon trees stand out as solid choices for low rank progression, each offering different strengths.
 
-- Balahara Lance I
+- **Balahara Lance I**<br />
+  Comes with Offensive Guard, boosting your damage when you nail those perfectly-timed blocks. Slightly higher damage potential if you can master the timing.
 
-Comes with Offensive Guard, boosting your damage when you nail those perfectly-timed blocks. Slightly higher damage potential if you can master the timing.
-
-- Lala Barina Lanza I
-
-Brings solid paralysis buildup with built-in Critical Status, plus an impressively long sharpness bar. Great comfort pick that trades a bit of raw damage for comfort.
+- **Lala Barina Lanza I**<br />
+  Brings solid paralysis buildup with built-in Critical Status, plus an impressively long sharpness bar. Great comfort pick that trades a bit of raw damage for comfort.
 
 Both weapons are excellent choices with different upgrade points throughout the story, so you'll likely find yourself switching between them as materials become available.
 
@@ -69,25 +59,12 @@ A slight upgrade over your starting gear with better stats across the board.
 
 For the weapon, we made the balahara lance I, giving us the first level of offensive guard.
 
-<strong>EFFECTIVE RAW</strong>
-
-⚔️
-
-124
-
-<strong>water ELEMENT</strong>
-
-💧
-
-14
-
-<strong>AVG AFFINITY</strong>
-
-🎯
-
-10%
-
-**SHARPNESS** · 60 green hits
+<dl class="lance-stats">
+  <div><dt>Effective raw</dt><dd><span aria-hidden="true">⚔️</span> 124</dd></div>
+  <div><dt>Water element</dt><dd><span aria-hidden="true">💧</span> 14</dd></div>
+  <div><dt>Avg affinity</dt><dd><span aria-hidden="true">🎯</span> 10%</dd></div>
+  <div><dt>Sharpness</dt><dd>60 green hits</dd></div>
+</dl>
 
 ### Ecosystem In Collapse - 2⭐
 
@@ -107,25 +84,12 @@ Takes advantage of the abundant Hirabami materials from the group quest for a so
 
 The Lala Barina Lance upgrade is nice but not essential if materials are tight.
 
-<strong>EFFECTIVE RAW</strong>
-
-⚔️
-
-131
-
-<strong>paralysis STATUS</strong>
-
-⚡⚡
-
-13
-
-<strong>AVG AFFINITY</strong>
-
-🎯
-
-10%
-
-**SHARPNESS** · 100 green hits
+<dl class="lance-stats">
+  <div><dt>Effective raw</dt><dd><span aria-hidden="true">⚔️</span> 131</dd></div>
+  <div><dt>Paralysis status</dt><dd><span aria-hidden="true">⚡⚡</span> 13</dd></div>
+  <div><dt>Avg affinity</dt><dd><span aria-hidden="true">🎯</span> 10%</dd></div>
+  <div><dt>Sharpness</dt><dd>100 green hits</dd></div>
+</dl>
 
 ### Guardians Of Ancient Wyveria - 3⭐
 
@@ -143,25 +107,12 @@ This is the best set available in low rank, it gives us a lot of flat extra raw 
 
 We use 4 pieces of Guardian Ebony Odogaron armor, the chest piece is just a placeholder, Rey Dau piece just looks really cool!
 
-<strong>EFFECTIVE RAW</strong>
-
-⚔️
-
-196
-
-<strong>water ELEMENT</strong>
-
-💧
-
-27
-
-<strong>AVG AFFINITY</strong>
-
-🎯
-
-10%
-
-**SHARPNESS** · 40 green hits
+<dl class="lance-stats">
+  <div><dt>Effective raw</dt><dd><span aria-hidden="true">⚔️</span> 196</dd></div>
+  <div><dt>Water element</dt><dd><span aria-hidden="true">💧</span> 27</dd></div>
+  <div><dt>Avg affinity</dt><dd><span aria-hidden="true">🎯</span> 10%</dd></div>
+  <div><dt>Sharpness</dt><dd>40 green hits</dd></div>
+</dl>
 
 #### The end of Low Rank
 
@@ -181,7 +132,7 @@ The good news? Your Low Rank Burst Boost setup remains surprisingly effective si
 
 You are able to find monsters you encountered previsously as well as new ones roaming around the locales. You can always start a quest to hunt them to get their materials.
 
-<strong>Balahara:</strong>Its materials enable upgrading your lance to level 3, providing a substantial damage increase that will carry you through the early High Rank challenges.
+<strong>Balahara:</strong> Its materials enable upgrading your lance to level 3, providing a substantial damage increase that will carry you through the early High Rank challenges.
 
 <strong>Rathian:</strong> Don't pass up opportunities to hunt this classic wyvern. Rathian materials are essential for crafting the Exploiter Charm (Weakness Exploit 1), a cornerstone accessory that will appear in many future builds throughout your High Rank journey.
 
@@ -193,25 +144,12 @@ Building upon our proven Low Rank foundation, this set maintains the powerful Bu
 
 The Balahara Lance III provides a significant damage boost over its Low Rank predecessor, while the new chest piece adds valuable Weakness Exploit.
 
-<strong>EFFECTIVE RAW</strong>
-
-⚔️
-
-240
-
-<strong>water ELEMENT</strong>
-
-💧
-
-30
-
-<strong>AVG AFFINITY</strong>
-
-🎯
-
-10%
-
-**SHARPNESS** · 30 blue hits
+<dl class="lance-stats">
+  <div><dt>Effective raw</dt><dd><span aria-hidden="true">⚔️</span> 240</dd></div>
+  <div><dt>Water element</dt><dd><span aria-hidden="true">💧</span> 30</dd></div>
+  <div><dt>Avg affinity</dt><dd><span aria-hidden="true">🎯</span> 10%</dd></div>
+  <div><dt>Sharpness</dt><dd>30 blue hits</dd></div>
+</dl>
 
 #### Towards the end of Chapter 4 (HR 21+)
 
@@ -231,33 +169,16 @@ The Scorcher set bonus adds random procs of bonus fire to your attacks.
 
 The Guardian Rathalos lance brings solid raw damage and is a good upgrade over the previous lance even when we lose Offensive Guard.
 
-weapon decos
+**Weapon decos** · Prioritize Offensive Guard, Critical Boost, or Handicraft decorations if available.
 
-Prioritize Offensive Guard, Critical Boost, or Handicraft decorations if available.
+**Armor decos** · Slot in Maximum Might, Agitator, or additional Burst levels based on your decoration collection.
 
-armor decos
-
-Slot in Maximum Might, Agitator, or additional Burst levels based on your decoration collection.
-
-<strong>EFFECTIVE RAW</strong>
-
-⚔️
-
-260
-
-<strong>fire ELEMENT</strong>
-
-🔥
-
-29
-
-<strong>AVG AFFINITY</strong>
-
-🎯
-
-42%
-
-**SHARPNESS** · 40 blue hits
+<dl class="lance-stats">
+  <div><dt>Effective raw</dt><dd><span aria-hidden="true">⚔️</span> 260</dd></div>
+  <div><dt>Fire element</dt><dd><span aria-hidden="true">🔥</span> 29</dd></div>
+  <div><dt>Avg affinity</dt><dd><span aria-hidden="true">🎯</span> 42%</dd></div>
+  <div><dt>Sharpness</dt><dd>40 blue hits</dd></div>
+</dl>
 
 ### Frozen Tempest- 5⭐ &#91;HR 31+&#93;
 
@@ -283,33 +204,16 @@ We maintain our Burst damage focus through the Ebony Odogaron helmet.
 
 The fully upgraded Guardian Rathalos lance serves as our weapon of choice, offering excellent damage and slots.
 
-weapon decos
+**Weapon decos** · Focus on Offensive Guard, Critical Boost, or Handicraft decorations to maximize effectiveness.
 
-Focus on Offensive Guard, Critical Boost, or Handicraft decorations to maximize effectiveness.
+**Armor decos** · Enhance the build with Maximum Might, Agitator, or additional Burst levels as decorations allow.
 
-armor decos
-
-Enhance the build with Maximum Might, Agitator, or additional Burst levels as decorations allow.
-
-<strong>EFFECTIVE RAW</strong>
-
-⚔️
-
-360
-
-<strong>fire ELEMENT</strong>
-
-🔥
-
-37
-
-<strong>AVG AFFINITY</strong>
-
-🎯
-
-37%
-
-**SHARPNESS** · 10 white hits
+<dl class="lance-stats">
+  <div><dt>Effective raw</dt><dd><span aria-hidden="true">⚔️</span> 360</dd></div>
+  <div><dt>Fire element</dt><dd><span aria-hidden="true">🔥</span> 37</dd></div>
+  <div><dt>Avg affinity</dt><dd><span aria-hidden="true">🎯</span> 37%</dd></div>
+  <div><dt>Sharpness</dt><dd>10 white hits</dd></div>
+</dl>
 
 ### The Eternal Hunt - 6⭐ &#91;HR 50+&#93;
 
@@ -329,25 +233,12 @@ The evolution of our Gore Magala set, now enhanced with Zoh Shia's superior ches
 
 The Zoh Shia lance brings a unique weapon skill: Whiteflame Torrent skill that adds significant bonus damage to your attacks.
 
-<strong>EFFECTIVE RAW</strong>
-
-⚔️
-
-461
-
-<strong>dragon ELEMENT</strong>
-
-🐉
-
-29
-
-<strong>AVG AFFINITY</strong>
-
-🎯
-
-71%
-
-**SHARPNESS** · 50 white hits
+<dl class="lance-stats">
+  <div><dt>Effective raw</dt><dd><span aria-hidden="true">⚔️</span> 461</dd></div>
+  <div><dt>Dragon element</dt><dd><span aria-hidden="true">🐉</span> 29</dd></div>
+  <div><dt>Avg affinity</dt><dd><span aria-hidden="true">🎯</span> 71%</dd></div>
+  <div><dt>Sharpness</dt><dd>50 white hits</dd></div>
+</dl>
 
 #### What's Next After the Story?
 
@@ -383,7 +274,7 @@ Fig 2.1A - Hope
 
 The second you can upgrade, you should upgrade your Hope Lance. It’s a solid starting option.
 
-<strong>Note: </strong>If you don’t want to deal with hunting extra monsters and are just trying to speed through the game, upgrading the Hope Lance whenever you can is likely the fastest and easiest way to get through the game, as all of the materials are easily found outside of hunts through Rarity 5, at which point you’ll be doing some grinding for Hunter Rank anyway.
+<strong>Note: </strong> If you don’t want to deal with hunting extra monsters and are just trying to speed through the game, upgrading the Hope Lance whenever you can is likely the fastest and easiest way to get through the game, as all of the materials are easily found outside of hunts through Rarity 5, at which point you’ll be doing some grinding for Hunter Rank anyway.
 
 ![2.1 Early LR Weapons](/wilds/lance/images/syp-7ad2a14b6d86.png)
 

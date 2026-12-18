@@ -33,6 +33,10 @@ const chargedChop = hold(dual, 'hold');
 const reaper = context(dual, '', ' (Spinning Reaper)');
 const timed = context(primary, '', ' (timed)');
 
+const shieldThrust = sequence(primary, both);
+const swordAED = sequence(shieldThrust, both);
+const guardSAED = sequence(special, both);
+
 const guardSlash = compact(special, secondary);
 const threeChops = chain(primary, primary, primary);
 const rushStart = context(chain(primary, primary), 'Backhop > ');
@@ -59,6 +63,16 @@ export const guideCombos = {
 	burstStep: chord(move, action('light_bowgun_burst_step')),
 	movingEvade: chord(move, evade),
 	chargeAndLoad: sequence(hold(secondary), primary, hold(secondary), chord(special, secondary)),
+	elementalRoundslash: sequence(swordAED, context(special, 'cancel with ')),
+	loadAndBoost: chord(special, hold(secondary, 'hold')),
+	fastShieldBoost: sequence(shieldThrust, triple),
+	swordSAED: sequence(swordAED, both),
+	axeRisingSlash: sequence(secondary, secondary, primary),
+	axeAEDFollowup: sequence(secondary, secondary, secondary, secondary),
+	swordAEDFollowup: sequence(swordAED, secondary),
+	axeAEDLoop: sequence(both, secondary, special, both),
+	guardSAED,
+	guardAED: sequence(guardSAED, context(primary, 'cancel SAED with Back + ')),
 	screwSlicer: sequence(evade, primary),
 	bladeDance: sequence(both, both, both),
 	bladeFlurry: sequence(both, special, special, special, special),
