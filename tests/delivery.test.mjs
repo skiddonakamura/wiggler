@@ -5,8 +5,8 @@ import { readFileSync } from 'node:fs';
 import deliveryIntegration, { archiveUrl, legacyTarget, redirectHtml, rewriteArchiveReferences, filterDraftSitemap } from '../src/utils/deliveryIntegration.mjs';
 
 test('legacy URLs reach a migrated section or the preserved archive, including a deployment base', () => {
-	const available = new Set(['/wilds/weapons/hammer/guide/']);
-	assert.equal(legacyTarget('wilds/guide/hammer.html', available, '/wiggler/'), '/wiggler/wilds/weapons/hammer/guide/');
+	const available = new Set(['/wilds/hammer/guide/']);
+	assert.equal(legacyTarget('wilds/guide/hammer.html', available, '/wiggler/'), '/wiggler/wilds/hammer/guide/');
 	assert.equal(legacyTarget('rise/guide/hammer.html', available, '/wiggler/'), '/wiggler/legacy/rise/guide/hammer.html');
 	assert.equal(legacyTarget('rise.html', available, '/'), '/legacy/rise.html');
 });
@@ -60,10 +60,10 @@ test('pinned legacy navigation and article references point into the archive', (
 
 test('draft sitemap filtering respects the deployment prefix and leaves the index intact', () => {
 	const entry = (route) => `<url><loc>https://example.com${route}</loc><lastmod>2026-12-15</lastmod></url>`;
-	const drafts = new Set(['/wilds/weapons/bow/guide/']);
-	const draft = entry('/wiggler/wilds/weapons/bow/guide/');
-	const published = entry('/wiggler/wilds/weapons/hammer/guide/');
-	const unrelated = entry('/other/wilds/weapons/bow/guide/');
+	const drafts = new Set(['/wilds/bow/guide/']);
+	const draft = entry('/wiggler/wilds/bow/guide/');
+	const published = entry('/wiggler/wilds/hammer/guide/');
+	const unrelated = entry('/other/wilds/bow/guide/');
 	assert.equal(filterDraftSitemap(`<urlset>${draft}${published}${unrelated}</urlset>`, drafts, '/wiggler/'), `<urlset>${published}${unrelated}</urlset>`);
 	const index = '<sitemapindex><sitemap><loc>https://example.com/wiggler/sitemap-0.xml</loc></sitemap></sitemapindex>';
 	assert.equal(filterDraftSitemap(index, drafts, '/wiggler/'), index);

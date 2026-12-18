@@ -14,7 +14,7 @@ if (!supportedGames.has(game) || !weaponSlugs.includes(weapon)) {
 
 const projectRoot = process.cwd();
 const template = path.join(projectRoot, 'guide-template');
-const destination = path.join(projectRoot, 'src', 'content', 'docs', game, 'weapons', weapon);
+const destination = path.join(projectRoot, 'src', 'content', 'docs', game, weapon);
 const imageDestination = path.join(projectRoot, 'public', game, weapon, 'images');
 
 try {

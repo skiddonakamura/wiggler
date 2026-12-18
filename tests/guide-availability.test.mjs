@@ -8,26 +8,26 @@ const entry = (id, status) => ({ id, data: status ? { publication: { status } } 
 
 test('draft and unclassified sections never appear in reader navigation', () => {
 	const availability = buildGuideAvailability([
-		entry('wilds/weapons/bow/guide', 'draft'),
-		entry('wilds/weapons/bow/endgame'),
-		entry('wilds/weapons/gunlance/guide', 'migration'),
-		entry('wilds/weapons/hammer/progression', 'available'),
+		entry('wilds/bow/guide', 'draft'),
+		entry('wilds/bow/endgame'),
+		entry('wilds/gunlance/guide', 'migration'),
+		entry('wilds/hammer/progression', 'available'),
 		entry('prototype', 'available'),
 	]);
 	assert.deepEqual(getAvailableWeapons(availability, 'wilds'), ['hammer', 'gunlance']);
 	assert.deepEqual(getAvailableSections(availability, 'wilds', 'bow'), []);
-	assert.equal(getAvailableGuideHref(availability, 'wilds', 'hammer', 'data'), '/wilds/weapons/hammer/progression/');
+	assert.equal(getAvailableGuideHref(availability, 'wilds', 'hammer', 'data'), '/wilds/hammer/progression/');
 	assert.equal(getAvailableGuideHref(availability, 'rise', 'hammer', 'endgame'), '/rise/');
 });
 
 test('section order and preferred-section navigation remain stable', () => {
 	const availability = buildGuideAvailability([
-		entry('wilds/weapons/hammer/endgame', 'available'),
-		entry('wilds/weapons/hammer/guide', 'available'),
-		entry('wilds/weapons/hammer/progression', 'available'),
+		entry('wilds/hammer/endgame', 'available'),
+		entry('wilds/hammer/guide', 'available'),
+		entry('wilds/hammer/progression', 'available'),
 	]);
 	assert.deepEqual(getAvailableSections(availability, 'wilds', 'hammer'), ['guide', 'progression', 'endgame']);
-	assert.equal(getAvailableGuideHref(availability, 'wilds', 'hammer', 'endgame'), '/wilds/weapons/hammer/endgame/');
+	assert.equal(getAvailableGuideHref(availability, 'wilds', 'hammer', 'endgame'), '/wilds/hammer/endgame/');
 });
 
 test('all draft content and templates opt out of search and indexing', async () => {
