@@ -1,0 +1,66 @@
+---
+// Keeps Starlight's normal content wrapper. On small screens it adds an "Open in another page"
+// button under each picture, so the full-size image can be opened and zoomed.
+import Default from '@astrojs/starlight/components/MarkdownContent.astro';
+---
+
+<Default><slot /></Default>
+
+<script>
+	const MIN_WIDTH = 150; // ignore button icons and other tiny pictures
+
+	function addButton(img: HTMLImageElement) {
+		if (img.dataset.openAdded) return;
+		if (img.closest('a, button, kbd, control-display, .control-display')) return; // already a link or an input icon
+		if (img.naturalWidth && img.naturalWidth < MIN_WIDTH) return;
+		img.dataset.openAdded = 'true';
+
+		const link = document.createElement('a');
+		link.className = 'open-image';
+		link.href = img.currentSrc || img.src;
+		link.target = '_blank';
+		link.rel = 'noopener';
+		link.textContent = 'Open in another page';
+		link.setAttribute('aria-label', `Open ${img.alt || 'this image'} in another page`);
+		img.insertAdjacentElement('afterend', link);
+	}
+
+	document.querySelectorAll<HTMLImageElement>('.sl-markdown-content img').forEach((img) => {
+		if (img.complete) addButton(img);
+		else img.addEventListener('load', () => addButton(img), { once: true });
+	});
+</script>
+
+<style is:global>
+	/* Hidden on wide screens: the picture is already big enough there. */
+	.sl-markdown-content .open-image {
+		display: none;
+	}
+
+	@media (max-width: 50rem) {
+		.sl-markdown-content .open-image {
+			border: 1px solid var(--sl-color-gray-4);
+			border-radius: 999rem;
+			color: var(--sl-color-gray-2);
+			display: block;
+			font-size: 0.9rem;
+			line-height: 1.2;
+			margin: 0.55rem auto 1.1rem;
+			padding: 0.45rem 0.95rem;
+			text-align: center;
+			text-decoration: none;
+			width: fit-content;
+		}
+
+		.sl-markdown-content .open-image::after {
+			content: ' \2197'; /* north-east arrow */
+		}
+
+		.sl-markdown-content .open-image:hover,
+		.sl-markdown-content .open-image:focus-visible {
+			background: var(--sl-color-accent-low);
+			border-color: var(--sl-color-accent);
+			color: var(--sl-color-accent-high);
+		}
+	}
+</style>
