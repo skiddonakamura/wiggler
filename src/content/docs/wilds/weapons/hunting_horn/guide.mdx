@@ -3,8 +3,13 @@ title: "Hunting Horn - Guide"
 description: "A comprehensive Hunting Horn weapon guide for Monster Hunter Wilds, updated for AT Arkveld."
 publication:
   status: available
+  sourceUrl: "https://docs.google.com/document/d/1MK8dawS-pH-6lvlHYFYV5QmEXtohyEiJPlJM9L2Gy5A/edit"
   version: "1.7.0"
 ---
+import ControlSchemeSwitcher from '@components/ControlSchemeSwitcher.astro';
+import ControlDisplay from '@components/ControlDisplay.astro';
+import ControlCombo from '@components/ControlCombo.astro';
+
 ![Hunting Horn guide banner](/wilds/hunting_horn/images/guide-banner.webp)
 
 *Updated for AT Arkveld (version 1.7.0). [Read the original comprehensive guide](https://docs.google.com/document/d/1MK8dawS-pH-6lvlHYFYV5QmEXtohyEiJPlJM9L2Gy5A/edit?tab=t.0).*
@@ -29,13 +34,15 @@ How do we reach this level of playing the horn? Taxman has an excellent Iceborne
 
 ## 3. Inputs and Basics
 
+<ControlSchemeSwitcher />
+
 Taxman’s newer video on Hunting Horn is an excellent starter guide to the weapon. Here, he covers all the basics in an excellent video format I could never hope to emulate.
 
 [The Artful Maestro - Monster Hunter Wilds - Hunting Horn Complete Comprehensive Guide](https://www.youtube.com/watch?v=F_5MfU612eE)
 
 Here’s a short guide in text form:
 
-Hunting Horn’s moveset is centered around queuing basic attacks, also known as “**Notes**”, to play songs using performance attacks, commonly known as **“Recitals”**. In this guide, Note 1 and Note 2 refer to the primary and secondary attacks, Note 3 refers to both together, and Perform refers to the special attack.
+Hunting Horn’s moveset is centered around queuing basic attacks, also known as “**Notes**”, to play songs using performance attacks, commonly known as **“Recitals”**. In this guide, Note 1 and Note 2 refer to the primary (<ControlDisplay action="attack_primary" />) and secondary (<ControlDisplay action="attack_secondary" />) attacks, Note 3 refers to both together, and Perform refers to the special attack (<ControlDisplay action="special_attack" />).
 
 “Neutral” means **no direction is being pressed**.
 
@@ -45,31 +52,31 @@ Hunting Horn’s moveset is centered around queuing basic attacks, also known as
 
 ### 3.1 Basic Moveset
 
-- Left Swing (Note 1, Neutral)
+- Left Swing (<ControlDisplay action="attack_primary" />, Neutral)
 
   - A move that swings your horn to the left.
 
-- Right Swing (Note 2, Neutral)
+- Right Swing (<ControlDisplay action="attack_secondary" />, Neutral)
 
   - A move that swings your horn to the right.
 
-- Backwards Strike, aka “Backslam” (Note 3, Neutral)
+- Backwards Strike, aka “Backslam” (<ControlCombo name="both" />, Neutral)
 
   - A move that swings your horn from in front of you to behind you.
 
-- Forward Smash (Note 1, Forward)
+- Forward Smash (<ControlDisplay action="attack_primary" />, Forward)
 
   - A move that swings your horn from behind you to in front of you.
 
-- Flourish (Note 2, Forward) **[Flourish note available]**
+- Flourish (<ControlDisplay action="attack_secondary" />, Forward) **[Flourish note available]**
 
   - A move that swings your horn from right to left overhead in two circles. Can be rolled out of after the first swing, OR can have an extra note pressed during the second swing to queue for free.
 
-- Overhead Smash, aka “Superpound” (Note 3, Forward) **[Flourish note available]**
+- Overhead Smash, aka “Superpound” (<ControlCombo name="both" />, Forward) **[Flourish note available]**
 
   - A move that moves your horn from right to left, then slams the horn in front of you. Can have an extra note pressed during the downwards swing to queue for free.
 
-- Overhead Smash Follow-Up Attack, aka “Crush” (Note 3 immediately following Superpound)
+- Overhead Smash Follow-Up Attack, aka “Crush” (<ControlCombo name="both" /> immediately following Superpound)
 
   - A move that circles the horn back above for a second slam. Can only be performed after Overhead Smash.
 
@@ -89,7 +96,7 @@ Hunting Horn’s moveset is centered around queuing basic attacks, also known as
 
 Note that these moves will pull monster aggro when a song is played. This can be a help or a hindrance depending on your situation, so prepare accordingly.
 
-- Echo Bubble (Perform + Roll) **[Note Storage 3]**
+- Echo Bubble (<ControlCombo name="specialEvade" />) **[Note Storage 3]**
 
   - Places an Echo bubble with a large radius. Echo bubbles do additional Area of Effect damage with each attack and give buffs while standing in them.
 
@@ -97,47 +104,47 @@ Note that these moves will pull monster aggro when a song is played. This can be
 
   - Can be used to interrupt the recovery frames of Encores and Special Performances.
 
-- Forward Recital (Perform, Forward)
+- Forward Recital (<ControlDisplay action="special_attack" />, Forward)
 
   - A recital that kicks your horn forward in front of you before playing songs.
 
-- Neutral Recital (Perform, Neutral)
+- Neutral Recital (<ControlDisplay action="special_attack" />, Neutral)
 
   - A recital that puts your horn to the back and right of your hunter before playing songs.
 
   - Pressing forward kicks the horn into the Forward Recital position, but doing this deals no additional damage.
 
-- Backward Recital (Perform, Backward while another attack’s animation is ending, or any time while in Focus Mode)
+- Backward Recital (<ControlDisplay action="special_attack" />, Backward while another attack’s animation is ending, or any time while in <ControlDisplay action="focus_mode" />)
 
   - A recital that slams the horn in front of your hunter, then moves your hunter back and plays behind you.
 
   - Slow and not a highly recommended positioning tool.
 
-- Left Recital (Perform, Left while another attack’s animation is ending, or any time while in Focus Mode)
+- Left Recital (<ControlDisplay action="special_attack" />, Left while another attack’s animation is ending, or any time while in <ControlDisplay action="focus_mode" />)
 
   - A recital that swings the horn to the left of your hunter and onto the ground, then moves your hunter to the left and plays in front of you.
 
   - Slow, but a useful positioning tool.
 
-- Right Recital (Perform, Right while another attack’s animation is ending, or any time while in Focus Mode)
+- Right Recital (<ControlDisplay action="special_attack" />, Right while another attack’s animation is ending, or any time while in <ControlDisplay action="focus_mode" />)
 
   - A recital that swings the horn to the right of your hunter and onto the ground, then moves your hunter to the right and plays in front of you.
 
   - By far the slowest recital. It is faster to roll to reposition and do a Forward Recital. Not recommended.
 
-- Quick Recital (Perform, Neutral, immediately following a Hilt Stab)
+- Quick Recital (<ControlDisplay action="special_attack" />, Neutral, immediately following a Hilt Stab)
 
   - A recital that swings the horn directly above your hunter’s head. Can be kicked forward like Neutral Recital.
 
   - The Quick Recital is the fastest recital to roll out of in the game and is useful if you just want to extend a song quickly before dodging.
 
-- Performance Beat / Power Performance Beat (Perform while a song is playing to do an attack between songs)
+- Performance Beat / Power Performance Beat (<ControlDisplay action="special_attack" /> while a song is playing to do an attack between songs)
 
   - A move that swings your horn to the right and stops in front of you.
 
   - Timing this while your weapon is flashing white will result in your horn flashing red and doing additional damage and stun, known as a **Power Performance Beat**.
 
-- Encore / Power Encore (Note 3 input while a song is playing to repeat a recital and end the performance)
+- Encore / Power Encore (<ControlCombo name="both" /> input while a song is playing to repeat a recital and end the performance)
 
   - A move that ends your performance immediately with two circular swings.
 
@@ -145,7 +152,7 @@ Note that these moves will pull monster aggro when a song is played. This can be
 
 ### 3.3 Special Moves
 
-- Focus Strike (Focus Mode + Sprint) **[Note Storage 5+1]**
+- Focus Strike (<ControlCombo name="focusStrike" />) **[Note Storage 5+1]**
 
   - One of Hunting Horn’s most potent damage options. This can be used to queue up an Echo Wave and a Special Performance in one fell swoop.
 
@@ -155,7 +162,7 @@ Note that these moves will pull monster aggro when a song is played. This can be
 
   - In multiplayer, Hunting Horn focus strike locks the monster in place for an extremely long time, grants everyone Echo Bubble benefits, and can chain directly into buff songs or high damage combos. It is a good idea to go for Focus Strikes whenever possible.
 
-- Offset Melody (Perform + Note 3) **[Counter]**
+- Offset Melody (<ControlCombo name="triple" />) **[Counter]**
 
   - A powerful counter that grants invincibility frames as your hunter reels back, then grants hyper armor (prevents you from getting knocked back) as it connects.
 
@@ -165,7 +172,7 @@ Note that these moves will pull monster aggro when a song is played. This can be
 
   - Extremely long recovery frames that can be reduced by using Hilt Stab.
 
-- Resounding Melody (Perform + Note 3)
+- Resounding Melody (<ControlCombo name="triple" />)
 
   - A series of three hits that create a piercing projectile if any hit connects. The third swing animation must complete for the projectile to spawn.
 
@@ -175,7 +182,7 @@ Note that these moves will pull monster aggro when a song is played. This can be
 
   - Extremely long recovery frames that can be reduced by using Hilt Stab.
 
-- Melody of Life (Perform + Note 3)
+- Melody of Life (<ControlCombo name="triple" />)
 
   - A long animation that does less healing than a Dust of Life.
 
@@ -344,3 +351,125 @@ Fig. 6A - Core Hunting Horn Combos
 ## 9. Closing Thoughts
 
 The Hunting Horn is a weapon that has had a lot of depth and complexity added to it in its Wilds incarnation, especially across Title Updates. It has morphed from a weak and mechanically disjointed weapon to a strong, competitive weapon that rewards predictive thinking, good positioning, resource management, and strong weapon knowledge with the ability to rapidly put out large chunks of elemental, status or raw damage in the form of Echo Waves. It is significantly more rewarding to play and queues songs much faster than previous editions of the Horn (even compared to Rise). Hunting Horn in the current game presents an extremely fun blend of some of the strongest Status spam in the game in lower level content, a variety of elemental and raw matchups in endgame content, and song lists that keep the sandbox interesting for any dedicated Horn player. It may potentially see scaling issues in Master Rank unless its damage mechanics are changed, but that is a year away and tweaks will hopefully be made to mitigate that problem when it comes.
+
+# Changelog
+
+1.0.0
+
+\- Preview, Released to Horn Pub
+
+1.0.1
+
+\- General release
+
+- Removed the “Weapon Requirements” and “Gear Requirements” from Chapter 3,  Sections 2.2.1 &amp; 2.2.2
+
+- Added “Weapon Recommendations” to Chapter 3, Section 3.1
+
+1.0.2
+
+\- Edited for clarity on the effectiveness of Glass Royale.
+
+- Laid Grongigas to rest in favor of Charged Doots (Chapter 3, Section 6.1). Good night, sweet prince.
+
+1.1.0 - Title Update 1 Edition
+
+\- Updated the Raw sets to include Blazing Gariel and removed Artian Raw.
+
+- Added Mizutsune Water set.
+
+- Updated matchup chart.
+
+- Updated Critical Draw meme set. Thank you, Zaro!
+
+- Added Blazing Gariel (RathGore) set.
+
+1.2.0 - AT Rey Dau Edition
+
+\- Updated sets to the new GoRey template.
+
+- Removed Mizutsune Water set.
+
+- Replaced Fulgore set in Part 3, Section 5.1 with a 4-Gore set.
+
+- Removed Part 3, Section 5.3 - War Conga as it is no longer relevant, being strictly worse than existing horn options even in multiplayer.
+
+1.3.0 - Title Update 2 Edition
+
+\- Moved the Gore set to Part 2, Section 4.1 - Early Post-Game: 4-Gore Template.
+
+- Updated Part 1 to reflect new move priority from the motion value and mechanics changes in the Street Fighter collab and Title Update 2.
+
+- Updated Part 3, Section 3.1 - Weapon Recommendations to reflect new weapon priority following the motion value and mechanics changes in the Street Fighter collab and Title Update 2.
+
+- Updated Part 3, Section 4 - Meta Matchup Chart based on the above changes.
+
+1.4.0 - Title Update 2.5 Edition
+
+\- Updated Weapon Guide to reflect changes to Hilt Stab, Echo Bubble, and Focus Strike made in recent updates.
+
+- Updated Weapon Guide combos, removing references to old neutral combos that are no longer relevant.
+
+- Updated Build Progression to reflect changes in ease of acquisition for Arch-Tempered monster gear.
+
+- Removed Part 3, Section 5 sets that are no longer relevant.
+
+- Updated Part 3, Section 5 with the new Mizutsune set.
+
+- Updated Part 3, Section 3 to reflect new armor and weapon balance changes.
+
+- Rearranged the contents of Part 3, Section 3 to present armor sets followed by weapon priorities and details.
+
+- Updated Part 3, Section 4 to reflect new armor and weapon balance changes.
+
+- Updated Part 3, Section 6 with a new intro by Zarosguth.
+
+1.4.1 - Omega Planetes Edition
+
+\- Added Part 3, Section 4.1 with notes on weapon selection considerations for Omega Planetes.
+
+- Updated the contents of Part 3, Section 1.
+
+- Moved the former contents of Part 3, Section 1 to Part 3, Section 7.4.
+
+- A chicken tender
+
+- Come ready to fry
+
+1.5.0 - AT Nu Udra Edition
+
+\- Updated core sets in Part 3, Section 3.1
+
+- Updated the contents of Part 3, Section 2.1, Subsections 2.1.1 and 2.1.2 to reflect changes in skill priority from above changes.
+
+- Updated the contents of Part 3, Section 1.
+
+- Moved the former contents of Part 3,Section 1 to Part 3, Section 7.5.
+
+1.6.0 - AT Jin Dahaad Edition
+
+\- Updated core sets in Part 3, Sections 3.2-3.4.
+
+- Updated the contents of Part 3, Section 2.1, Subsections 2.1.1 and 2.1.2 to reflect changes in skill priority from above changes.
+
+- Updated the contents of Part 3, Section 1.
+
+- Updated matchups in Part 3, Section 4.
+
+- Replaced Part 3, Section 5.1 (old contents now deprecated) with the Non-Gog set.
+
+- Added Part 3, Section 5.2 &#91;Content Pending&#93;.
+
+- Updated the entirety of Part 2 with more modern sets to reflect changes in skill priority.
+
+- Moved the former contents of Part 3, Section 1 to Part 3, Section 7.6.
+
+1.7.0 - AT Arkveld Edition
+
+\- Updated the contents of Part 3, Section 1.
+
+\- Moved the former contents of Part 3, Section 1 to Part 3, Section 7.7.
+
+- Updated core sets in Part 3, Sections 3.2-3.4.
+
+- Restored many of the old TU memes in Part 3, Section 7.

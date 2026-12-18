@@ -1,79 +1,88 @@
 ---
-title: "Hammer - Progression"
-description: "Hammer progression sets for Monster Hunter Wilds"
+title: "Hammer — Progression"
+description: "Hammer — Progression for Monster Hunter Wilds"
 publication:
   status: available
+  sourceUrl: "https://docs.google.com/document/d/18moXqows83eJsBH3kyHNEiy6Y6JzaBIKJU1l5aDM3Qo/edit"
 ---
+> [Source](https://docs.google.com/document/d/18moXqows83eJsBH3kyHNEiy6Y6JzaBIKJU1l5aDM3Qo/edit) · Hammer Written Progression Guide (Part 2)
+
 ## 1. When to Use Progression Builds
 
-This progression guide is for players who are new to the franchise, feel overwhelmed by the game's options, want a refresher, or need pointers on what to prioritize while progressing.
+This progression Guide is aimed at players who are new to the franchise, feel overwhelmed by all the options and choices the game offers, and those who are just looking for a refresher or need some pointers for what to look out for during progression.
 
-The sets support you from the start of the story through the beginning of endgame. From there, you will be ready to move into the Hammer Endgame Sets page through the side menu.
+The Sets themselves aim to support you, from the start of the game all the way until the Endgame. From there, you should be in a great spot to follow the Endgame sets, available on the [endgame page](/wilds/weapons/hammer/endgame/).
 
-:::caution[Spoiler warning]
-This guide discusses monsters and unlocks throughout the story.
-:::
+Do note that the entirety of this guide consists mainly of Spoilers! Proceed at your own digression.
 
 ## 2. Story Progression Guide
 
-### 2.1 Chapter 1
+#### Chapter 1
 
-Monster Hunter Wilds has an extremely railroaded Low Rank story consisting of 20 hunts. Most early sets offer little beyond higher defense.
+Monster Hunter Wilds Progression has an extremely railroaded Low Rank Story, that consists of a total of 20 hunts. Most of the sets don’t really do a whole lot of anything, usually providing, at best, a higher defense stat.
 
-Hope Hammer II can be upgraded as soon as upgrading becomes available, and Gemma provides the materials. Most early hunts are not very challenging, so the majority of sets are not worth farming.
+Hope Hammer II is upgradable from the moment you unlock upgrading, Gemma provides the mats for it. Most hunts are not very challenging, and the majority of sets are strictly not worth it.
 
-![Hammer Chapter 1 progression set](/wilds/hammer/images/hammer-chapter-1.png)
+![Chapter 1](/wilds/hammer/images/hammer-chapter-1.png)
 
-*Fig. 2.1A — Chapter 1 progression set.*
+Fig. 2.1A - Chapter 1 Prog Set
 
-Once Doshaguma becomes available, its four-piece set bonus grants +25 Attack after a successful offset. It is the first real offensive set if you are confident landing offsets, but it is optional and generally not worth the effort. The initial setup should comfortably carry you into Chapter 2.
+Once you unlock the Doshaguma hunt, its set becomes available. The 4 Piece Set bonus it gives grants +25 Attack after a successful offset. If you’re good with those, it’s the first actual offensive Set available, but overall not worth the effort.
 
-### 2.2 Chapter 2
+This should easily bring you into Chapter 2.
 
-After the Rey Dau hunt early in Chapter 2, Hope Hammer III becomes available as an upgrade. Two hunts later, Hirabami unlocks. The main purpose of its set is simply to provide more defense.
+#### Chapter 2
 
-![Hammer Chapter 2 progression set](/wilds/hammer/images/hammer-chapter-2.png)
+After the Rey hunt in early chapter 2, Hope Hammer 3 becomes craftable as an upgrade. 2 hunts later, Hirabami is unlocked. As previously noted, the main purpose of this set is having more than 5 defense.
 
-*Fig. 2.2A — Chapter 2 progression set.*
+![Chapter 2](/wilds/hammer/images/hammer-chapter-2.png)
 
-### 2.3 Chapter 3
+Fig. 2.2A - Chapter 2 Prog Set
 
-The second hunt in Chapter 3 finally unlocks armor with useful offensive skills. Guardian Rathalos arms and legs are recommended. The helmet is also good, but requires a plate; it is completely fine to skip if you do not have one.
+#### Chapter 3
 
-Later, Guardian Ebony Odogaron unlocks. Its coil is easy to make and provides one level of Burst, making it better than most other pieces available at this point.
+The second hunt in Chapter 3, and we finally unlock a set with actual skills on it.
 
-Immediately afterward, Xu Wu unlocks and offers one of the best craftable Hammers in the game. It is a strong crafting option.
+Guardian Rathalos Feet and Arms are recommended to craft here. The helmet is good too, but requires a plate to make. If you don’t have that, it’s completely fine to skip.
 
-![Final Low Rank Hammer progression set](/wilds/hammer/images/hammer-final-low-rank.png)
+After a bit of story, Guardian Ebony is unlocked, which is a set favoured by many people. The Coil in particular is easy to make and provides 1 level of Burst, which is better than most other pieces at this point in the game.
 
-*Fig. 2.3A — Final Low Rank set.*
+Immediately after, Xu Wu is unlocked, which has one of the best craftable Hammers in the game. It’s a strong consideration to make it.
+
+![Chapter 3](/wilds/hammer/images/hammer-final-low-rank.png)
+
+Fig. 2.3A - Final LR Set
 
 ## 3. Early Post-Game Progression Guide
 
-### 3.1 Chapter 4
+#### Chapter 4:
 
-After the Yian Kut-Ku hunt, progression opens up. The most important new unlocks are Rathalos and Rathian.
+After the Junky chicken hunt, we leave the railroad and finally get to do our thing. Of the monsters that now unlock, the biggest ones are the two Raths.
 
-Rathalos equipment provides built-in Critical Boost 3, making it valuable for players with few decorations. Hunt both Chatacabra and Rathian as well, because their materials are needed for Exploiter Charm I. The resulting set can last through most of the remaining progression.
+Los comes with built-in Critical Boost 3, which is really nice for budget (read: deco poor) sets, and will be the recommended from here on out. Make sure you hunt a Chatacabra and Rathian, as those materials are required to craft the Weakness Exploit I charm.
 
-![Early High Rank Hammer progression set](/wilds/hammer/images/hammer-early-high-rank.png)
+The resulting set will last you for pretty much the rest of the game:
 
-*Fig. 3.1A — Early High Rank progression set.*
+![Chapter 4:](/wilds/hammer/images/hammer-early-high-rank.png)
 
-From here, prioritize side quests. They unlock material farms, village meal invitations, the Powercharm and Armorcharm, and additional decoration-melding options. Completing them should put you well on the way to Hunter Rank 40.
+Fig. 3.4A - Early HR Prog Set
+
+From this point onward, the recommended way to progress is doing Side Quests. They unlock the “farms”, some new systems like random villagers inviting you to dinner, the Power and Armor charm for some free Raw, aswell as some decoration melding options.
+
+After doing them, you should be well on your way to Hunter Rank 40, which is the current final monster unlock of the game.
 
 ## 4. Late Post-Game Progression Guide
 
-### 4.1 HR30+
+#### HR30+:
 
-This setup is only one piece away from the meta set. It can clear all available content comfortably, and every crafted piece appears in multiple endgame configurations, so the grind is not wasted.
+This set is basically 1 piece off the Meta set. This can and wil take you through all content with ease and all of the pieces here made are GOOD and used in numerous sets so dont fear about grinding them.
 
-Do not worry if you are missing some of the pictured decorations. The armor and weapon combination remains strong without a perfect decoration inventory.
+I understand you might not have all of these decos but the set is still GREAT without them so just make it and dont worry about anything.
 
-![HR30 Hammer progression set](/wilds/hammer/images/hammer-hr30.png)
+![HR30+:](/wilds/hammer/images/hammer-hr30.png)
 
-*Fig. 4.1A — Near-endgame HR30+ set.*
+4.1A - Basically Endgame.
 
-After defeating Arkveld and completing the HR40 milestone, move to the Hammer Endgame Sets page for the next builds.
+After you defeat Arkveld and finish HR 40 swap over to the Meta guide for your next builds.
 
-Thanks to Sasch for the progression template and his contributions to the guide.
+Thanks to Sasch for the Template and even though hes not around at the moment hes been great.

@@ -1,93 +1,103 @@
 ---
-title: "Charge Blade - Progression"
-description: "Charge Blade progression sets for Monster Hunter Wilds"
+title: "Charge Blade — Progression"
+description: "Charge Blade — Progression for Monster Hunter Wilds"
 publication:
   status: available
+  sourceUrl: "https://docs.google.com/document/d/1I9XKBQZLpG0159yPOs2zvPS7wwrzaEPtiMkBfzGzibQ/edit"
   version: "1.4.2"
 ---
-![Monster Hunter Wilds Charge Blade progression](/wilds/charge_blade/images/charge_blade_intro.webp)
+> [Source](https://docs.google.com/document/d/1I9XKBQZLpG0159yPOs2zvPS7wwrzaEPtiMkBfzGzibQ/edit) · timmy and jerrynt · header by T3h Phish · 1.4.2
 
-*By timmy · Guide version 1.4.2*
+Updated for TU4.5.
 
-## When to Use Progression Builds
+## 1. When to Use Progression Builds
 
-This progression guide is for players who are new to the franchise, overwhelmed by the available options, or looking for a refresher on what to prioritize.
+This progression Guide is aimed at players who are new to the franchise, feel overwhelmed by all the options and choices the game offers, and those who are just looking for a refresher or need some pointers for what to look out for during progression.
 
-The sets support you from the beginning of the game through the end of High Rank. From there, continue to the **Endgame** page using the weapon navigation.
+The Sets themselves aim to support you, from the start of the game all the way until the Endgame. From there, you should be in a great spot to follow the Endgame sets, accessible through the sidemenu or the buttons at the end of the page.
 
-## Story Progression Guide
+## 2. Story Progression Guide
 
-### Chapter 1
+#### Chapter 1
 
-Monster Hunter Wilds has a very short Low Rank story of about 20 hunts. Early armor provides little beyond comfort skills, so use whatever you like.
+Monster Hunter Wilds Progression has a very short Low Rank Story, that consists of a total of 20 hunts. Early armor doesn’t provide anything useful, except for maybe some comfort skills. Use whatever you’d like.
 
-![Chapter 1 Charge Blade progression set](/wilds/charge_blade/images/charge_blade1.webp)
-*Chapter 1 progression set. Lala Barina Charge Blade is available early with decent sharpness and free Paralysis.*
+![Chapter 1](/wilds/charge_blade/images/cb-434f2f198fcb.png)
 
-### Chapter 2
+Fig.2.1A - Chapter 1 Prog Set
 
-There are still no essential armor pieces at this point. Hirabami is an option for comfort skills, but it is not required. Upgrade the Barina Charge Blade for slightly more raw and sharpness.
+&#42;Lala Barina CB is available early and comes with decent sharpness and free Paralysis.
 
-![Chapter 2 Charge Blade progression set](/wilds/charge_blade/images/charge_blade2.webp)
-*Chapter 2 progression set*
+#### Chapter 2
 
-### Chapter 3
+At this point, still no great armor pieces. Hirabami is an option if you want some comfort skills, but not needed. Upgrade the Barina CB for slightly more raw and sharpness.
 
-Guardian Ebony finally provides meaningful damage skills. Burst 2 with the four-piece set bonus grants a solid +25 raw. The chest slot is flexible; Rey Sandmail is only a placeholder.
+![Chapter 2](/wilds/charge_blade/images/cb-38a246f3fd51.png)
 
-Guardian Rathalos Charge Blade is the best option at the end of Low Rank, offering good raw, decent sharpness, and base affinity. Master's Touch does little at this stage, but is still a useful bonus.
+Fig.2.2A - Chapter 2 Prog Set
 
-![Final Low Rank Charge Blade progression set](/wilds/charge_blade/images/charge_blade3.webp)
-*Final Low Rank set*
+#### Chapter 3
 
-## Early Post-Game Progression Guide
+Guardian Ebony allows us to get to finally some decent damage skills. Burst 2 with the 4p set bonus gives a solid +25 raw. Anything works for the chest, Rey Sandmail is just there as a placeholder.
 
-### HR10
+Guardian Rathalos CB is the best option at the end of Low Rank with good raw, decent sharpness, and some base affinity. Comes with Master’s Touch which doesn’t do much just yet, but better than nothing.
 
-This uses the previous set with Low Rank Guardian Arkveld Mail for Flayer 1. It is not an essential upgrade, but helps create wounds.
+![Chapter 3](/wilds/charge_blade/images/cb-a6661dbf704a.png)
 
-Rathian Charge Blade is the recommended weapon upgrade. It has the same raw and affinity as Guardian Rathalos Charge Blade, with more sharpness and Poison.
+Fig.2.3A - Final LR Set
 
-![HR10 Charge Blade progression set](/wilds/charge_blade/images/charge_blade4.webp)
-*HR10 progression set*
+## 3. Early Post-Game Progression Guide
 
-From this point onward, slot any Razor Sharp or Handicraft decorations that drop.
+#### HR10
 
-### HR20
+Same set as before, but uses Low Rank Guardian Arkveld Mail for Flayer 1. Not a necessary upgrade by any means, but is nice for creating wounds.
 
-Farm the Weakness Exploit charm; it will be used throughout the rest of progression.
+Rathian CB is the recommended upgrade. While it has the same raw and affinity as G. Rathalos CB, the extra sharpness and poison are good.
 
-![Exploiter Charm I](/wilds/charge_blade/images/charge_blade_exploiter_charm1.webp)
-*Exploiter Charm I*
+![HR10](/wilds/charge_blade/images/cb-bd90f2dd0ebc.png)
 
-HR20 unlocks additional Guardian Rathalos equipment and finally gives access to reliable affinity. Slot Maximum Might if available. Upgrading the Guardian Rathalos Charge Blade adds raw and sharpness while retaining Master's Touch.
+Fig.3.1A - HR 10 Prog Set
 
-![HR20 Charge Blade progression set](/wilds/charge_blade/images/charge_blade5.webp)
-*HR20 progression set*
+&#42;From this point on, slot any Razor Sharp/Handicraft decos that drop.
 
-At this point, prioritize side quests. They unlock farms, villager meals, the Powercharm and Armorcharm, and decoration melding options. Completing them should put you on the way to HR40, the next major monster unlock.
+#### HR20
 
-## Late Post-Game Progression Guide
+Farm the Weakness Exploit Charm. It will be used from now on.
 
-### HR30
+![HR20](/wilds/charge_blade/images/cb-8ebae22944f7.png)<br />Fig.3.2A - Exploiter Charm I
 
-Gore Magala unlocks after hunting Jin Dahaad and the other Apexes. Its set bonus with Antivirus 3 grants 25% affinity and 15 raw. Fill remaining slots with the best decorations available.
+HR 20 unlocks some Guardian Rathalos, letting us finally get some decent affinity. Slot in Maximum Might if you have it. Upgrading the Guardian Rathalos CB gives more raw and some extra sharpness with Master’s Touch.
 
-Rathian Charge Blade is used for its sharpness, raw, and affinity, though Barina Charge Blade remains a good Paralysis option.
+![HR20](/wilds/charge_blade/images/cb-1708ad8bcb29.png)
 
-![HR30 Charge Blade progression set](/wilds/charge_blade/images/charge_blade6.webp)
-*HR30 progression set*
+Fig.3.2B - HR 20 Prog Set
 
-### HR40
+From this point onward, the recommended way to progress is doing Side Quests. They unlock the “farms”, some new systems like random villagers inviting you to dinner, the Power and Armor charm for some free Raw, as well as some decoration melding options.
 
-Upgrade the Weakness Exploit charm. Hunter Symbol III requires Tier 3 Tempered Investigations.
+After doing them, you should be well on your way to Hunter Rank 40, which is the current final monster unlock of the game.
 
-![Exploiter Charm II](/wilds/charge_blade/images/charge_blade_exploiter_charm2.webp)
-*Exploiter Charm II*
+## 4. Late Post-Game Progression Guide
 
-![Final High Rank Charge Blade progression set](/wilds/charge_blade/images/charge_blade7.webp)
-*Final High Rank progression set*
+#### HR30:
 
-This set follows the same plan with more Weakness Exploit. Use it to begin farming endgame investigations. The increased affinity and Master's Touch on Guardian Rathalos Charge Blade provide a strong balance of damage and sharpness.
+Gore Magala unlocks after hunting Jin Dahaad and the other Apexes, and its set bonus with Antivirus 3 gives a nice 25% affinity and 15 raw. Slot any decent decorations you have.
 
-Slot the best decorations available; Tenderizer and Mighty decorations are recommended when possible. From here, continue to the **Endgame** page.
+Rathian CB is used here for its good sharpness, raw, and affinity, but Barina CB is a good option for Paralysis.
+
+![HR30:](/wilds/charge_blade/images/cb-9fa0e058e5db.png)
+
+Fig.4.1A - HR 30 Prog Set
+
+#### HR40:
+
+Upgrade your Weakness Exploit Charm, Hunter Symbol III needs Tier 3 Tempered Investigations.
+
+![HR40:](/wilds/charge_blade/images/cb-196f5df5755b.png)
+
+Fig.4.2A - Exploiter Charm II
+
+![HR40:](/wilds/charge_blade/images/cb-a1d4e34c0d6c.png)
+
+Fig.4.2B - Final HR Prog Set
+
+Similar set as before but with more Weakness Exploit, use this to start farming endgame investigations. The increased affinity combined with Master’s Touch from Guardian Rathalos CB is a good combination of damage and sharpness. Slot any good decorations you have, Tenderizer/Mighty decorations are recommended to slot if possible. From here, move onto the Endgame Build Guide.

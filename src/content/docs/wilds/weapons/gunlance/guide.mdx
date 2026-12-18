@@ -1,251 +1,390 @@
 ---
-title: "Gunlance - Guide"
-description: "Gunlance weapon guide for Monster Hunter Wilds"
+title: "Gunlance — Gameplay Guide"
+description: "Gunlance — Gameplay Guide for Monster Hunter Wilds"
 publication:
-  status: migration
-  sourceUrl: "https://docs.google.com/document/d/1vAn8fTDPXB4OZg6GEKXOuDjB22NCiCMhx70OMauzX70/edit?tab=t.mxmyo7mvloli"
+  status: available
+  sourceUrl: "https://docs.google.com/document/d/1vAn8fTDPXB4OZg6GEKXOuDjB22NCiCMhx70OMauzX70/edit"
+  version: "1.0.3"
 ---
+import ControlSchemeSwitcher from '@components/ControlSchemeSwitcher.astro';
 import ControlDisplay from '@components/ControlDisplay.astro';
+import ControlCombo from '@components/ControlCombo.astro';
+
+> [Source](https://docs.google.com/document/d/1vAn8fTDPXB4OZg6GEKXOuDjB22NCiCMhx70OMauzX70/edit) · TU4 · 1.0.3
+
+![Gunlance guide header](/wilds/gunlance/images/gl-7760867c639b.png)
+
+By Lemon (93696too), NotDio, and tokendoor ![Gunlance](/wilds/gunlance/images/gl-07f8dc5834d2.png)
+
+For any questions, comments, and general feedback: contact @tokendoor at [Monster Hunter Gathering Hall](https://discord.gg/monsterhunter)
+
+Header by T3h Phish<br />
+
+Gameplay section by Lemon (93696too) and tokendoor.
 
 ## 1. Inputs and Basics
 
 ### 1.1 Weapon Overview
 
-It’s Lance but with a gun. Gunlance shares many similarities to its gun-less counterpart, though it plays completely differently. It trades some of the precision and defense options that Lance offers for Shelling attacks, which ignore hitzone values entirely and, mostly unique to Wilds, a very nice amount of movement built into some of its attacks. Its go-to combos are also much longer and overall less safe than Lance's, though the damage output definitely makes up for its more risky nature.
+It’s Lance but with a gun. Gunlance shares many similarities to its gun-less counterpart, though it plays completely differently. It trades some of the precision and defense options that Lance offers for shelling attacks, which ignore hitzone values entirely and, mostly unique to wilds, a very nice amount of movement built into some of its attacks. Its go-to combos are also much longer and overall less safe than Lance's, though the damage output definitely makes up for its more risky nature.
 
-Gunlance can certainly seem intimidating to learn at first, though I’d say its learning curve is rather smooth once you understand the basics. In Wilds, Gunlance got many general improvements to its gameplay flow; due to this, I’d say it’s more accessible than ever. Don’t fully mistake it for an easy weapon, however: its skill ceiling remains rather high and requires you to get well acquainted with both the weapon’s moveset and especially monster movesets.
+Gunlance can certainly seem intimidating to learn at first, though I’d say its learning curve is rather smooth once you understand the basics. In Wilds Gunlance got many general improvements to it’s gameplay flow, due to this I’d say it’s more accessible than ever. Don’t fully mistake it for an easy weapon however, its skill ceiling remains rather high and requires you to get well acquainted with both the weapon’s moveset and especially monster movesets.
 
 ### 1.2 Move List and Inputs
 
-This first chart covers the inputs for the most important moves in your moveset, as well as baseline information about them.
+<ControlSchemeSwitcher />
 
-| Move | PC Input | Xbox Input | PlayStation Input | Additional Info |
-| --- | --- | --- | --- | --- |
-| Guard | <ControlDisplay game="wilds" action="special_attack" scheme="keyboard" /> | <ControlDisplay game="wilds" action="special_attack" scheme="xbox" /> | <ControlDisplay game="wilds" action="special_attack" scheme="playstation" /> | N/A |
-| Reload | <ControlDisplay game="wilds" action="special_attack" scheme="keyboard" /> + <ControlDisplay game="wilds" action="attack_secondary" scheme="keyboard" /> | <ControlDisplay game="wilds" action="special_attack" scheme="xbox" /> + <ControlDisplay game="wilds" action="attack_secondary" scheme="xbox" /> | <ControlDisplay game="wilds" action="special_attack" scheme="playstation" /> + <ControlDisplay game="wilds" action="attack_secondary" scheme="playstation" /> | Reloads Shells and Wyrmstakes. Both this and Quick Reload have Guard Points at the start. |
-| Quick Reload | <ControlDisplay game="wilds" action="special_attack" scheme="keyboard" /> + <ControlDisplay game="wilds" action="attack_secondary" scheme="keyboard" /> after using most other attacks | <ControlDisplay game="wilds" action="special_attack" scheme="xbox" /> + <ControlDisplay game="wilds" action="attack_secondary" scheme="xbox" /> after using most other attacks | <ControlDisplay game="wilds" action="special_attack" scheme="playstation" /> + <ControlDisplay game="wilds" action="attack_secondary" scheme="playstation" /> after using most other attacks | Only reloads Shells and not Wyrmstakes. |
-| Hop (Sidestep) | <ControlDisplay game="wilds" action="evade" scheme="keyboard" /> | <ControlDisplay game="wilds" action="evade" scheme="xbox" /> | <ControlDisplay game="wilds" action="evade" scheme="playstation" /> | Has fewer invulnerability frames than a standard roll. |
-| Shelling | <ControlDisplay game="wilds" action="attack_secondary" scheme="keyboard" />; can hold any direction | <ControlDisplay game="wilds" action="attack_secondary" scheme="xbox" /> | <ControlDisplay game="wilds" action="attack_secondary" scheme="playstation" /> | Must have at least one Shell loaded. Allows you to move in the direction you input. |
-| Charged Shelling | Hold <ControlDisplay game="wilds" action="attack_secondary" scheme="keyboard" />; more Shells are charged the longer it’s held | Hold <ControlDisplay game="wilds" action="attack_secondary" scheme="xbox" />; more Shells are charged the longer it’s held | Hold <ControlDisplay game="wilds" action="attack_secondary" scheme="playstation" />; more Shells are charged the longer it’s held | Provides the most Wyvern’s Fire gauge charge of any move. |
-| Wyvern’s Fire | <ControlDisplay game="wilds" action="special_attack" scheme="keyboard" /> + <ControlDisplay game="wilds" action="attack_primary" scheme="keyboard" /> + <ControlDisplay game="wilds" action="attack_secondary" scheme="keyboard" /> | <ControlDisplay game="wilds" action="special_attack" scheme="xbox" /> + <ControlDisplay game="wilds" action="attack_primary" scheme="xbox" /> + <ControlDisplay game="wilds" action="attack_secondary" scheme="xbox" /> | <ControlDisplay game="wilds" action="special_attack" scheme="playstation" /> + <ControlDisplay game="wilds" action="attack_primary" scheme="playstation" /> + <ControlDisplay game="wilds" action="attack_secondary" scheme="playstation" /> | Must have at least one Wyvern’s Fire charge. |
-| Sneak Attack | <ControlDisplay game="wilds" action="attack_secondary" scheme="keyboard" /> from behind a monster while undetected | <ControlDisplay game="wilds" action="attack_secondary" scheme="xbox" /> from behind a monster while undetected | <ControlDisplay game="wilds" action="attack_secondary" scheme="playstation" /> from behind a monster while undetected | Has a five-minute cooldown between uses on the same monster. |
-| Overhead Smash | <ControlDisplay game="wilds" action="attack_primary" scheme="keyboard" /> after Rising Slash, Perfect Guard, or Quick Reload | <ControlDisplay game="wilds" action="attack_primary" scheme="xbox" /> after Rising Slash, Perfect Guard, or Quick Reload | <ControlDisplay game="wilds" action="attack_primary" scheme="playstation" /> after Rising Slash, Perfect Guard, or Quick Reload | N/A |
-| Burst Fire | <ControlDisplay game="wilds" action="attack_secondary" scheme="keyboard" /> after Overhead Smash or Jumping Smash | <ControlDisplay game="wilds" action="attack_secondary" scheme="xbox" /> after Overhead Smash or Jumping Smash | <ControlDisplay game="wilds" action="attack_secondary" scheme="playstation" /> after Overhead Smash or Jumping Smash | N/A |
-| Lunging Upthrust | Usually <ControlDisplay game="wilds" action="attack_primary" scheme="keyboard" /> + forward; <ControlDisplay game="wilds" action="attack_primary" scheme="keyboard" /> + <ControlDisplay game="wilds" action="attack_secondary" scheme="keyboard" /> + forward after any Lateral Thrust or Guard Thrust | Usually <ControlDisplay game="wilds" action="attack_primary" scheme="xbox" /> + forward; <ControlDisplay game="wilds" action="attack_primary" scheme="xbox" /> + <ControlDisplay game="wilds" action="attack_secondary" scheme="xbox" /> + forward after any Lateral Thrust or Guard Thrust | Usually <ControlDisplay game="wilds" action="attack_primary" scheme="playstation" /> + forward; <ControlDisplay game="wilds" action="attack_primary" scheme="playstation" /> + <ControlDisplay game="wilds" action="attack_secondary" scheme="playstation" /> + forward after any Lateral Thrust or Guard Thrust | Can be cancelled into a Shell, making it a great movement option. |
-| Moving Wide Sweep | <ControlDisplay game="wilds" action="attack_primary" scheme="keyboard" /> + forward after a Shell, Sneak Attack, or successful Power Clash | <ControlDisplay game="wilds" action="attack_primary" scheme="xbox" /> + forward after a Shell, Sneak Attack, or successful Power Clash | <ControlDisplay game="wilds" action="attack_primary" scheme="playstation" /> + forward after a Shell, Sneak Attack, or successful Power Clash | Has the same properties as Wide Sweep, but provides much more movement. |
-| Wyrmstake Full Blast | <ControlDisplay game="wilds" action="attack_primary" scheme="keyboard" /> + <ControlDisplay game="wilds" action="attack_secondary" scheme="keyboard" /> after any Wide Sweep or Aerial Burst | <ControlDisplay game="wilds" action="attack_primary" scheme="xbox" /> + <ControlDisplay game="wilds" action="attack_secondary" scheme="xbox" /> after any Wide Sweep or Aerial Burst | <ControlDisplay game="wilds" action="attack_primary" scheme="playstation" /> + <ControlDisplay game="wilds" action="attack_secondary" scheme="playstation" /> after any Wide Sweep or Aerial Burst | N/A |
-| Multi Wyrmstake Full Blast | <ControlDisplay game="wilds" action="attack_primary" scheme="keyboard" /> or <ControlDisplay game="wilds" action="attack_secondary" scheme="keyboard" /> after Wyrmstake Full Blast | <ControlDisplay game="wilds" action="attack_primary" scheme="xbox" /> or <ControlDisplay game="wilds" action="attack_secondary" scheme="xbox" /> after Wyrmstake Full Blast | <ControlDisplay game="wilds" action="attack_primary" scheme="playstation" /> or <ControlDisplay game="wilds" action="attack_secondary" scheme="playstation" /> after Wyrmstake Full Blast | Has a Guard Point at the start of the move during the reload and another at the end during the Wyrmstake Thrust. |
+This first chart will cover the inputs for the most important moves in your moveset, as well as covering baseline information about them.
 
-This second chart covers less relevant moves. They are not covered in depth because none are currently strong enough to see much use.
+<table>
+<tr><th>Move</th><th>Input</th><th>Additional Info</th></tr>
+<tr><td>Guard</td><td><ControlDisplay action="special_attack" /></td><td>N/A</td></tr>
+<tr><td>Reload</td><td><ControlCombo name="specialSecondary" /></td><td>Reloads shells and wyrmstakes. Both this and Quick Reload have Guard Points at the start.</td></tr>
+<tr><td>Quick Reload</td><td><ControlCombo name="specialSecondary" /> after using most other attacks</td><td>Only reloads shells but not wyrmstakes</td></tr>
+<tr><td>Hop (Sidestep)</td><td><ControlDisplay action="evade" /></td><td>Has less I-Frames than a standard roll</td></tr>
+<tr><td>Shelling</td><td><ControlDisplay action="attack_secondary" />, can hold any direction</td><td>Must have at least 1 shell loaded. Allows you to move in the direction you input</td></tr>
+<tr><td>Charged Shelling</td><td><ControlCombo name="holdSecondary" />, more shells are charged the longer it’s held</td><td>Provides the most Wyvern’s Fire gauge charge out of any move</td></tr>
+<tr><td>Wyvern’s Fire</td><td><ControlCombo name="triple" /></td><td>Must have at least 1 Wyvern’s Fire charge</td></tr>
+<tr><td>Sneak Attack</td><td><ControlDisplay action="attack_secondary" /> behind when behind a Monster while you’re undetected</td><td>This has a 5 minute cooldown between usage on the same monster</td></tr>
+<tr><td>Overhead Smash</td><td><ControlDisplay action="attack_primary" /> after a Rising Slash, Perfect Guard or Quick Reload</td><td>N/A</td></tr>
+<tr><td>Burst Fire</td><td><ControlDisplay action="attack_secondary" /> after an Overhead Smash or Jumping Smash</td><td>N/A</td></tr>
+<tr><td>Lunging Upthrust</td><td><ControlDisplay action="attack_primary" /> + forward usually, but <ControlCombo name="both" /> + forward after any Lateral Thrust or Guard Thrust</td><td>Can be cancelled into a shell, which makes for a great movement option</td></tr>
+<tr><td>Moving Wide Sweep</td><td><ControlDisplay action="attack_primary" /> + forward after a Shell, Sneak Attack or successful Power Clash</td><td>Has the same properties as Wide Sweep, though provides much more movement</td></tr>
+<tr><td>Wyrmstake Full Blast</td><td><ControlCombo name="both" /> after any Wide Sweep or Aerial Burst</td><td>N/A</td></tr>
+<tr><td>Multi Wyrmstake Full Blast</td><td><ControlCombo name="eitherAttack" /> after Wyrmstake Full Blast</td><td>Has a Guard Point at the start of the move during the Reload, and another at the end during the Wyrmstake Thrust.</td></tr>
+</table>
 
-| Move | PC Input | Xbox Input | PlayStation Input | Additional Info |
-| --- | --- | --- | --- | --- |
-| Wyrmstake Cannon | <ControlDisplay game="wilds" action="attack_primary" scheme="keyboard" /> after any Wide Sweep | <ControlDisplay game="wilds" action="attack_primary" scheme="xbox" /> after any Wide Sweep | <ControlDisplay game="wilds" action="attack_primary" scheme="playstation" /> after any Wide Sweep | Must have a Wyrmstake loaded. |
-| Lateral Thrust 1–2 | <ControlDisplay game="wilds" action="attack_primary" scheme="keyboard" /> 1–2 times | <ControlDisplay game="wilds" action="attack_primary" scheme="xbox" /> 1–2 times | <ControlDisplay game="wilds" action="attack_primary" scheme="playstation" /> 1–2 times | N/A |
-| Guard Thrust 1–3 | <ControlDisplay game="wilds" action="attack_primary" scheme="keyboard" /> + <ControlDisplay game="wilds" action="special_attack" scheme="keyboard" /> 1–3 times | <ControlDisplay game="wilds" action="attack_primary" scheme="xbox" /> + <ControlDisplay game="wilds" action="special_attack" scheme="xbox" /> 1–3 times | <ControlDisplay game="wilds" action="attack_primary" scheme="playstation" /> + <ControlDisplay game="wilds" action="special_attack" scheme="playstation" /> 1–3 times | N/A |
-| Rising Slash | <ControlDisplay game="wilds" action="attack_primary" scheme="keyboard" /> + <ControlDisplay game="wilds" action="attack_secondary" scheme="keyboard" /> | <ControlDisplay game="wilds" action="attack_primary" scheme="xbox" /> + <ControlDisplay game="wilds" action="attack_secondary" scheme="xbox" /> | <ControlDisplay game="wilds" action="attack_primary" scheme="playstation" /> + <ControlDisplay game="wilds" action="attack_secondary" scheme="playstation" /> | Can be cancelled with a Shell. |
-| Wide Sweep | <ControlDisplay game="wilds" action="attack_primary" scheme="keyboard" /> after Lateral Thrust 2, Guard Thrust 2 or 3, Overhead Smash, Jumping Smash, or Burst Fire | <ControlDisplay game="wilds" action="attack_primary" scheme="xbox" /> after Lateral Thrust 2, Guard Thrust 2 or 3, Overhead Smash, Jumping Smash, or Burst Fire | <ControlDisplay game="wilds" action="attack_primary" scheme="playstation" /> after Lateral Thrust 2, Guard Thrust 2 or 3, Overhead Smash, Jumping Smash, or Burst Fire | Has the same properties as Moving Wide Sweep, but provides much less movement. |
-| Drake Auger (Focus Strike) | <ControlDisplay game="wilds" action="focus_strike" scheme="keyboard" /> while in Focus Mode | <ControlDisplay game="wilds" action="focus_strike" scheme="xbox" /> while in Focus Mode | <ControlDisplay game="wilds" action="focus_strike" scheme="playstation" /> while in Focus Mode | Can be cancelled with a Hop or Guard if it does not hit a Wound. |
-| Jumping Thrust | <ControlDisplay game="wilds" action="attack_primary" scheme="keyboard" /> while midair | <ControlDisplay game="wilds" action="attack_primary" scheme="xbox" /> while midair | <ControlDisplay game="wilds" action="attack_primary" scheme="playstation" /> while midair | Does 57% more mounting damage than Jumping Smash. |
-| Jumping Smash | <ControlDisplay game="wilds" action="special_attack" scheme="keyboard" /> while midair | <ControlDisplay game="wilds" action="special_attack" scheme="xbox" /> while midair | <ControlDisplay game="wilds" action="special_attack" scheme="playstation" /> while midair | Reloads Shells but not the Wyrmstake. |
-| Aerial Burst | <ControlDisplay game="wilds" action="attack_secondary" scheme="keyboard" /> while midair, or <ControlDisplay game="wilds" action="attack_primary" scheme="keyboard" /> + <ControlDisplay game="wilds" action="attack_secondary" scheme="keyboard" /> while on your Seikret | <ControlDisplay game="wilds" action="attack_secondary" scheme="xbox" /> while midair, or<br /><ControlDisplay game="wilds" action="attack_primary" scheme="xbox" /> + <ControlDisplay game="wilds" action="attack_secondary" scheme="xbox" /> while on your Seikret | <ControlDisplay game="wilds" action="attack_secondary" scheme="playstation" /> while midair, or<br /><ControlDisplay game="wilds" action="attack_primary" scheme="playstation" /> + <ControlDisplay game="wilds" action="attack_secondary" scheme="playstation" /> while on your Seikret | Does no mounting damage. |
-| Jumping Rising Slash | <ControlDisplay game="wilds" action="attack_primary" scheme="keyboard" /> while sliding down a slope | <ControlDisplay game="wilds" action="attack_primary" scheme="xbox" /> while sliding down a slope | <ControlDisplay game="wilds" action="attack_primary" scheme="playstation" /> while sliding down a slope | N/A |
-| Riding Attack | Hold <ControlDisplay game="wilds" action="attack_primary" scheme="keyboard" /> while riding your Seikret; release or tap to do the finisher | Hold <ControlDisplay game="wilds" action="attack_primary" scheme="xbox" /> while riding your Seikret; release or tap to do the finisher | Hold <ControlDisplay game="wilds" action="attack_primary" scheme="playstation" /> while riding your Seikret; release or tap to do the finisher | Why? |
+This second chart will cover all the less relevant moves. These will not currently be covered too in depth in this guide, as none of them are all that great or worth using.
+
+<table>
+<tr><th>Move</th><th>Input</th><th>Additional Info</th></tr>
+<tr><td>Wyrmstake Cannon</td><td><ControlDisplay action="attack_primary" /> after any Wide Sweep</td><td>Must have a wyrmstake loaded</td></tr>
+<tr><td>Lateral Thrust 1-2</td><td><ControlDisplay action="attack_primary" /> 1-2 times</td><td>N/A</td></tr>
+<tr><td>Guard Thrust 1-3</td><td><ControlCombo name="primarySpecial" /> 1-3 times</td><td>N/A</td></tr>
+<tr><td>Rising Slash</td><td><ControlCombo name="both" /></td><td>Can be cancelled with a shell</td></tr>
+<tr><td>Wide Sweep</td><td><ControlDisplay action="attack_primary" /> after a Lateral Thrust 2, Guard Thrust 2 or 3, Overhead Smash, Jumping Smash or Burst Fire</td><td>Has the same properties as Moving Wide Sweep, though provides much less movement</td></tr>
+<tr><td>Drake Auger (Focus Strike)</td><td><ControlDisplay action="focus_strike" /> while in Focus Mode (<ControlDisplay action="focus_mode" />)</td><td>You can cancel this with a Hop or a Guard, if it does not hit a Wound</td></tr>
+<tr><td>Jumping Thrust</td><td><ControlDisplay action="attack_primary" /> while midair</td><td>Does 57% more mounting damage than Jumping Smash</td></tr>
+<tr><td>Jumping Smash</td><td><ControlDisplay action="special_attack" /> while midair</td><td>Reloads shells but not wyrmstakes</td></tr>
+<tr><td>Aerial Burst</td><td><ControlDisplay action="attack_secondary" /> while midair, or <ControlCombo name="both" /> while on your Seikrat</td><td>Does no mounting damage</td></tr>
+<tr><td>Jumping Rising Slash</td><td><ControlDisplay action="attack_primary" /> while sliding down a slope</td><td>N/A</td></tr>
+<tr><td>Riding Attack</td><td><ControlCombo name="holdPrimary" /> while riding your Seikrat, release or just tap to do the finisher.</td><td>Why?</td></tr>
+</table>
 
 ## 2. Mechanics
 
 ### 2.1 Ammo Types
 
-Gunlance has three ammo types to manage.
+Gunlance has 3 ammo types to manage.
 
-> The source document includes an accompanying ammo-gauge figure. It is still available in the [original gameplay guide](https://docs.google.com/document/d/1vAn8fTDPXB4OZg6GEKXOuDjB22NCiCMhx70OMauzX70/edit?tab=t.mxmyo7mvloli).
+![2.1 Ammo Types](/wilds/gunlance/images/gl-829d7f6d2996.png)
 
-From left to right: Wyvern’s Fire, Wyrmstake, and Shells.
+From left to right, Wyvern’s Fire, Wyrmstake and Shells.
 
 #### 2.1.1 Shells
 
-Shells are the core of Gunlance and are used to perform different Shelling attacks. Shells ignore hitzones, can’t crit, don’t scale off sharpness or element, do a fixed amount of fire damage, and scale off raw. Shells can be reloaded by either a regular Reload or a Quick Reload.
+Shells are the core of Gunlance, they are used to perform different shelling attacks. Shells ignore hitzones, <strong>cannot</strong> crit, do <strong>not</strong> scale off of sharpness or element, do a fixed amount of fire damage and scale off of raw. Shells can be reloaded by either a regular <strong>Reload</strong> or a <strong>Quick Reload</strong>.
 
-Attacks that consume Shells include:
+The attacks that consume these are:
 
 - Shelling
+
 - Charged Shelling
+
 - Wyrmstake Full Blast
-- Multi Wyrmstake Full Blast
+
+- Multi-Wyrmstake Full Blast
+
 - Burst Fire
+
 - Aerial Burst
+
 - Power Clash
 
 #### 2.1.2 Wyrmstake
 
-Wyrmstake is required to use Wyrmstake Cannon and can be used after any Wide Sweep. Wyrmstakes can be reloaded by a regular Reload but not a Quick Reload. The attack starts with the thrust, then the attach and ticks, and ends with the explosion.
+A wyrmstake is required to use a <strong>Wyrmstake Cannon</strong>, and can be used after any <strong>Wide Sweep</strong>. This starts with the thrust, then the attach, then the ticks and ends with the explosion. Wyrmstake ticks scale with raw and hitzones, but <strong>not</strong> sharpness while the explosion ignores hitzones and scales with raw. Can be reloaded by a regular <strong>Reload</strong> but not a <strong>Quick Reload</strong>.
 
-Attacks that consume a Wyrmstake include:
+The attacks that consume this are:
 
-- Wyrmstake Cannon
-- Wyrmstake Full Blast
-- Multi Wyrmstake Full Blast
-- Focus Strike (Drake Auger)
+- Wyrmstake Cannon (9 ticks)
+
+- Wyrmstake Full Blast (9 ticks)
+
+- Multi-Wyrmstake Full Blast (15 ticks)
+
+- Drake Auger (Focus Strike)
 
 #### 2.1.3 Wyvern’s Fire
 
-You need to charge this gauge to use Wyvern’s Fire, and you can hold two charges at once. You gain charge primarily by landing attacks, and additionally over time.
+You need to charge this gauge in order to use <strong>Wyvern’s Fire</strong>, you can hold 2 charges at once. Charge is gained primarily by landing attacks as well as passively over time. <strong>Charged Shelling</strong> is the most efficient attack that charges <strong>Wyvern’s Fire</strong> gauge the fastest. Hits for five instances of damage, ignoring hitzones and scaling with raw.
 
-The normal version of this move is rather slow, but there is a significantly faster version. You can access the fast version after any Wyrmstake, Perfect Guard, successful Power Clash, or initial Wyvern’s Fire.
+### 2.2. Shelling Types
 
-### 2.2 Shelling Types
+There are 3 Shelling Types: <strong>Normal</strong>, <strong>Wide</strong> and <strong>Long</strong>, each of these come with their own advantages.
 
-There are three Shelling Types—Normal, Wide, and Long—and each comes with its own perks.
+- <strong>Normal</strong>
 
-- Normal has the highest Shell capacity at six, but the lowest damage per Shell.
-- Wide has the lowest Shell capacity at two, but the highest damage per Shell, higher Wyvern’s Fire damage, and a wider Shell explosion.
-- Long has an average Shell capacity at three, higher Wyrmstake Cannon damage, and a farther-reaching Shell explosion.
+- Largest Magazine Size: 6 shells
 
-In previous games these differences changed the playstyle of each Shelling Type. In Wilds, each Shelling Type plays largely the same with some exceptions.
+- Lowest damage per shell
+
+- Strongest Burst Fire
+
+- Strongest Wyrmstake Full Blast
+
+- <strong>Wide</strong>
+
+- Smallest Magazine Size : 2 shells
+
+- Highest damage per shell
+
+- Strongest Wyvern’s Fire
+
+- <strong>Long</strong>
+
+- Medium Magazine Size: 3 shells
+
+- Medium damage per shell
+
+- Strongest wyrmstake
 
 ### 2.3 Shelling Power
 
-Shelling Levels have been renamed to “Shelling Power” and given a less intuitive naming scheme. This guide refers to them as Shelling Levels using the old naming scheme.
+Shelling Levels have been renamed to “Shelling Power” and have been given a much less intuitive naming scheme, for this guide I will be referring to them as Shelling Levels and using the old naming scheme.
 
-- Slightly Weak = Level 1
-- Normal = Level 2
-- Slightly Strong = Level 3
+- <strong>Slightly Weak</strong> = Level 1
 
-Shelling Levels determine the damage of your ammo types. The damage increase per level is roughly 22–25%. There are seven levels coded into the game, though only three are currently available.
+- <strong>Normal</strong> = Level 2
+
+- <strong>Slightly Strong</strong> = Level 3
+
+- <strong>Strong</strong> = Level 4 (only on <strong>Cornpopper Gunlance</strong>)
+
+Shelling Levels determine the damage of your ammo types.
 
 ### 2.4 Focus Mode/Strike
 
-Gunlance doesn’t benefit much from its Focus Strike because it is rather weak, though it can be used in smaller windows or during monster attacks to force a stagger. Focus Mode still provides its usual benefits: the ability to aim moves more directly and a sort of “pull” toward the target on some moves.
+Gunlance does not really benefit from its Focus Strike, <strong>Drake Auger</strong>, as it is rather weak, though it can be used in smaller windows or to force stagger monsters mid attack.
+
+Focus Mode still provides its benefits. The ability to more directly aim your moves is always useful, and especially the sort of “pull” to a target that Focus Mode adds to some moves.
 
 ### 2.5 Perfect Guard
 
-A Perfect Guard is performed by guarding just before an attack hits. Compared with a regular Guard, a Perfect Guard reduces chip damage and knockback and provides different follow-ups:
+A Perfect Guard is performed by inputting Guard just before getting hit by an attack. Blocking an attack with a Perfect Guard, rather than a regular Guard, reduces chip damage, knockback and provides different follow-ups.
+
+The 2 different follow-ups that you have access to are:
 
 - Overhead Smash
-- Fast Wyvern’s Fire
 
-See [Perfect Guard Follow-up](#411-perfect-guard-follow-up) for recommended punish options.
+- Fast Wyvern’s Fire
 
 ### 2.6 Guard Points
 
-Guard Points are frames during an attack or move when your Guard is also active. You can identify them by a white glow on your shield.
+Guard Points are frames in an attack or move where your Guard is also active, you can see this visually by a white glow on your shield.
 
-These Guard Points occur:
+These Guard Points are:
 
-- At the start of regular Reload; counts as a Perfect Guard.
-- At the start of Quick Reload; counts as a Perfect Guard.
-- At the start of Multi Wyrmstake Full Blast; does not count as a Perfect Guard.
-- At the end of Multi Wyrmstake Full Blast; does not count as a Perfect Guard.
+- At the start of regular Reload, is a Perfect Guard
 
-Because the Guard Points in Multi Wyrmstake Full Blast are not Perfect Guards, insufficient levels of the Guard skill can cause stronger attacks to knock you out of the move.
+- At the start of Quick Reload, is a Perfect Guard
+
+- At the start of Multi-Wyrmstake Full Blast, is not a Perfect Guard
+
+- At the end of Multi-Wyrmstake Full Blast, is not a Perfect Guard
 
 ### 2.7 Power Clash
 
-On some monsters you can trigger a Power Clash by guarding their attacks; Perfect Guards trigger these faster. After a successful Power Clash, you can go directly into Moving Wide Sweep or fast Wyvern’s Fire.
+On some monsters you can trigger a Power Clash by guarding their attacks, Perfect Guards make these trigger faster. After a successful Power Clash you can go directly into a <strong>Moving Wide Sweep</strong> or a fast <strong>Wyvern’s Fire</strong>.
 
 ### 2.8 Sneak Attack
 
-You can perform a Sneak Attack with your Shelling button while behind an undetected monster that is not engaged in combat. It has a five-minute cooldown.
+You can perform a Sneak Attack by pressing <ControlDisplay action="attack_secondary" /> when behind a monster while you are undetected and the monster isn’t engaged in combat, this has a 5 minute cooldown.
 
-You can go directly into Moving Wide Sweep after a Sneak Attack.
+You can go directly into a <strong>Moving Wide Sweep</strong> after a Sneak Attack.
 
-## 3. Playstyle, Important Moves, and Movement Options
-
-Different Shelling Types used to have distinct playstyles. In Wilds they largely share the same plan: use Wyrmstake Full Blast and its Multi Wyrmstake Full Blast follow-up as often as possible.
+## 3. Important Moves and Movement Options
 
 ### 3.1 Wyrmstake Full Blast
 
-This is the main flashy new move Gunlance received in Wilds. It consumes all currently loaded Shells and the Wyrmstake Cannon for one big attack. The flashiness isn't just for show: this move and its follow-up are the strongest moves Gunlance has.
+This is the main damage combo that Gunlance receives in Wilds, it consumes all your currently loaded shells and wyrmstake for 1 big move. This move and its follow-up offer the highest sustained damage available to Gunlance.
 
-It can only be used after Wide Sweep, Moving Wide Sweep, or Aerial Burst. The Shells used in this move have the same roughly 1.2× damage multiplier as the Shells in Burst Fire.
+This move can only be used after a <strong>Wide Sweep</strong>, <strong>Moving Wide Sweep</strong> or <strong>Aerial burst</strong>. Shells consumed in <strong>Wyrmstake Full Blast</strong> receive a slightly higher damage modifier (Normal: 1.25x; Wide: 1.05x; Long: 1.1x) but less than the modifier to <strong>Burst Fire</strong> (Normal: 1.4x; Wide: 1.35x; Long: 1.4x).
 
-### 3.2 Multi Wyrmstake Full Blast
+### 3.2 Multi-Wyrmstake Full Blast
 
-This Wyrmstake Full Blast follow-up reloads before repeating the move, adding more Wyrmstake ticks, a 1.1× damage multiplier to the Wyrmstake explosion, and Guard Points.
+This is the follow-up to <strong>Wyrmstake</strong><strong> Full Blast</strong>, which <strong>Reloads</strong> before repeating the move again, but with 15 ticks of damage to the wyrmstake, a 1.1x damage multiplier on the wyrmstake explosion, and Guard Points.
 
-#### 3.2.1 Multi Wyrmstake Full Blast Guard Points
+#### 3.2.1 Multi-Wyrmstake Full Blast Guard Points
 
-These Guard Points do not count as Perfect Guards, so you can be knocked out of them if your Guard level is insufficient for the blocked attack.
-
-The game lets you delay Multi Wyrmstake Full Blast slightly, allowing you to adjust the timing of its Guard Points. Learning to use them is pivotal for improving at the weapon because they open many damage opportunities. The first Guard Point is fairly easy to use; the second is much harder and requires good matchup knowledge.
+The follow-up <strong>Multi-Wyrmstake Full Blast</strong> has a regular Guard Point on initial <strong>Reload</strong> as well as <strong>Wyrmstake Thrust</strong>. Remember, they are <strong>not</strong> counted as Perfect Guards, meaning you can get knocked out of them if your Guard level is not high enough to block an attack. Refer [here](https://docs.google.com/document/d/1vAn8fTDPXB4OZg6GEKXOuDjB22NCiCMhx70OMauzX70/edit?pli=1&tab=t.mxmyo7mvloli#heading=h.9e0omuydbjpq) for more info on Guard Points.
 
 ### 3.3 Wyvern’s Fire
 
-Wyvern’s Fire is a great burst-damage option and should be used whenever it is charged. Avoid sitting at both charges for long because any excess gauge gain is wasted. Always aim to use the fast version: it is safer and leads to better sustained damage.
+<strong>Wyvern’s Fire</strong> offers the highest amount of burst damage within a single attack. Ideally, it should be used as soon as both charges are available as you won't be getting any value from excess gauge charge. <strong>Wide</strong> receives a larger damage modifier (∼1.18x) than <strong>Normal</strong> and <strong>Long</strong>.
+
+The normal version of this move is rather slow, though there is a version of it which is significantly faster. You can access the fast version of this move after any wyrmstake, Perfect Guard, successful Power Clash or an initial <strong>Wyvern’s Fire</strong>. Aim to use the fast version of this move as it is both safer and leads to better sustained DPS.
+
+However, be aware that the recovery frames for which your character will be unable to move or guard after this attack are quite long so avoid using unless you are confident that you have enough time to react or that the monster will stagger. Stacking together two <strong>Wyvern’s Fires</strong> can often cause enough recoil animation to further distance yourself from the monster helping mitigate the risk of getting hit.
 
 ### 3.4 Burst Fire
 
-Burst Fire is the safest alternative for consistent damage outside Wyrmstake Full Blast. It is ideal for smaller openings and Perfect Guard counters, and it expends the entire clip on use. Normal Shelling benefits most because it receives a larger damage modifier.
+The safest alternative move for consistent damage aside from <strong>Wyrmstake Full Blast</strong>, ideal for smaller openings and after Perfect Guard counters. Expends the entire clip upon use. <strong>Normal</strong> benefits the most with a 1.4x damage modifier and large clip size. <strong>Long</strong> receives an equivalent 1.4x modifier while <strong>Wide</strong> receives 1.35x.
 
 ### 3.5 Charged Shelling
 
-Normal Shelling generally does not recommend frequent Charged Shelling because fully charging its larger clip takes too long and receives a reduced damage modifier.
+<strong>Normal</strong> type does not recommend frequent use of <strong>Charged Shelling</strong> due to the amount of time required to fully charge the entire shell magazine. However, <strong>Wide</strong> does make frequent use of <strong>Charged Shelling</strong> due to fewer shells and substantial <strong>Wyvern’s Fire</strong> gauge.
 
-Wide Shelling uses Charged Shelling frequently because of its smaller clip and substantial Wyvern’s Fire gauge gain, plus Wide's larger damage modifier.
+Previous Monster Hunter titles provided different <strong>Charged Shelling</strong> modifiers between shelling types, Wilds equalizes the <strong>Charged Shelling</strong> modifier to 1.8x between all types.
 
-You can reach full charge faster by timing the release manually instead of waiting for automatic release. There is both a visual and audio cue when a Shell is done charging.
+You can get the full charge faster if you manually time the release rather than waiting for it to automatically release. There’s both a visual and an audio cue for when a shell is done charging.
 
 ### 3.6 Reloads
 
-Reload when you run out of ammo.
+reload when no ammo lol
 
 #### 3.6.1 Reload Guard Points
 
-You can use Reload Guard Points to widen the Perfect Guard window by chaining the Guard's Perfect Guard frames into the Guard Point. Blocking an attack with these Guard Points speeds up the end of both Reloads.
+Additional details about these Guard Points are [here](https://docs.google.com/document/d/1vAn8fTDPXB4OZg6GEKXOuDjB22NCiCMhx70OMauzX70/edit#heading=h.9e0omuydbjpq).
+
+You can use these Guard Points to widen the <strong>Perfect Guard</strong> window, by chaining the Perfect Guard frames of Guard into the Perfect Guard frames of the Guard Points. Blocking an attack with these Guard Points will speed the ending of both the <strong>Reloads</strong>.
 
 ### 3.7 Movement Options
 
-- **Shorter distances:** Shell → Moving Wide Sweep. Hop at the start if you need slightly more distance.
-- **Longer distances:** Hop → Lunging Upthrust → cancel with Shelling. This loops back into the first step, and you can optionally use Moving Wide Sweep after the Shell.
+- <strong>Shorter distances</strong>: Shell -&gt; Moving Wide Sweep, hop at the start if you need slightly more distance.
 
-Moving Wide Sweep is especially valuable because it can lead into Wyrmstake Full Blast. Backhopping toward a target remains possible, though it has less utility than before. Holding Guard lets you chain backhops faster; the easiest method is to hold Guard, mash dodge, and hold backward in Focus Mode. Manually timed inputs appear more consistent but are harder to execute.
+- <strong>Longer distances</strong>: Hop -&gt; Lunging Upthrust -&gt; cancel it with shelling, loopable back into step 1. Alternatively, go into a Moving Wide Sweep after the shell.
 
-Focus Mode gives some moves a pull toward the target that increases the distance they cover.
+<strong>Moving Wide Sweep</strong> is especially great, as it allows you to use <strong>Wyrmstake Full Blast</strong> after.
 
-## 4. Optimal Damage Combos and Loops
+Backhopping towards a target still remains as an option, though its usage and utility are now much more limited. Using Guard, you can chain them faster. Easiest way to do this is to just hold <strong>Guard</strong> and mash the dodge button while also holding backwards in Focus Mode. Seems to be more consistent when manually timing inputs, though much harder to do consistently.
 
-I hope you like Wyrmstake Full Blast.
+[Video examples of the movement options](https://imgur.com/a/GUNtyAA)
+
+Focus Mode automatically soft locks to a target with some moves increasing the distance gained.
+
+## 4. Playstyles, Optimal Damage Combos and Loops
+
+While previous Monster Hunter titles supported different playstyles to shelling types, Wilds largely centralizes all shelling playstyles around utilizing the <strong>Wyrmstake Full Blast</strong> and follow-up <strong>Multi-Wyrmstake Full Blast</strong> combo as much as possible.
+
+However, with the mechanical changes introduced in Wilds to how <strong>Charged Shelling</strong> and <strong>Wyvern’s Fire</strong> works, it does serve as a viable alternative playstyle for <strong>Wide</strong> that performs competitively with <strong>Wyrmstake Full Blast</strong> spamming and even outperforms in many endgame matchups.
 
 ### 4.1 Wyrmstake Full Blast Combo
 
-**Shelling → Moving Wide Sweep → Wyrmstake Full Blast → Multi Wyrmstake Full Blast**
+<strong>Shell → Moving Wide Sweep → Wyrmstake Full Blast → Multi-Wyrmstake Full Blast / Wyvern’s Fire</strong>
 
-This is Gunlance's highest-damage combo and will be used very often. It is lengthy, but there are many safe opportunities once you learn to exploit the movement from Shelling and Moving Wide Sweep and the Guard Points in Multi Wyrmstake Full Blast.
+The longest combo available to Gunlance provides the most sustained damage but leaves you stationary and open for a long duration. As the game allows you to slightly delay <strong>Multi-Wyrmstake Full Blast</strong>, you can buffer the input to adjust the timing of the Guard Points. Alternatively, transition into a fast <strong>Wyvern’s Fire</strong> immediately after <strong>Wyrmstake Full Blast</strong>.
 
-Earplugs is particularly valuable because it lets you ignore roars, creating many free openings. It is useful for both comfort and damage.
+Consider running <strong>Earplugs</strong> for more attack openings.
 
 #### 4.1.1 Perfect Guard Follow-up
 
-- Shelling → Moving Wide Sweep → Wyrmstake Full Blast → Multi Wyrmstake Full Blast
-- Overhead Smash → Wide Sweep → Wyrmstake Full Blast → Multi Wyrmstake Full Blast
-- Overhead Smash → Burst Fire
+<strong>Perfect Guard → Shell → Moving Wide Sweep → Wyrmstake Full Blast</strong>
 
-The standard Shelling variation is best in most scenarios. The Overhead Smash variation does more damage, but is slightly slower and loses the repositioning from Shelling and Moving Wide Sweep. The Burst Fire variation is the safest and least committal, letting you return to Guard sooner.
+<strong>Perfect Guard → Wyvern’s Fire</strong>
 
-You can instead use fast Wyvern’s Fire if a charge is available.
+<strong>Perfect Guard → Overhead Smash → Burst Fire</strong>
 
-#### 4.1.2 Sneak Attack Follow-up/Opener
+<strong>Perfect Guard → Charged Shelling</strong> (<strong>Wide</strong>)
 
-**Moving Wide Sweep → Wyrmstake Full Blast → Multi Wyrmstake Full Blast**
+<strong>Wyvern’s Fire</strong> after Perfect Guard is the fast charge variation. <strong>Burst Fire</strong> or <strong>Charged Shell</strong> for smaller openings.
 
-This is the standard opening for every fight and assumes Earplugs so you can ignore the roar. Multi Wyrmstake Full Blast is not completely safe on every monster; use one or two Wyvern’s Fires in matchups where it is unsafe.
+### 4.2 Full Burst Loop (Normal)
 
-#### 4.1.3 Power Clash Follow-up
+<strong>Rising Slash / Lunging Upthrust / Perfect Guard → Overhead Smash → Burst Fire → Wide Sweep → Quick Reload → </strong><em><strong>Repeat from Overhead Smash</strong></em>
 
-**Moving Wide Sweep → Wyrmstake Full Blast → Multi Wyrmstake Full Blast**
+While not as damaging as <strong>Wyrmstake Full Blast</strong> this damage loop still provides modest dps when used in repetition, but more importantly is significantly safer and less committal allowing for a faster Perfect Guard or dodge response.
 
-Power Clash gives enough time to perform Wyrmstake Full Blast safely, though Multi Wyrmstake Full Blast can be trickier. Roars with Earplugs, topples, and some flinches make it free; otherwise, you may need its Guard Points. These Guard Points remain unsafe against some multi-hit attacks.
+Ideal for when you are unlikely able to commit to an entire Wyrmstake Full Blast combo. Repeat the loop as many times as necessary until countering an attack or transition to <strong>Wyrmstake Full Blast</strong> from <strong>Wide Sweep</strong>.
 
-Fast Wyvern’s Fire is an alternative when a charge is available. A second Wyvern’s Fire is sometimes safe depending on the monster's next action.
+### 4.3 Charged Shelling Loop (Wide)
 
-### 4.2 Full Burst Loop
+<strong>Charged Shelling (all shells) → Quick Reload</strong> → <em><strong>Repeat Charged Shell</strong></em>
 
-**Rising Slash/Lunging Upthrust/Perfect Guard → Overhead Smash → Burst Fire → Wide Sweep → Quick Reload → repeat from Overhead Smash**
+For use on <strong>Wide</strong> shelling. Does the same amount of damage as a single <strong>Normal Burst Fire</strong> before additional damage skills. More importantly, gives enough gauge for two entire <strong>Wyvern’s Fire</strong> charges after 5 loops, within 4 loops with <strong>Load Shells 2</strong>, and 3 loops with <strong>Load Shells 2</strong> + <strong>Focus 3</strong>.
 
-While it deals less damage than the Wyrmstake Full Blast combo, this loop still provides modest sustained damage and is significantly safer and less committal, allowing a faster Perfect Guard or dodge response.
+Can also be used on <strong>Long</strong>.
 
-Use it when you cannot commit to an entire Wyrmstake Full Blast combo. Repeat until you need to counter an attack or transition from Wide Sweep into Wyrmstake Full Blast.
+### 4.4 Wyrmstake Full Blast vs. Wyvern’s Fire (Wide)
+
+The authors mark this comparison as a work in progress.
+
+general note: <strong>Wyrmstake Full Blast</strong> spam is better when matchup provides consistent and frequent <strong>Wyrmstake</strong> and <strong>Multi-Wyrmstake Full Blast</strong> openings.
+
+<strong>Charged Shelling + Wyvern’s Fire</strong> loop is better when openings are not long enough to use the entire <strong>Wyrmstake Full Blast</strong> combo (applies to most fights at <strong>10★</strong>)
 
 ## 5. Closing Thoughts
 
-Wyrmstake Full Blast.
+99% of Multi-Wyrmstake Full Blast gamblers quit right before winning big!!!
+
+### Changelog
+
+1.0.0
+
+- Initial release
+
+1.0.1
+
+- More alternative builds
+
+- Added “Changes Throughout Updates”
+
+- Added “Other Considerations”
+
+1.0.2
+
+- Added “Shelling Formula”
+
+1.0.3
+
+- Minor formatting changes
+
+1.1
+
+- Updated builds for patch 1.0.11
+
+1.1.1
+
+- Some small general changes
+
+- Added “Foray!!!” meme build
+
+1.1.2
+
+- Removed “Other Considerations”
+
+- Minor wording changes
+
+- Added “Possible Alterations” under some builds
+
+- Expanded upon the “FAQs” section of “Part 3: Endgame Build Guide”
+
+1.1.3
+
+- “Updated” for TU2 (nothing changed)
+
+1.1.4
+
+- Removed some builds from “Endgame Builds Guide” that have lost their relevancy
+
+1.1.5
+
+- “Updated” for Cornpopper and AT Uth Duna
+
+1.2.0
+
+- Updated builds for TU4
+
+1.2.1
+
+- Updated “Meta Shelling Type &amp; Gunlances” for Gogma Artians
+
+1.2.2
+
+- Updated Build Cards
+
+- Included Meta Matchup Charts
+
+1.2.3
+
+- Updated Progression Guide

@@ -1,110 +1,119 @@
 ---
-title: "Gunlance - Progression"
-description: "Gunlance progression sets for Monster Hunter Wilds"
+title: "Gunlance — Progression"
+description: "Gunlance — Progression for Monster Hunter Wilds"
 publication:
-  status: migration
-  sourceUrl: "https://docs.google.com/document/d/1vAn8fTDPXB4OZg6GEKXOuDjB22NCiCMhx70OMauzX70/edit?tab=t.c2wofi2xqu7o"
+  status: available
+  sourceUrl: "https://docs.google.com/document/d/1vAn8fTDPXB4OZg6GEKXOuDjB22NCiCMhx70OMauzX70/edit"
+  version: "1.0"
 ---
+> [Source](https://docs.google.com/document/d/1vAn8fTDPXB4OZg6GEKXOuDjB22NCiCMhx70OMauzX70/edit) · Lemon, NotDio and tokendoor · TU4
+
+Part 2: Progression Guide
+
+Version 1.0
+
+By tokendoor ![Gunlance](/wilds/gunlance/images/gl-07f8dc5834d2.png)
+
+For any questions, comments, and general feedback: contact @tokendoor at [Monster Hunter Gathering Hall](https://discord.gg/monsterhunter)
+
 ## 1. When to Use Progression Builds
 
-Whether you are new to Wilds, new to Gunlance, new to Monster Hunter, or already experienced and simply wish to pick up a new weapon, this brief guide helps you transition from the beginning of Low Rank to endgame as effectively and smoothly as possible.
+Whether you are new to Wilds, new to Gunlance, or new to Monster Hunter or already have experience and simply wish to pick up a new weapon, feel stuck or behind in progression, or want to learn some Gunlance tips, this brief guide serves to transition you from the beginning of low rank to endgame as effectively and smoothly as possible.
 
-This is not a mandatory step-by-step walkthrough, merely a set of build recommendations, so do not feel pressured to farm every set along the way. Feel free to make adjustments and build sets as you see fit.
+This is not a mandatory step-by-step walkthrough, merely build recommendations, so do not feel pressured to farm every set along the way. Feel free to make adjustments and setbuild as you see fit.
 
-### 1.1 Disclaimer
+### 1.1 &#42;Disclaimer&#42;
 
-Progression builds do not account for RNG decorations or Talismans until late post-game. They are designed to rely as little as possible on RNG farming. Feel free to deviate from the builds with any useful decorations that drop.
+Progression builds will <strong>not</strong> take into account RNG decorations or Talismans until entering late Post-Game Progression and are designed to be utilized with as little reliance on RNG farming as possible. However, feel free to deviate from the builds as you see fit with whatever decorations you wish should they drop.
 
-> Potentially minor story spoilers follow.
+<em>&#42;Potentially minor story spoilers&#42; </em><del>if you care</del>
 
 ## 2. Story Progression Guide
 
-Due to Wilds' streamlined Low Rank story and simplified set building, progression is straightforward with few major build adjustments.
+Due to the relatively streamlined Low Rank story and simplified setbuilding in Wilds, progression is rather straightforward with few major build adjustments.
 
 ### 2.1 Chapter 1
 
 #### 2.1.1 Chapter 1-1
 
-There is nothing notable in the beginning set aside from choosing your weapon—hopefully Gunlance. Hope Gunlance II is a slight early upgrade, but you will replace it soon.
+Beginning set, nothing to see here aside from choosing your weapon (<del>hopefully Gunlance)</del>. You’ll be getting a slight upgrade with <strong>Hope Gunlance II</strong> pretty early but you’ll ditch it soon enough for a better Gunlance.
 
-> The source document includes an accompanying build card. It is still available in the [original progression guide](https://docs.google.com/document/d/1vAn8fTDPXB4OZg6GEKXOuDjB22NCiCMhx70OMauzX70/edit?tab=t.c2wofi2xqu7o).
+![2.1.1 Chapter 1-1](/wilds/gunlance/images/gl-459d6de68cf6.png)
 
 #### 2.1.2 Chapter 1-2
 
-After hunting Quematrice, craft **Quematrice Culebrina I**. It is inexpensive and has Slightly Strong Shelling, making it one of the best Gunlance options until late post-game.
+After hunting Quematrice, go for crafting its Gunlance, <strong>Quematrice Culebrina I</strong>. Besides being very cheap to make, it also carries slightly strong shelling giving it a higher shelling damage modifier making it one of the best Gunlance options all the way until late Post-Game progression.
 
-> The source document includes an accompanying build card. It is still available in the [original progression guide](https://docs.google.com/document/d/1vAn8fTDPXB4OZg6GEKXOuDjB22NCiCMhx70OMauzX70/edit?tab=t.c2wofi2xqu7o).
+![2.1.2 Chapter 1-2](/wilds/gunlance/images/gl-39525640bfa1.png)
 
 #### 2.1.3 Chapter 1-4
 
-The next upgrades come after hunting Doshaguma. Craft its set for Free Meal 3 and, more importantly, Doshaguma’s Might. The set bonus grants +25 raw after Power Clashes, which is useful against monsters where it can be triggered. Fortifying Pelt is also nice to have, granting 10% raw and 15% defense per cart if mistakes happen.
+The next set of upgrades comes after hunting Doshaguma. Craft its set for Free Meal 3 and, more importantly, its set bonus <strong>Doshaguma’s Might</strong>, granting a sizable raw boost (+25) after power clashes which will come in handy later against monsters for which it can be triggered. The group bonus, <strong>Fortifying Pelt</strong>, is also nice to have granting additional raw (10%) and defense (15%) per cart should mistakes happen.
 
-> The source document includes an accompanying build card. It is still available in the [original progression guide](https://docs.google.com/document/d/1vAn8fTDPXB4OZg6GEKXOuDjB22NCiCMhx70OMauzX70/edit?tab=t.c2wofi2xqu7o).
+![2.1.3 Chapter 1-4](/wilds/gunlance/images/gl-73e3cc80a501.png)
 
 ### 2.2 Chapter 2
 
 #### 2.2.1 Chapter 2-2
 
-There is little of note. Upgrade to **Quematrice Culebrina II** once you can freely explore the Oilwell Basin, and keep your armor's defense upgraded as much as possible.
+Nothing much of note. Upgrade your weapon to <strong>Quematrice Culebrina II</strong> once you can freely explore the Oilwell Basin and make sure to keep your armor’s defense upgraded as much as possible.
 
 ### 2.3 Chapter 3
 
-#### 2.3.1 Chapter 3-1 (Optional)
+#### 2.3.1 Chapter 3-1 (optional)
 
-Shortly after entering Chapter 3 and hunting Guardian Rathalos, consider crafting **Albirath Rook I** for a slight upgrade. Its 15% affinity does not benefit the Wide Shelling playstyle much, but the weapon has higher raw while retaining Slightly Strong Shelling.
+Shortly after entering Chapter 3 and hunting Guardian Rathalos, see if you can craft its weapon <strong>Albirath Rook I</strong> for a slight upgrade. While the 15% affinity doesn’t benefit too much from <strong>Wide</strong> playstyle, it still has higher raw and retains slightly strong shelling level.
 
-> The source document includes an accompanying build card. It is still available in the [original progression guide](https://docs.google.com/document/d/1vAn8fTDPXB4OZg6GEKXOuDjB22NCiCMhx70OMauzX70/edit?tab=t.c2wofi2xqu7o).
+![2.3.1 Chapter 3-1 &#40;optional&#41;](/wilds/gunlance/images/gl-5474857d8f94.png)
 
 #### 2.3.2 Chapter 3-3
 
-After hunting Guardian Ebony Odogaron, craft its armor for Burst 3 and Ebony Odogaron’s Power. The set bonus grants +18 raw whenever Burst is active, making it one of the best raw boosts available at this point.
+Finally, time for another major upgrade to the base set. After hunting Guardian Ebony Odogaron, craft its armor for access to Burst 3 and set bonus, <strong>Ebony Odogaron’s Power</strong>, granting +18 raw whenever Burst is active making it one of the best raw boosters at this point.
 
-> The source document includes an accompanying build card. It is still available in the [original progression guide](https://docs.google.com/document/d/1vAn8fTDPXB4OZg6GEKXOuDjB22NCiCMhx70OMauzX70/edit?tab=t.c2wofi2xqu7o).
+![2.3.2 Chapter 3-3](/wilds/gunlance/images/gl-9dca39ee22da.png)
 
 ## 3. Early Post-Game Progression
 
-Congratulations, Hunter! You have made it to High Rank. Builds are updated at Hunter Rank checkpoints from here rather than by story chapter. These builds still avoid RNG decorations and Talismans, but slot whatever useful decorations you have available.
+Congratulations Hunter! You’ve made it to High Rank. From here on out, builds are updated at certain hunter rank checkpoints rather than story chapters. Builds will still be designed <em>without</em> RNG decorations or talismans in mind, but feel free to slot whatever decorations you want at your convenience.
 
 ### 3.1 HR 9
 
-There are no major build updates yet. Upgrade to **Quematrice Culebrina III** and craft Counter Charm I for Counterstrike 1.
+No major build updates yet aside from upgrading your weapon to <strong>Quematrice Culebrina III</strong> and crafting <strong>Counter Charm I</strong> for Counterstrike 1.
 
 ### 3.2 HR 21
 
-This is the first major High Rank set upgrade. Replace the Low Rank Odogaron pieces with their High Rank versions and use Blango Mail β for Burst 5 and Agitator 2. Earplugs 2 protects against Slightly Weak roars from most of the roster, letting you fit in more damage during openings. Upgrade to Counter Charm II for Counterstrike 2.
+Your first major high rank set upgrade. Replace your low rank Odogaron pieces with high rank ones and <strong>Blango Mail 𝝱</strong> for Burst 5 and Agitator 2. Earplugs 2 also provides roar protection from slightly weak roars which applies to the vast majority of the roster allowing you to fit more dps between openings. Also upgrade to <strong>Counter Charm II</strong> for Counterstrike 2.
 
-> The source document includes an accompanying build card. It is still available in the [original progression guide](https://docs.google.com/document/d/1vAn8fTDPXB4OZg6GEKXOuDjB22NCiCMhx70OMauzX70/edit?tab=t.c2wofi2xqu7o).
+![3.2 HR 21](/wilds/gunlance/images/gl-021ad97393be.png)
 
 ### 3.3 HR 34
 
-Once you gain access to the High Rank Apexes, hunt Nu Udra and upgrade to **Quematrice Culebrina IV**.
+Upon gaining access to the High Rank Apexes, hunt Nu Udra to upgrade your weapon to <strong>Quematrice Culebrina IV</strong>.
 
 ### 3.4 HR 41
 
-At the end of the base game's story, tempered tickets and rarity 8 weapons become available. Hunt Arkveld and other Tier 3 tempered monsters to craft **G. Lawful Bors**, the best non-RNG craftable Gunlance. It has the highest base raw among non-RNG Gunlances, Wide Shelling, and Slightly Strong Shelling despite its negative affinity. Counter Charm III should also be available, allowing you to max Counterstrike 3.
+With the conclusion of Base Game story content, you gain access to tempered tickets and rarity 8 weapons. Hunt Arkveld and other Tier 3 tempered monsters to get the materials to make the best craftable Gunlance available, <strong>G. Lawful Bors</strong>. It provides the highest base raw stat of all non-RNG Gunlances, <strong>Wide</strong> shelling type, and slightly strong shelling level despite its negative affinity. <strong>Counter Charm III</strong> should be available as well allowing you to max out Counterstrike 3.
 
-> The source document includes an accompanying build card. It is still available in the [original progression guide](https://docs.google.com/document/d/1vAn8fTDPXB4OZg6GEKXOuDjB22NCiCMhx70OMauzX70/edit?tab=t.c2wofi2xqu7o).
+![3.4 HR 41](/wilds/gunlance/images/gl-adbd1ce47e40.png)
 
 ## 4. Late Post-Game Progression
 
-At this point, you should have enough decorations to supplement your build and enough Artian materials to create element-matched Gunlances for difficult Title Update monsters. Later builds incorporate recommended RNG decorations; fill them to the extent possible or adjust as needed.
+At this point in progression, you should have a sizable number of decorations to supplement your build and Artian materials to create element matching Gunlances for a variety of matchups to help you challenge the more difficult Title Update monsters. Subsequent builds will incorporate recommended RNG decorations, though if you do not have them then fill to the extent possible or make adjustments as you see fit.
 
 ### 4.1 HR 51
 
-Title Updates 1 and 2 introduce High Rank Zoh Shia, Arch-Tempered Rey Dau, and Arch-Tempered Uth Duna. Their armor is much more efficient and brings useful bonuses.
+With the introduction of Title Updates 1 and 2, High Rank Zoh Shia, Arch-Tempered Rey Dau, and Arch-Tempered Uth Duna are the first set of endgame Title Update monsters to unlock, bringing with them significantly more skill and slot efficient armor pieces and useful bonuses.
 
-Gunlance usually does not prioritize affinity because Shells and Wyrmstake explosions cannot crit. However, AT Rey pieces are efficient enough that building some affinity for Wyrmstake ticks while still stacking raw puts them ahead of the Odogaron set. Combining AT Rey and AT Duna also grants Lord’s Soul: a 5% increase to base raw in exchange for 5% defense, plus protection from a single carting attack above its health threshold. The attack and defense effects reverse after the group skill triggers.
+While Gunlance typically does not favor building for affinity (shells/wyrmstake explosions do not crit), AT Rey pieces are simply too efficient that slightly shifting focus to make use of wyrmstake tick criticals in addition to stacking raw puts it ahead of Odogaron set. More important, however, is that combining AT Rey and AT Duna pieces provides the group bonus <strong>Lord’s Soul</strong> granting a 5% increase to base raw attack in exchange for -5% defense in addition to cart protection from a single attack when above a certain health threshold. The attack and defense bonuses flip upon the group skill triggering.
 
-Zoh-Rey-Duna carries Agitator 5, Burst 3, and Earplugs 2; drop one Burst level for Earplugs 3 in strong-roar matchups. It also includes Lord’s Soul, the 2-piece Rey bonus, and the 2-piece Zoh bonus. **Argenesis** is crafted from Artian materials. Do not bother with Artian weapons below rarity 8: rarity 8 versions have the best decoration slots and, after reinforcement, better stats than craftable Gunlances.
+Zoh-Rey-Duna carries with it Agitator 5, Burst 3, and Earplugs 2 (drop one point of Burst for EP3 in strong roar matchups). Additionally, it includes <strong>Lord’s Soul</strong> with 2p Rey and 2p Zoh set bonuses as extra. Argenesis is crafted from Artian materials (do not bother with lower than rarity 8 Artians) and possess the best weapon deco slots and stats after reinforcements in the game putting them above craftable Gunlances. (see [here](https://docs.google.com/document/d/1vAn8fTDPXB4OZg6GEKXOuDjB22NCiCMhx70OMauzX70/edit#heading=h.pcixhwdez6ap) for more info on Artians).
 
-> The source document includes an accompanying build card. It is still available in the [original progression guide](https://docs.google.com/document/d/1vAn8fTDPXB4OZg6GEKXOuDjB22NCiCMhx70OMauzX70/edit?tab=t.c2wofi2xqu7o).
+![4.1 HR 51](/wilds/gunlance/images/gl-01b48f168870.png)
 
-### 4.2 HR 100
+### 4.2 HR 100 (optional pre-Arch-Tempered Jin Dahaad)
 
-Title Updates 3 and 4 add Arch-Tempered Nu Udra, Arch-Tempered Jin Dahaad, Arch-Tempered Arkveld, Gogmazios, and the Final Fantasy collaboration monster Omega Planetes. These encounters add more relevant armor and let you upgrade Artian weapons into stronger Gogma Artians with improved reinforcements and rolled set/group bonuses.
+![4.2 HR 100 &#40;optional pre-Arch-Tempered Jin Dahaad&#41;](/wilds/gunlance/images/gl-dea4ab7d1266.png)
 
-Dahaad γ is an Agitator-focused set. Gogmapocalypse provides a 1.2× elemental modifier at two pieces; four pieces increase this to 1.3× and grant a 75-HP barrier when a monster enrages, providing a modest boost to Wyrmstakes. Omega Planetes gear is mostly irrelevant for Gunlance, but its materials unlock the Burst III Talisman. Jin Dahaad’s Revolt is niche but grants a large raw boost after Power Clashes, pins, and binds: +25 at two pieces and +50 at four.
+### 4.3 HR 100 (pre-Gogmazios)
 
-**Auguring Omen** is obtained by upgrading Argenesis with Gogma Artian materials.
-
-> The source document includes an accompanying build card. It is still available in the [original progression guide](https://docs.google.com/document/d/1vAn8fTDPXB4OZg6GEKXOuDjB22NCiCMhx70OMauzX70/edit?tab=t.c2wofi2xqu7o).
+![4.3 HR 100 &#40;pre-Gogmazios&#41;](/wilds/gunlance/images/gl-31dbfc3f0923.png)

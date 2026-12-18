@@ -1,0 +1,609 @@
+---
+title: "Light Bowgun — Gameplay Guide"
+description: "Light Bowgun — Gameplay Guide for Monster Hunter Wilds"
+publication:
+  status: available
+  sourceUrl: "https://docs.google.com/document/d/1Mm7rOM0V7VLsOHlXW5zO8uD5ht5rhlVeVNLn3cdDXy8/edit"
+  version: "1.4.5 (TU4.5)"
+---
+import ControlSchemeSwitcher from '@components/ControlSchemeSwitcher.astro';
+import ControlDisplay from '@components/ControlDisplay.astro';
+import ControlCombo from '@components/ControlCombo.astro';
+
+> [Source](https://docs.google.com/document/d/1Mm7rOM0V7VLsOHlXW5zO8uD5ht5rhlVeVNLn3cdDXy8/edit) · Dingus, Cylon, Damo, UnkemptHerald and Scrub · 1.4.5 (TU4.5)
+
+![Light Bowgun guide header](/wilds/light_bowgun/images/lbg-6d58ca2fddb3.png)
+
+Contact info:
+
+Discord:<br />Dingus - dingusassley<br />Cylon - cylon&#95;
+
+Damo - damo3124
+
+UnkemptHerald - unkemptherald
+
+Scrub - scrubadumb<br />
+
+You can find us all in the #light-bowgun channel in the MHGH discord server:
+
+[https://discord.gg/monsterhunter](https://discord.gg/monsterhunter)
+
+Special thanks to:
+
+AngBata, eichigo, Meowllifera, kat, and the rest of the MHGH Bowgun community.
+
+## 1. About the Authors
+
+Cylon is a Monster Hunter veteran. He has many years of Bowgun experience, starting with the original Monster Hunter on PS2.
+
+Damo is an avid Bowgunner and spreadsheet enjoyer. Without his time spent coding simulations and various damage calculations, a large part of this guide would have been impossible.
+
+Dingus is a long-time member of the MHGH community and veteran of the series, as well as the author of the original version of this guide. Without his work, this guide would not exist as it does today.
+
+UnkemptHerald is another long-time MHGH community member and Bowgun veteran whose datamining work, testing and input have been invaluable for the research of this guide.
+
+Scrub is an active wilds hunter who makes build and playstyle optimizations. He has edited much of the written guide and provides speedrunning insights.
+
+## 2. Introduction to the Weapon
+
+Light Bowgun (LBG) is a fast and versatile weapon, using its superior mobility and consistent damage to outmaneuver and lock down monsters. While it may not boast the high damage numbers of other weapons, it is able to output chart-topping damage-per-second while still bringing plenty of utility to a hunt, whether it be multiplayer or solo. Compared to previous games, LBG has seen major changes in Wilds.
+
+## 3. Inputs and Basics
+
+<ControlSchemeSwitcher />
+
+Bowguns rely on ammo, most of which has to be purchased or crafted. This will be detailed further in Section 4 of the guide. Light Bowgun heavily plays around the Rapid Fire (RF) Mode mechanic, which is also explained in Sections 4 and 5.
+
+<table>
+<tr><th>Action</th><th>Input</th></tr>
+<tr><td>Move</td><td><ControlDisplay action="move" /></td></tr>
+<tr><td>Evade</td><td><ControlDisplay action="evade" /></td></tr>
+<tr><td>Fire/Unsheathe</td><td><ControlDisplay action="light_bowgun_fire" /></td></tr>
+<tr><td>Aim/Focus Mode</td><td><ControlDisplay action="light_bowgun_aim_focus" /></td></tr>
+<tr><td>Sidestep (after firing)</td><td><ControlDisplay action="evade" /></td></tr>
+<tr><td>Slide (after sidestep)</td><td><ControlDisplay action="evade" /></td></tr>
+<tr><td>Reload</td><td><ControlDisplay action="light_bowgun_reload" /></td></tr>
+<tr><td>Sheathe</td><td><ControlDisplay action="sheathe" /></td></tr>
+<tr><td>Sprint/Sheathe (while not aiming)</td><td><ControlDisplay action="sprint" /></td></tr>
+<tr><td>Enter/Exit Rapid Fire Mode</td><td><ControlDisplay action="light_bowgun_energy_mode" /></td></tr>
+<tr><td>Special Ammo</td><td><ControlDisplay action="light_bowgun_special_ammo" /></td></tr>
+<tr><td>Focus Blast (while aiming)</td><td><ControlDisplay action="light_bowgun_focus_blast" />, hold to charge</td></tr>
+<tr><td>Cycle Ammo</td><td><ControlDisplay action="light_bowgun_select_ammo" /></td></tr>
+<tr><td>Cycle Item Pouch</td><td><ControlDisplay action="cycle_items" /></td></tr>
+<tr><td>Use Item (while sheathed)</td><td><ControlDisplay action="sheathe" /></td></tr>
+<tr><td>Fire Slinger (while aiming)</td><td><ControlDisplay action="slinger_shot" /></td></tr>
+<tr><td>Chaser Shot (after firing while aiming)</td><td><ControlDisplay action="light_bowgun_chaser" /></td></tr>
+<tr><td>RF Chaser (after firing in RF mode while aiming)</td><td><ControlDisplay action="light_bowgun_chaser" /></td></tr>
+<tr><td>Burst Step (while aiming in RF mode)</td><td><ControlCombo name="burstStep" /></td></tr>
+<tr><td>Burst Step (after firing in RF mode while aiming)</td><td><ControlCombo name="movingEvade" /></td></tr>
+<tr><td>Sidestep Reload (while aiming in RF Mode at 0 ammo)</td><td><ControlCombo name="burstStep" /></td></tr>
+<tr><td>Sidestep Reload (after firing in RF mode while aiming at 0 ammo)</td><td><ControlCombo name="movingEvade" /></td></tr>
+</table>
+
+Figure 3A, Basic Input List
+
+{/* The authors list RT/R2 after firing. Capcom 4/12 specifies movement + evade, adding fire only from neutral. */}
+
+## 4. Mechanics
+
+![4. Mechanics](/wilds/light_bowgun/images/lbg-0f4859eeb8d8.png)
+
+Figure 4A, bowgun UI elements
+
+Bowguns play very differently and have several unique mechanics to separate them from other weapons, all detailed individually in the subsections below.
+
+### 4.1 Bowgun Mods
+
+![4.1 Bowgun Mods](/wilds/light_bowgun/images/lbg-9ae09c392beb.png)
+
+Figure 4.1A, the Customize Bowgun interface
+
+Bowguns uniquely have mods associated with them, which can be selected from the Customize Bowgun menu at camp. Mods in Wilds are fairly simple compared to previous games, mostly affecting only ammo level or capacity (both explained further below in Section 4.2). Which mods are available is determined by the bowgun being customized. Additionally, Special Ammo can be equipped in the Customize Bowgun menu, which is explained in Section 4.3.
+
+<table>
+<tr><th>Mod Name</th><th>Mod Effect</th></tr>
+<tr><td>Normal Ammo Magazine</td><td>Normal Ammo Capacity +1</td></tr>
+<tr><td>Pierce Ammo Magazine</td><td>Pierce Ammo Capacity +1</td></tr>
+<tr><td>Spread Ammo Magazine</td><td>Spread Ammo Capacity +1</td></tr>
+<tr><td>Elemental Boost Magazine</td><td>Elemental Ammo Capacity +1</td></tr>
+<tr><td>Rapid Fire Magazine</td><td>All Ammo Capacity +1 in RF Mode</td></tr>
+<tr><td>Special Ammo Magazine</td><td>Special Ammo Capacity +1</td></tr>
+<tr><td>Normal Ammo Powder</td><td>Normal Ammo Level +1</td></tr>
+<tr><td>Pierce Ammo Powder</td><td>Pierce Ammo Level +1</td></tr>
+<tr><td>Spread Ammo Powder</td><td>Spread Ammo Level +1</td></tr>
+<tr><td>Elemental Ammo Powder</td><td>Elemental Ammo Level +1</td></tr>
+<tr><td>Rapid Fire Mod</td><td>10% Faster RF Gauge Recovery</td></tr>
+<tr><td>Special Ammo Mod</td><td>10% Faster Special Ammo Recovery</td></tr>
+</table>
+
+Figure 4.1B, Bowgun Mod List
+
+### 4.2 Ammo
+
+![4.2 Ammo](/wilds/heavy_bowgun/images/hbg-ba0f167cc047.png)
+
+Figure 4.2A, the Ammo Pouch interface
+
+Bowguns fire ammo, which have various effects based on the type and level of the ammo used. Most ammo has to be crafted, but “raw” varieties, Normal, Pierce and Spread, are infinite. Ammo is stored in the Ammo Pouch to be carried with you on hunts. Excluding raw ammo types, all ammo has a limited capacity that can be carried with you at one time. By carrying crafting materials with you, this capacity can effectively be extended; examples of this are included in Section 7.1 of the guide.
+
+Ammo can be refilled at camp either through the Item Pouch menu or through the Ammo Pouch menu. Make sure to build a habit of restocking non-raw ammo between every hunt when using it. Note that after TU2, restocking items also automatically restocks ammo.
+
+![4.2 Ammo](/wilds/heavy_bowgun/images/hbg-5ebd08d3359c.png)
+
+Figure 4.2B, the Ammo Info for the Szelatya Clairgun (colloquially known as the Reygun)
+
+Ammo types have a level and a magazine capacity that are both determined by the equipped gun; higher level ammo deals more damage or otherwise has increased effects. Raw ammo types have a maximum level of 3, while other ammo types have a maximum level of 1 or 2. The current magazine is shown in the bottom right of the screen (see Figure 4A) as well as beneath the crosshair while aiming.
+
+Certain ammo can be rapid-fired while in Rapid Fire Mode (detailed in Section 4.4). This is determined by the Bowgun being used and is shown in the Ammo Info for each gun by two orange upward arrows, as shown above in Figure 4.2B.
+
+<table>
+<tr><th>Ammo Type</th><th>Description</th><th>Pouch Limit</th></tr>
+<tr><td>Normal</td><td>Deals raw damage</td><td>Infinite</td></tr>
+<tr><td>Pierce</td><td>Deals high raw damage</td><td>Infinite</td></tr>
+<tr><td>Spread</td><td>Deals raw damage, high recoil</td><td>Infinite</td></tr>
+<tr><td>Flaming</td><td>Deals Fire damage</td><td>60</td></tr>
+<tr><td>Water</td><td>Deals Water damage</td><td>60</td></tr>
+<tr><td>Thunder</td><td>Deals Thunder damage</td><td>60</td></tr>
+<tr><td>Freeze</td><td>Deals Ice damage</td><td>60</td></tr>
+<tr><td>Dragon</td><td>Deals Dragon damage</td><td>4</td></tr>
+<tr><td>Tranq</td><td>Works the same as Tranq Bombs</td><td>8</td></tr>
+<tr><td>Paralysis</td><td>Inflicts Paralysis buildup</td><td>12</td></tr>
+<tr><td>Poison</td><td>Inflicts Poison buildup</td><td>12</td></tr>
+<tr><td>Sleep</td><td>Inflicts Sleep buildup</td><td>12</td></tr>
+<tr><td>Exhaust</td><td>Inflicts KO buildup</td><td>12</td></tr>
+<tr><td>Demon</td><td>Produces a cloud with Demonpowder effect</td><td>3</td></tr>
+<tr><td>Armor</td><td>Produces a cloud with Hardshell Powder effect</td><td>3</td></tr>
+<tr><td>Recover</td><td>Produces a cloud with Lifepowder effect</td><td>3</td></tr>
+<tr><td>Sticky</td><td>Explodes after delay, headshots stun</td><td>9</td></tr>
+<tr><td>Slicing</td><td>Explodes after delay, deals slashing damage</td><td>12</td></tr>
+<tr><td>Cluster</td><td>Currently HBG-exclusive</td><td>3</td></tr>
+<tr><td>Wyvern</td><td>Currently HBG-exclusive</td><td>5</td></tr>
+</table>
+
+Figure 4.2C, Bowgun Ammo List
+
+### 4.3 Special Ammo
+
+![4.3 Special Ammo](/wilds/light_bowgun/images/lbg-da55bc1a84f8.png)
+
+Figure 4.3A, selecting Special Ammo
+
+Light Bowgun can choose between two Special Ammo options, Wyvernblast or Adhesive Ammo. Both are detailed below.
+
+Special Ammo has a recharge time of 100 seconds and a default capacity of 1. The cooldown can be reduced by 10 seconds with the Special Ammo Mod, and the capacity can be increased to 2 using the Special Ammo Magazine Mod.
+
+#### 4.3.1 Adhesive Ammo
+
+Adhesive Ammo fires a projectile which sticks to the monster when it hits. Left alone, it will detonate after 25 seconds, dealing six ticks of damage plus an explosion afterwards. This damage scales with hits that land on the projectile, up to 22, at which point it will preemptively detonate. Each tick will also generate a small amount of gauge, for a cumulative total of 42% gauge.
+
+- 1-10 hits - No additional scaling, will cause 6 ticks of damage followed by an explosion..
+
+- 11-21 hits - Additional 6 ticks, for a total of 12 ticks followed by an explosion.
+
+- 22 hits - Preemptive detonation and another 6 ticks, for a total of 18 followed by an explosion.
+
+- Damage is boosted by 20% for both the ticks and explosion by Special Ammo Boost skill.
+
+- Tick damage scales with Raw and can crit.
+
+- Ticks deal slicing damage, and thus can cut tails.
+
+- The final explosion does not deal slicing damage and cannot crit.
+
+- Ticks are affected by hitzones, weakness exploit applies; however, the explosion is hitzone-independent.
+
+- Affected by Element Boost skills, but only on Artian weapons made with that element.
+
+- Affected by Critical Element.
+
+- Not affected by Coalescence.
+
+- Long loading animation, very high recoil.
+
+- Shots that hit Adhesive Ammo give +1 RF Gauge charge (see Section 4.4).
+
+#### 4.3.2 Wyvernblast
+
+Wyvernblast places an explosive at your feet. When hit, it will detonate for Raw damage which is hitzone independent and scales with Raw. It can be detonated up to three times before disappearing.
+
+### 4.4 Rapid Fire Mode
+
+![4.4 Rapid Fire Mode](/wilds/light_bowgun/images/lbg-0b60f57ac719.png)
+
+Figure 4.4A, the orange ammo indicator and RF gauge indicate being in RF Mode
+
+A new change with Wilds is Rapid Fire (RF) Mode. Different guns are able to RF different ammo types, and unlike in previous games, can only do so while in RF Mode. RF Mode uses a gauge, visible in the bottom right of the screen (shown in Figure 4A) which charges slowly over time, and can be charged faster by firing shots and chasers outside of RF mode. While charging, the meter is blue, and upon reaching full charge, it turns orange. Note that you can still enter RF mode without the gauge being fully charged.
+
+While aiming in RF Mode, the ammo indicator in the center of the screen will turn bright yellow/orange and the RF gauge will appear underneath (shown in Figure 4.4A). Only ammo that the weapon is capable of rapid firing can be selected, and instead of one shot, each pull of the trigger will fire a volley of shots, the number of which depends upon the ammo type being fired. In addition, the moveset of the weapon changes, allowing for Burst Step, Sidestep Reload, and RF Chasers to be used, all of which are detailed in Section 5. RF Mode is a massive damage increase, so maintaining uptime on it should be one of your highest priorities on Light Bowgun.
+
+<table>
+<tr><th>Ammo Type</th><th>Shots Fired</th></tr>
+<tr><td>Normal</td><td>5</td></tr>
+<tr><td>Pierce</td><td>3</td></tr>
+<tr><td>Spread</td><td>2</td></tr>
+<tr><td>Elemental</td><td>2</td></tr>
+<tr><td>Status</td><td>2</td></tr>
+<tr><td>Sticky</td><td>2</td></tr>
+</table>
+
+Figure 4.4B, RF Volley Table
+
+<table>
+<tr><th>Ammo Type</th><th>Charge Gain Per Shot</th></tr>
+<tr><td>Normal 1</td><td>1.0 x 3 ticks (3.0)</td></tr>
+<tr><td>Normal 2</td><td>1.0 x 3 ticks (3.0)</td></tr>
+<tr><td>Normal 3</td><td>1.0 x 3 ticks (3.0)</td></tr>
+<tr><td>Pierce 1</td><td>0.45 x 5 ticks  (2.25)</td></tr>
+<tr><td>Pierce 2</td><td>0.44 x 7 ticks (3.08)</td></tr>
+<tr><td>Pierce 3</td><td>0.44 x 9 ticks (3.96)</td></tr>
+<tr><td>Spread 1</td><td>1.0 x 5 (5.0)</td></tr>
+<tr><td>Spread 2</td><td>0.98 x 6 (5.88)</td></tr>
+<tr><td>Spread 3</td><td>1.0 x 7 (7.0)</td></tr>
+<tr><td>Element</td><td>0</td></tr>
+<tr><td>Sticky</td><td>0</td></tr>
+<tr><td>Chaser (Any Ammo)</td><td>4.0</td></tr>
+</table>
+
+Figure 4.4C, RF Charge Rates ([Source](https://docs.google.com/spreadsheets/d/1Oq9x8wVXE1cPIF0GHpUriJVzOe5Wt5LuNH-ByjyRzrs/edit?gid=0#gid=0))
+
+### 4.5 Critical Distance
+
+![4.5 Critical Distance](/wilds/heavy_bowgun/images/hbg-bad8436e1d0f.png)
+
+Figure 4.5A, the orange crosshair indicates being within Critical Distance
+
+Bowguns are affected by Critical Distance, which is the range at which your ammo will deal optimal damage. This is indicated by the crosshair turning orange (see Figure 4.5A above). Staying within Critical Distance is an absolute necessity, as firing ammo from outside of it will do significantly reduced damage depending on the ammo fired.. The range of Critical Distance varies based on the ammo type being fired and can be increased by the Ballistics weapon skill.
+
+<table>
+<tr><th>Ammo Type</th><th>Penalty Close</th><th>Penalty Far</th></tr>
+<tr><td>Normal</td><td>N/A</td><td>-90%</td></tr>
+<tr><td>Pierce</td><td>-60%</td><td>-90%</td></tr>
+<tr><td>Spread</td><td>-90%</td><td>-90%</td></tr>
+<tr><td>Elemental</td><td>-50% Raw</td><td>-50% Raw</td></tr>
+</table>
+
+Figure 4.5B, penalties for being outside of Critical Distance by ammo type.
+
+### 4.6 Mounted Combat
+
+![4.6 Mounted Combat](/wilds/heavy_bowgun/images/hbg-884538e1f31d.png)
+
+Figure 4.6A, this target dummy is really gonna get it this time
+
+Another new addition to Wilds is the ability to draw and fire your weapon while mounted on your Seikret. While you are aiming a weapon, your Seikret is unable to sprint and will move significantly slower. You are unable to use RF Mode while mounted. Note that firing while mounted incurs a -60% damage penalty.
+
+Overall, this has limited usefulness, but could be a fun way to get off a cheeky paralyze in a multiplayer hunt, or perhaps build some RF gauge against a particularly mobile monster that you’re having trouble dodging.
+
+## 5. Moveset Breakdown/Tech
+
+While basic inputs were covered in Section 3, this section of the guide will provide a breakdown of what Light Bowgun can do, starting from the basics, along with providing explanations of some unique techniques and interactions.
+
+### 5.1 Standard Moveset
+
+This subsection covers the standard moveset outside of RF Mode.
+
+#### 5.1.1 Firing
+
+(image needed)
+
+Figure 5.1.1A, pew pew
+
+The most basic action on a Bowgun is firing. Firing uses up one ammo from the magazine, does damage, has recoil depending upon the ammo fired, and can be followed up with either a Chaser Shot (Section 5.1.3), a Sidestep (Section 5.1.?), or another shot. Firing can charge the RF Gauge with certain ammo types (Section 4.4).
+
+#### 5.1.2 Reloading
+
+(image needed)
+
+Figure 5.1.2A, one sec, gotta feed my gun more bullets
+
+Reloading is a big part of Bowgun gameplay, and one that requires some practice with positioning and timing as it leaves you vulnerable during the animation. Can be triggered automatically by attempting to fire with an empty magazine, or manually with a reload input.
+
+#### 5.1.3 Chaser Shot
+
+(image needed)
+
+Figure 5.1.3A, thought I was done, didn’t you?
+
+Chaser shots are a new addition in Wilds, letting us follow up a shot with another 2-shot volley for 1 ammo. Chasers deal higher damage than standard shots but are slower as a tradeoff. Chaser shots always have a fixed RF Gauge recharge rate, regardless of the ammo type fired (see Section 4.4 for more details).
+
+Chaser shots are used heavily with certain ammo types to generate RF charge, explained in Section 6.
+
+Chaser shots can be followed by a Slide (Section 5.1.5).
+
+#### 5.1.4 Sidestep
+
+(image needed)
+
+Figure 5.1.4A, let me just get out of your way real quick
+
+After firing a shot, it can be followed up by a quick sidestep to either the left or right, depending on the direction inputted. This has brief iframes, and can be followed by a Slide (Section 5.1.5).
+
+#### 5.1.5 Slide
+
+(image needed)
+
+Figure 5.1.5A, just gonna slide out of here
+
+Certain actions can be followed up by a slide, which has brief iframes on startup but a decent amount of end lag. Can be useful for repositioning, but is typically avoided in favor of other options. Can engage rapid-fire mode during a Slide.
+
+#### 5.1.6 Focus Blast: Eagle Strike
+
+(image needed)
+
+Figure 5.1.6A, don’t worry, I brought my grenade launcher
+
+New to Wilds, Light Bowgun’s Focus Strike is called Focus Blast: Eagle Strike, often referred to as just Focus Blast, Eagle Strike or Focus Strike. This move can be charged for increased damage and will immediately destroy any wounds in its explosion radius. It has three charges, displayed in the bottom right of the screen above the RF Gauge (see Figure 4A), which each take 35 seconds to recharge after firing.
+
+Can be useful for a quick topple from destroying wounds or used as a wakeup for high damage.
+
+#### 5.1.7 Special Ammo
+
+(image needed)
+
+Figure 5.1.7A, why is it so…sticky?
+
+Detailed in Section 4.3. Adhesive ammo is an important tool for gauge recovery.
+
+### 5.2 Rapid Fire Mode Moveset
+
+This subsection covers moves only usable during RF Mode.
+
+#### 5.2.1 Rapid Firing
+
+(image needed)
+
+Figure 5.2.1A, regular shots, but now with extra bullets!
+
+While in RF Mode, the standard fire action is replaced by rapid firing. This fires an additional volley of shots, the number of which depends on the type of ammo used.
+
+#### 5.2.2 Burst Step
+
+(image needed)
+
+Figure 5.2.2A
+
+Burst Step allows you to fire while making an evasive dash forward, backwards, left, or right. This has fairly generous iframes and also negates almost all recoil on raw pierce ammo. To chain Burst Steps, keep holding fire (<ControlDisplay action="light_bowgun_fire" />) after the first step and use <ControlCombo name="movingEvade" />. This can be maintained even when ceasing to aim, dodging, or hopping off of ledges, so long as the fire input is continuously held.
+
+Very useful as a repositioning tool with iframes attached, as well as a damage-per-second increase for Pierce ammo due to the reduced recoil. Can be followed by chained Burst Steps, Slide (Section 5.1.5), or a Rapid Fire Chaser Shot (Section 5.2.4).
+
+If you’re having trouble chaining Burst Steps, try slowing down. Spamming inputs will result in sliding instead of another Burst Step.
+
+#### 5.2.3 Sidestep Reload
+
+(image needed)
+
+Figure 5.2.3A, like a normal reload, but with more iframes.
+
+Can be used after firing the last shot of the magazine with either a standard RF shot or a Burst Step to reload your gun while repositioning. Has iframes, but also has end lag and is a bit slower than a standard reload.
+
+#### 5.2.4 Rapid Fire Chaser Shot
+
+(image needed)
+
+Figure 5.2.4A, brrrrap
+
+Can be used after firing or Burst Step to follow up with another volley of shots. The final shot of the volley deals extra damage. Long startup animation and high recoil, not typically used in optimal play except for Spread.
+
+## 6. Playstyles/Gameplay Loop
+
+This section of the guide details the many playstyles of Light Bowgun, using Elemental, Normal, Pierce, or Spread Ammo.
+
+### 6.1 Elemental
+
+Light Bowgun has elemental ammo with extremely high elemental values, which makes it a perfect weapon to take advantage of elemental weaknesses. This playstyle is capable of delivering some of the highest damage-per-second possible in Wilds.
+
+The gameplay loop for Elemental is as follows:
+
+- Unlike raw ammos, orange damage numbers do not necessarily equal higher damage; optimal raw hitzones often vary from elemental hitzones. See the matchup guide in Section 6 of Endgame Build for further information.
+
+- While in RF Mode, fire standard shots. Burst Step is a useful repositioning tool, but chaining Burst Steps like Pierce is a DPS loss.
+
+- Sidestep Reload drains stamina and is slower than Standard Reload. As such, Standard Reload should be prioritized; avoid Sidestep Reloads except when necessary to dodge monster attacks.
+
+- Adhesive ammo should be placed when gauge drops to around 50%. Shoot it until it detonates to generate large amounts of gauge, even while already in RF mode.
+
+- Aim to create 2+ adjacent wounds and, when low on gauge, detonate them simultaneously with a Focus Strike for a burst of damage and significant gauge regen. Focus Strike explosion radius increases when charged, so charge as much as is necessary to destroy the desired number of wounds.
+
+- When RF mode falls off, alternate standard Elemental shots and chasers to recharge the gauge while maintaining DPS.
+
+- Due to the animation commitment of Elemental Chasers, alternating Exhaust or Normal Chasers can instead be considered as a significantly safer (but significantly lower DPS) alternative for recharging gauge.
+
+- Use Corrupted Mantle after or halfway through an RF Gauge to boost affinity, raw, and gauge charge rate.
+
+- Consider bringing a second identical gun to switch to when the Rapid-Fire gauge is exhausted and all charges of Adhesive Ammo have been used. The secondary gun has its own separate gauge and Adhesive charges, effectively granting a one-time full refresh on resources.
+
+### 6.2 Normal
+
+Normal is the strongest raw ammo as of TU4, while also being easy and comfortable to play. Strangely enough, its fire rate increases significantly at higher framerates (and conversely, decreases significantly with lower framerates), to the point where Pierce Ammo narrowly outclasses it below 40 FPS.
+
+The gameplay loop for Normal is as follows:
+
+- While in RF Mode, fire standard shots. Use Burst step if required to dodge attacks.
+
+- Sidestep Reload drains stamina and is slower than Standard Reload. As such, Standard Reload should be prioritized; avoid Sidestep Reloads except when necessary to dodge monster attacks.
+
+- Adhesive ammo should be placed when gauge drops to around 50%. Shoot it until it detonates to generate large amounts of gauge, even while already in RF mode.
+
+- Aim to create 2+ adjacent wounds and, when low on gauge, detonate them simultaneously with a Focus Strike for a burst of damage and significant gauge regen. Focus Strike explosion radius increases when charged, so charge as much as is necessary to destroy the desired number of wounds.
+
+- When RF Mode falls off, alternate standard Normal shots and chasers to recharge the gauge.
+
+- Use Corrupted Mantle after or halfway through an RF Gauge to boost affinity, raw, and gauge charge rate.
+
+### 6.3 Pierce
+
+Pierce is a mobile option for Raw, being the only ammo type which gains DPS from chaining Burst Steps. Pierce builds can be used against any monster but will be outperformed by Element in their respective matchups (see the [Meta Matchup Chart](https://docs.google.com/document/d/1Mm7rOM0V7VLsOHlXW5zO8uD5ht5rhlVeVNLn3cdDXy8/edit#heading=h.9awr1giinvyo)). It is slightly outclassed by Normal Ammo but has a unique playstyle which sufficiently differentiates it, as well as more open decoration slots for build customization.
+
+The gameplay loop for Pierce is as follows:
+
+- While in RF Mode, chain Burst Steps (Section 5.2.2) as much as possible.
+
+- Sidestep Reload drains stamina and is slower than Standard Reload. As such, Standard Reload should be prioritized; avoid Sidestep Reloads except when necessary to dodge monster attacks.
+
+- Adhesive ammo should be placed when gauge drops to around 50%. Shoot it until it detonates to generate large amounts of gauge, even while already in RF mode.
+
+- Aim to create 2+ adjacent wounds and, when low on gauge, detonate them simultaneously with a Focus Strike for a burst of damage and significant gauge regen. Focus Strike explosion radius increases when charged, so charge as much as is necessary to destroy the desired number of wounds.
+
+- When RF Mode falls off, fire standard Pierce shots to recharge the gauge. Chasers offer neither increased gauge regen nor increased DPS, and should be avoided accordingly.
+
+- Use Corrupted Mantle after or halfway through an RF Gauge to boost affinity, raw, and gauge charge rate.
+
+### 6.4 Spread
+
+Title Update 2 has revolutionized the way Spread plays. Formerly an immobile and committal ammo, the addition of Seregios’s LBG has drastically increased Spread’s baseline mobility, as its Evading Reload skill allows the player to reposition after every shot without having to reload. Though still committal with its use of Chasers in RF Mode, it is able to deftly maneuver with Sidesteps to scout for the right opening to commit. Additionally, the Bladescale Loading skill rewards careful dodges and aggressive play, giving Spread a very high ceiling for skill expression.
+
+Ultimately, though, Spread is unable to outperform Element against most of the roster (see the [Meta Matchup Chart](https://docs.google.com/document/d/1Mm7rOM0V7VLsOHlXW5zO8uD5ht5rhlVeVNLn3cdDXy8/edit#heading=h.9awr1giinvyo)). It is also outclassed slightly by Normal and Pierce ammo, but remains a viable playstyle for those who enjoy its unique and skill-expressive gameplay.
+
+The gameplay loop for Spread is as follows:
+
+- While in RF mode, the optimal damage rotation is shot -&gt; chaser -&gt; slide -&gt; shot -&gt; chaser -&gt; reload. However, chasers have a very high animation commitment, so this combo should only be used during openings. Otherwise, shot -&gt; Sidestep should be repeatedly used.
+
+- During RF mode, the inputs for shot -&gt; Sidestep can be read by the game as shot -&gt; burst step during Focus Mode. As such, this rotation requires un-aiming before doing a Sidestep. Be careful, however: un-aiming before the second volley is fired will cause it to be fired in the direction the character is facing.
+
+- Sidestep Reload drains stamina and is slower than Standard Reload. As such, Standard Reload should be prioritized; avoid Sidestep Reloads except when necessary to dodge monster attacks.
+
+- Adhesive ammo should be placed when gauge drops to around 50%. Shoot it until it detonates to generate large amounts of gauge, even while already in RF mode.
+
+- Aim to create 2+ adjacent wounds and, when low on gauge, detonate them simultaneously with a Focus Strike for a burst of damage and significant gauge regen. Focus Strike explosion radius increases when charged, so charge as much as is necessary to destroy the desired number of wounds.
+
+- When RF Mode falls off, follow the rotation of shot -&gt; Sidestep to recharge the gauge. Un-aiming between shots is not necessary since Burst Steps are not possible outside of RF Mode.
+
+- Bladescale Loading grants 3 free shots with 40% increased damage upon a successful dodge. Maximizing the number of activations of this skill over the course of a hunt is imperative for players who wish to maximize Spread’s potential. Greater emphasis should be placed on dodging through monster attacks and roars.
+
+- Due to Bladescale Loading’s power, it may be prudent to conserve some RF gauge to use when Bladescale Loading is active. Gauge can even be conserved for openings rather than simply engaging RF mode when the gauge is full and emptying it fully. As long as RF gauge does not overcap, it can be creatively used to eke out more DPS (though be careful not to engage/disengage RF mode too liberally, as it takes 0.5s every time).
+
+- If using Corrupted Mantle, equip after or halfway through an RF gauge to boost affinity, raw, and gauge recharge rate.
+
+- If using Evasion Mantle, equip at the beginning of the hunt in order to get the most out of it for the monster’s initial roars. It can also be saved for a difficult portion of a hunt if desired.
+
+If using a spread LBG other than Seregios’s (e.g. Gogma Artian), the playstyle changes slightly:
+
+- While in RF mode, the optimal damage rotation is shot  -&gt; Chaser -&gt; shot -&gt; Chaser -&gt; Reload. However, chasers have a very high animation commitment, so this combo should only be used during openings. Otherwise, RF Spread shots should be repeatedly used.
+
+- When RF Mode falls off, fire standard Spread shots followed by Chasers to maximize DPS. If an opening for a Chaser is unavailable, stick to firing standard Spread shots only.
+
+- Hold a forward movement input during every shot and Chaser to counteract some of Spread’s recoil.
+
+## 7. Hunting Preparation
+
+Bowguns are focused more on preparation before hunts than other weapons, and taking the time to optimize your item loadout, ammo pouch and radial menus can save a lot of time in your hunts. This section of the guide will give details and examples on how to make the most of these systems.
+
+<strong>Remember to restock your items and ammo between hunts!</strong>
+
+### 7.1 Item Pouch
+
+![7.1 Item Pouch](/wilds/heavy_bowgun/images/hbg-de4c466c552c.png)
+
+Figure 7.1A, an example endgame Item Pouch loadout
+
+The Item Pouch holds the items you carry with you on hunts. As mentioned in Section 4.2, most Bowgun ammo must be crafted, and it is recommended to carry materials with you to do so, as this allows for a higher effective ammo capacity.
+
+By pressing <ControlDisplay action="item_loadouts" /> in the Item Pouch menu, you can access the Item Loadouts menu where you can save and restore your item pouch loadout. It is highly recommended to make at least one general use item loadout to help with quickly restocking.
+
+Use of pods, particularly flash pods, is highly recommended as they can be used while your weapon is drawn in Wilds. Craft more pods when you have 1 left, otherwise you’ll have to re-equip them which requires sheathing. When using Elemental or Status ammo, it is very important that you clear dragonblight immediately by using a Nulberry.
+
+<table>
+<tr><th>Item</th><th>Description</th></tr>
+<tr><td>Max Potion</td><td>Used for healing</td></tr>
+<tr><td>Ancient Potion (Optional)</td><td>Used as a meal substitute</td></tr>
+<tr><td>Herbal Medicine/Antidote (Optional)</td><td>Used to cure poison</td></tr>
+<tr><td>Nulberry</td><td>Used to cure blights</td></tr>
+<tr><td>Mega Demondrug</td><td>Attack buff</td></tr>
+<tr><td>Might Seed (Optional)</td><td>Attack buff</td></tr>
+<tr><td>Demon Powder (Optional)</td><td>Attack buff</td></tr>
+<tr><td>Shock Trap</td><td>Used for capturing or damage windows in multiplayer</td></tr>
+<tr><td>Pitfall Trap (Optional)</td><td>Used as a backup  when Shock Trap is ineffective</td></tr>
+<tr><td>Dung Pod (Optional)</td><td>Used to scare off a monster</td></tr>
+<tr><td>Flash Pod</td><td>Used to stun monsters and stop them from leaving</td></tr>
+<tr><td>Luring Pod</td><td>Used as a backup when Flash Pod is ineffective</td></tr>
+<tr><td>Flashbug Phosphor</td><td>Crafting material for Flash Pods</td></tr>
+<tr><td>Snow Herb</td><td>Crafting material for Freeze Ammo</td></tr>
+<tr><td>Flowfern</td><td>Crafting material for Water Ammo</td></tr>
+<tr><td>Fire Herb</td><td>Crafting material for Fire Ammo</td></tr>
+<tr><td>Thunderbug Capacitor</td><td>Crafting material for Thunder Ammo/Shock Trap</td></tr>
+<tr><td>Trap Tool (Optional)</td><td>Crafting material for Shock Trap/Pitfall Trap</td></tr>
+<tr><td>Catalyst (Optional)</td><td>Crafting material for Max Potion</td></tr>
+<tr><td>Mandragora (Optional)</td><td>Crafting material for Max Potion</td></tr>
+<tr><td>Net (Optional)</td><td>Crafting material for Pitfall Trap</td></tr>
+<tr><td>Hot/Cold Drink (Optional)</td><td>Immunity to environmental effects</td></tr>
+<tr><td>Armorcharm</td><td>Passive defense boost</td></tr>
+<tr><td>Powercharm</td><td>Passive attack boost</td></tr>
+</table>
+
+Figure 7.2B, Recommended Item List
+
+### 7.2 Ammo Pouch
+
+![7.2 Ammo Pouch](/wilds/heavy_bowgun/images/hbg-e9793f101560.png)
+
+Figure 7.2A, an example Ammo Pouch setup
+
+The Ammo Pouch holds the ammo carried with you on hunts, as mentioned in Section 4.2. It also determines the order of ammo while cycling through it in hunts. It is recommended to set up your pouch according to personal preference. An example ammo pouch setup is shown in Figure 7.2A above which ensures quick access to Tranq and Paralysis ammo. If you’re often running a Raw build, you may find it beneficial to move Tranq Ammo above Normal or Paralysis Ammo instead.
+
+### 7.3 Radials and Shortcuts
+
+![7.3 Radials and Shortcuts](/wilds/heavy_bowgun/images/hbg-bff190b6b781.png)
+
+Figure 7.3A, example Radial menus
+
+Radial Menus (or shortcuts for KB+M players) allow for quick access to anything you may need to use during a hunt without having to spend time scrolling through the item pouch. Figure 7.3A above provides a simple example Radial setup for general use which can be tweaked to your personal preference.
+
+<table>
+<tr><th>Item Name</th><th>Slot (Clockwise)</th></tr>
+<tr><td>Max Potion</td><td>1</td></tr>
+<tr><td>Flash Pod</td><td>2</td></tr>
+<tr><td>Pitfall Trap</td><td>3</td></tr>
+<tr><td>Luring Pod</td><td>4</td></tr>
+<tr><td>Corrupted Mantle</td><td>5</td></tr>
+<tr><td>Craft Flash Pod</td><td>6</td></tr>
+<tr><td>Craft Elemental Ammo</td><td>7</td></tr>
+<tr><td>Shock Trap</td><td>8</td></tr>
+<tr><td>Optimal Status Recovery</td><td>9</td></tr>
+</table>
+
+Figure 7.3B, Elemental Radial Item List
+
+<table>
+<tr><th>Item Name</th><th>Slot (Clockwise)</th></tr>
+<tr><td>Might Seed</td><td>1</td></tr>
+<tr><td>Mega Demondrug</td><td>2</td></tr>
+<tr><td>Demon Powder</td><td>3</td></tr>
+<tr><td>Hot Drink</td><td>4</td></tr>
+<tr><td>Cold Drink</td><td>5</td></tr>
+</table>
+
+Figure 7.4C, Buff Radial Item List
+
+## 8. Advanced Player Tips
+
+This section of the guide will cover a few tips and tricks for more advanced to expert level players.
+
+- When carrying two Bowguns with you into a hunt, both start with a full RF gauge. This means you can bring two of the same gun and swap between them for a free RF charge and extra Adhesive Ammo charges. Your secondary gun’s RF gauge will also continue to slowly recharge while stowed. This requires having duplicates of potentially hard to find decos, and for endgame setups requires crafting duplicate Gogma Artian weapons.
+
+- If possible, Burst Step should be used instead of regular evasion to evade roars and other attacks to improve damage uptime. This does not apply to Spread ammo.
+
+- You can fire a Flash Pod at your feet to immediately detonate the flash on the ground, allowing you to almost instantly dunk a monster out of the air or interrupt a threatening attack. The Blindslider skill makes this reliable even when the monster is not facing you.
+
+- Craft ammo during Chaser Shots while building RF gauge on Elemental builds to minimize downtime. This is only necessary for Controller players, as KBM players can craft at any time.
+
+- RF Mode can be quickly engaged from almost all evasive actions.
+
+- Focus Strike can cause a unique topple when targeting specific monsters during specific attacks (typically available if a monster part glows red after it performs a big attack, e.g. Rey Dau’s face after firing its giant lightning blast).
+
+- Piercing ammos can pass through monsters if the shot does not hit every tick. This can be useful to trigger environmental hazards without worrying about the monster blocking your shot, but can also result in a rock being dropped at the wrong time. Be mindful.
+
+- Buffs from consumables do not tick down when in a Village or Hub. As such, a pre-buffing set with Item Prolonger and Free Meal is useful to extend Mega Demondrug duration to 45 minutes and Might Seed + Demon Powder to 4m30s. Simply switch to this set, use your consumables, then switch back to your regular hunting set (don’t forget!) before departing on a quest.
+
+- Sneak attacks regenerate 30% of the Rapid-Fire gauge and have a 5-minute cooldown per monster. Useful in multi-monster hunts or after an area transition (may require Ghillie Mantle).
+
+- As of TU4, the combination of Adhesive Ammo x2 (from Special Ammo Magazine on Gogma Artians), the occasional focus strike, and weapon switching as needed  can allow for near-permanent Rapid Fire uptime.
+
+- Focus Strikes become a genuine DPS increase, even irrespective of their gauge regen, when detonating 3+ wounds simultaneously. Try to open several adjacent wounds and avoid prematurely breaking existing wounds to take advantage of this.
+
+- Adhesive ammo can be placed a few seconds early, even if you have too much gauge, to get the cooldown rolling. Simply avoid shooting it until you’re ready. It detonates after 25 seconds, though, so just make sure you leave yourself enough time to fully charge it, as its gauge regen scales off the number of shots it was charged with.
+
+- Short hunts prefer the sequence of Corrupted Mantle -&gt; Adhesive -&gt; Adhesive (using each when gauge is sufficiently depleted). Longer hunts prefer an early adhesive, since by the time you go through adhesive -&gt; corrupted -&gt; adhesive, your 1st adhesive will nearly be off cooldown.
+
+## 9. Closing Thoughts
+
+Light Bowgun is in a great place in Wilds, likely the most fun and interactive the weapon has ever been in any title, with a much more varied moveset and gameplay loop. Instead of just aiming and shooting, we have to press, like, two more buttons sometimes!

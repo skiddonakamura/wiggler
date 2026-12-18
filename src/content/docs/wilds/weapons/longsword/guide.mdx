@@ -3,14 +3,19 @@ title: "How to: Long Sword - Wilds Edition"
 description: "Long Sword weapon guide for Monster Hunter Wilds"
 publication:
   status: available
+  sourceUrl: "https://docs.google.com/document/d/1tt7GZ6XtPe68GvlafxTriKUVt8LeLFVAUNkWb6FMnQM/edit"
+  version: "1.4.1"
 ---
 import ControlSchemeSwitcher from '@components/ControlSchemeSwitcher.astro';
 import ControlDisplay from '@components/ControlDisplay.astro';
+import ControlCombo from '@components/ControlCombo.astro';
 import { YouTube } from 'astro-embed';
 
-<ControlSchemeSwitcher />
+> [Weapon guide, progression and builds](https://docs.google.com/document/d/1tt7GZ6XtPe68GvlafxTriKUVt8LeLFVAUNkWb6FMnQM/edit) · The cover says 1.4.1. The changelog records 1.4.2 for AT Arkveld.
 
 Questions, corrections, and feedback are welcome from `@timee_` and `@Mikalya` in the [Monster Hunter Gathering Hall](https://discord.gg/monsterhunter).
+
+![Longsword guide header](/wilds/longsword/images/ls-b644ca8269af.png)
 
 ## 1. About the Authors
 
@@ -29,32 +34,34 @@ This weapon is for you if you:
 
 ## 3. Inputs and Basics
 
+<ControlSchemeSwitcher />
+
 ### Basic moves
 
-- **Step Slash:** <ControlDisplay control="X" />
-- **Thrust:** <ControlDisplay control="A" />
-- **Fade Slash:** <ControlDisplay control="X" /> + <ControlDisplay control="A" />
-- **Spirit Blade I:** <ControlDisplay control="ZR" />
-- **Crimson Slash I:** <ControlDisplay control="X" /> during Red Spirit
-- **Foresight Slash:** <ControlDisplay control="ZR" /> + <ControlDisplay control="A" /> after any attack
-- **Special Sheathe:** <ControlDisplay control="ZR" /> + <ControlDisplay control="B" /> after any attack
-- **Iai Slash:** <ControlDisplay control="X" /> from Special Sheathe
-- **Iai Spirit Slash:** <ControlDisplay control="ZR" /> from Special Sheathe
-- **Spirit Helmbreaker (SHB):** <ControlDisplay control="ZR" /> + <ControlDisplay control="X" />
-- **Spirit Release Slash (SRS):** <ControlDisplay control="ZR" /> after SHB
-- **Sheathe:** <ControlDisplay control="Y" />
-- **Dodge:** <ControlDisplay control="B" />
-- **Focus Mode:** <ControlDisplay control="ZL" />
-- **Focus Strike:** <ControlDisplay control="ZL" /> + <ControlDisplay control="R" /> on a wound
+- **Step Slash:** <ControlDisplay action="attack_primary" />
+- **Thrust:** <ControlDisplay action="attack_secondary" />
+- **Fade Slash:** <ControlCombo name="both" />
+- **Spirit Blade I:** <ControlDisplay action="special_attack" />
+- **Crimson Slash I:** <ControlDisplay action="attack_primary" /> during Red Spirit
+- **Foresight Slash:** <ControlCombo name="specialSecondary" /> after any attack
+- **Special Sheathe:** <ControlCombo name="specialEvade" /> after any attack
+- **Iai Slash:** <ControlDisplay action="attack_primary" /> from Special Sheathe
+- **Iai Spirit Slash:** <ControlDisplay action="special_attack" /> from Special Sheathe
+- **Spirit Helmbreaker (SHB):** <ControlCombo name="specialPrimary" />
+- **Spirit Release Slash (SRS):** <ControlDisplay action="special_attack" /> after SHB
+- **Sheathe:** <ControlDisplay action="sheathe" />
+- **Dodge:** <ControlDisplay action="evade" />
+- **Focus Mode:** <ControlDisplay action="focus_mode" />
+- **Focus Strike:** <ControlCombo name="focusStrike" /> on a wound
 
 ### Important combos
 
-- **Spirit Combo:** Spirit Blade I → Spirit Blade II → Spirit Blade III → Spirit Roundslash: <ControlDisplay control="ZR" /> → <ControlDisplay control="ZR" /> → <ControlDisplay control="ZR" /> → <ControlDisplay control="ZR" />
-- **Foresight Slash → Spirit Roundslash:** <ControlDisplay control="ZR" /> + <ControlDisplay control="A" /> → <ControlDisplay control="ZR" />
-- **Special Sheathe → Iai Spirit Slash:** <ControlDisplay control="ZR" /> + <ControlDisplay control="B" /> → <ControlDisplay control="ZR" />
-- **Foresight Whirl Slash → Spirit Roundslash → Spinning Crimson Slash:** <ControlDisplay control="ZR" /> + <ControlDisplay control="A" /> → <ControlDisplay control="ZR" /> → <ControlDisplay control="ZR" />
-- **Optimal Loop:** Crimson Slash I → Spirit Blade I: <ControlDisplay control="X" /> → <ControlDisplay control="ZR" />
-- **Spirit Helmbreaker → Spirit Release Slash:** <ControlDisplay control="ZR" /> + <ControlDisplay control="X" /> → <ControlDisplay control="ZR" />
+- **Spirit Combo:** Spirit Blade I → Spirit Blade II → Spirit Blade III → Spirit Roundslash: <ControlCombo name="spiritCombo" />
+- **Foresight Slash → Spirit Roundslash:** <ControlCombo name="foresightRoundslash" />
+- **Special Sheathe → Iai Spirit Slash:** <ControlCombo name="iaiSpirit" />
+- **Foresight Whirl Slash → Spirit Roundslash → Spinning Crimson Slash:** <ControlCombo name="whirlRoundslash" />
+- **Optimal Loop:** Crimson Slash I → Spirit Blade I: <ControlCombo name="crimsonLoop" />
+- **Spirit Helmbreaker → Spirit Release Slash:** <ControlCombo name="helmRelease" />
 
 You will learn more about these combos in [Section 5](#5-playstyles-counters-and-useful-moves).
 
@@ -86,7 +93,7 @@ You will learn more about these combos in [Section 5](#5-playstyles-counters-and
 
 ## 4. Mechanics
 
-Long Sword revolves around two main mechanics: Spirit Gauge and Spirit Levels. Normal attacks generate Spirit Gauge, while Spirit Attacks (<ControlDisplay control="ZR" />) spend it. Attacks that spend Spirit Gauge—usually the Spirit Combo—come with innate Flinch Free.
+Long Sword revolves around two main mechanics: Spirit Gauge and Spirit Levels. Normal attacks generate Spirit Gauge, while Spirit Attacks (<ControlDisplay action="special_attack" />) spend it. Attacks that spend Spirit Gauge—usually the Spirit Combo—come with innate Flinch Free.
 
 Some attacks have special interactions with Spirit Gauge. Iai Slash generates 100% of the Spirit Gauge over 15 seconds, while Foresight Slash consumes 100% of the Spirit Gauge to counter. With no gauge present, Foresight Slash does not act as a counter and instead generates 10% gauge.
 
@@ -111,7 +118,7 @@ At Red, the Spirit Gauge works differently. It decays over 50 seconds, and most 
 
 ### Focus Mode and Focus Strike
 
-Enter Focus Mode with <ControlDisplay control="ZL" /> and press <ControlDisplay control="R" /> for a small hit. When it hits a wound, it unleashes a strong multi-hit attack. The two follow-up hits after the sword stab can be aimed in Focus Mode to target other wounds. Each wound destroyed by Focus Strike grants a Spirit Level. To maximize Red Gauge uptime, use Focus Strike immediately before dropping from Red to Yellow Spirit.
+Enter Focus Mode with <ControlDisplay action="focus_mode" /> and press <ControlDisplay action="focus_strike" /> for a small hit. When it hits a wound, it unleashes a strong multi-hit attack. The two follow-up hits after the sword stab can be aimed in Focus Mode to target other wounds. Each wound destroyed by Focus Strike grants a Spirit Level. To maximize Red Gauge uptime, use Focus Strike immediately before dropping from Red to Yellow Spirit.
 
 <YouTube id="5S7sZY_5tXg" />
 *Fig. 4.0C — Focus Strike*
@@ -120,7 +127,7 @@ The Corrupted Mantle gives some attacks a weaker secondary hit. For Long Sword, 
 
 ### Sneak Attack
 
-While a grounded monster has not spotted you and is not engaged in combat, approach it from behind and follow the <ControlDisplay control="A" /> prompt to use Sneak Attack. This reasonably strong attack also grants Spirit Gauge. The standard opener for most monsters is Sneak Attack → Spirit Charge → Spirit Roundslash → Iai Spirit Slash on the roar.
+While a grounded monster has not spotted you and is not engaged in combat, approach it from behind and follow the <ControlDisplay action="attack_secondary" /> prompt to use Sneak Attack. This reasonably strong attack also grants Spirit Gauge. The standard opener for most monsters is Sneak Attack → Spirit Charge → Spirit Roundslash → Iai Spirit Slash on the roar.
 
 <YouTube id="6Q8ulP7jhto" />
 *Fig. 4.0D — Sneak Attack opener*
@@ -131,15 +138,15 @@ Long Sword has one notable playstyle: Crimson I + Spirit I spam. Reach Red as qu
 
 ### Iai Spirit Slash
 
-Pressing <ControlDisplay control="ZR" /> after Special Sheathe uses Iai Spirit Slash (ISS). A successful counter that hits the monster raises the Spirit Level, adds an extra hit of damage, and grants short iframes into hyper armor. You can also Special Sheathe again. Failing the counter prevents this follow-up.
+Pressing <ControlDisplay action="special_attack" /> after Special Sheathe uses Iai Spirit Slash (ISS). A successful counter that hits the monster raises the Spirit Level, adds an extra hit of damage, and grants short iframes into hyper armor. You can also Special Sheathe again. Failing the counter prevents this follow-up.
 
 ### Iai Slash
 
-Pressing <ControlDisplay control="X" /> after Special Sheathe uses Iai Slash. It has hyper armor at the start and regenerates 100% of the Spirit Gauge over 15 seconds.
+Pressing <ControlDisplay action="attack_primary" /> after Special Sheathe uses Iai Slash. It has hyper armor at the start and regenerates 100% of the Spirit Gauge over 15 seconds.
 
 ### Foresight Slash
 
-Pressing <ControlDisplay control="ZR" /> + <ControlDisplay control="A" /> after most attacks spends the entire Spirit Gauge and some stamina to evade and counter. A successful counter refills the gauge and allows a Spirit Roundslash follow-up. It grants 30% attack and hyper armor for one second after a successful counter.
+Pressing <ControlCombo name="specialSecondary" /> after most attacks spends the entire Spirit Gauge and some stamina to evade and counter. A successful counter refills the gauge and allows a Spirit Roundslash follow-up. It grants 30% attack and hyper armor for one second after a successful counter.
 
 ### Foresight Whirl Slash
 
@@ -147,11 +154,11 @@ Foresight Whirl Slash is only available at Red and works like Foresight Slash. I
 
 ### Spirit Charge
 
-Holding <ControlDisplay control="ZR" /> after any attack drains stamina to use Spirit Charge. Releasing <ControlDisplay control="ZR" /> uses Spirit Blade I/II/III or Spirit Roundslash depending on charge time. At Red Spirit only, this move grants hyper armor immediately after release.
+Holding <ControlDisplay action="special_attack" /> after any attack drains stamina to use Spirit Charge. Releasing <ControlDisplay action="special_attack" /> uses Spirit Blade I/II/III or Spirit Roundslash depending on charge time. At Red Spirit only, this move grants hyper armor immediately after release.
 
 ### Spirit Thrust, Spirit Helmbreaker, and Spirit Release Slash
 
-Pressing <ControlDisplay control="ZR" /> + <ControlDisplay control="X" /> uses Spirit Thrust, which grants hyper armor at the start. Hitting a monster launches you into the air; press <ControlDisplay control="ZR" /> to spend a Spirit Level on Spirit Helmbreaker, then <ControlDisplay control="ZR" /> again to spend another Spirit Level on Spirit Release Slash. SRS has hyper armor throughout its animation. SHB requires at least White Spirit and SRS requires Yellow, though SHB should only be used from Red.
+Pressing <ControlCombo name="specialPrimary" /> uses Spirit Thrust, which grants hyper armor at the start. Hitting a monster launches you into the air; press <ControlDisplay action="special_attack" /> to spend a Spirit Level on Spirit Helmbreaker, then <ControlDisplay action="special_attack" /> again to spend another Spirit Level on Spirit Release Slash. SRS has hyper armor throughout its animation. SHB requires at least White Spirit and SRS requires Yellow, though SHB should only be used from Red.
 
 Spamming SHB + SRS while ignoring Crimson spam is a viable alternative. It falls significantly behind with Element, but the difference is rather small when using Raw.
 
@@ -233,3 +240,217 @@ Use Focus Mode during the sequence to keep Spirit Release Slash aligned with the
 ## 9. Closing Thoughts
 
 Long Sword is just Dual Blades except one sword and it’s long lmao.
+
+## Changelog
+
+1.0.0
+
+- General Release
+
+1.0.1
+
+- Combined Weapon, Prog, and Endgame Guides into a single guide
+
+1.02
+
+- Removed the “Gear Requirements” from Chapter 3,  Section 2.2
+
+- Removed the “Preamble: Artian Weapons” from Chapter 3, Section 3.1
+
+- Added “Weapon Recommendations” to Chapter 3, Section 3.1
+
+- Added Table of Contents
+
+1.1.0 - Title Update 1
+
+- Updated Weapon Recommendations, Artian Infusions and Reinforcements, and sets for TU1.
+
+- Updated Matchup Chart.
+
+- Added Critical Draw and Evasion Mantle meme builds.
+
+- Added Section 6 - Update Changes
+
+1.1.1 - AT Rey Dau update
+
+- Added sets with AT Rey armor
+
+1.2.0 - Title Update 2
+
+- Updated sets for TU2.
+
+- Updated Matchup Chart.
+
+1.2.1 - AT Uth Duna Update
+
+- Added 3.4.1 AT Rey + Uth set.
+
+- Added some notes on SRS in the Weapon Guide.
+
+1.2.2 - Nu Udra Update
+
+- Added artian infusion in 3.2.3.
+
+- Change of 3.4.2 3P Wex set with AT Nu Udra armor pieces.
+
+1.3.0 - FFXIV Update
+
+- no changes
+
+1.4.0 - GOGMAPOCALYPSE
+
+- completely new weapon RNG system, now requires rolling for group/set skills as well as reinforcements
+
+- several new builds using new gog armor
+
+1.4.1 - AT Jin Dahaad update
+
+- Agitator 3 charm for minor improvements
+
+1.4.2 - AT Arkveld Update
+
+- New armor and charm for minor improvements
+
+- added Anti-Seregios set
+
+## How to Wilds LS · Ithmari
+
+[Original gameplay guide](https://docs.google.com/document/d/1757rUpKTIiodRRtThJPbizI5Zz4IOXzTV6LbqJELZuE/edit)
+
+<strong>How To Wilds LS</strong>
+
+<strong>By Ithmari</strong>
+
+<strong>Reading Is Not An Armor Skill</strong>
+
+There is no definitive answer as to which specific move to do in certain situations regarding any MU as there are many nuances to it. No one can teach you how to counter or how to get better at counters rather than yourself going into the game and bashing your head against it until you learn but I will give you the answers here for some of the nuances and how to play the weapon optimally to get you to start off a baseline.
+
+When you first start learning the weapon it might feel overwhelming to pay attention to your gauge meter, timing the sheathe while keeping an eye out for the animations of the monster and their many attacks varying from timing to timing but once you have practiced enough all of this will be muscle memory where you barely have to think. So, let’s start with LS related abbreviations regarding moveset, relevant skills and charm.
+
+### Moveset Abbreviations:
+
+SHB &#124; Spirit Helm Breaker
+
+SRS &#124; Spirit Release Slash
+
+ISS &#124; Iai Spirit Slash
+
+IS &#124; Iai Slash
+
+FSS &#124; Foresight Slash
+
+FSWS &#124; Foresight Whirl Slash (Red Gauge FSS)
+
+SB &#124; Spirit Blade
+
+CS &#124; Crimson Slash
+
+SC &#124; Spirit Charge
+
+SS &#124; Special Sheathe
+
+RS &#124; (Spirit) Round Slash
+
+### Skill Relevant Abbreviations:
+
+AB &#124; Attack Boost
+
+CB &#124; Critical Boost
+
+MT &#124; Master’s Touch
+
+CD &#124; Critical Draw
+
+CE &#124; Critical Eye
+
+QS &#124; Quick Sheathe
+
+AR/Adr &#124; Adrenaline Rush
+
+CS &#124; Counterstrike
+
+MM &#124; Maximum Might
+
+ME &#124; Mind’s Eye
+
+Agi &#124; Agitator
+
+Wex &#124; Weakness Exploit
+
+LP &#124; Latent Power
+
+### Charm Related Abbreviations:
+
+1W &#124; Weapon Slot
+
+1-1 &#124; Armor Slots
+
+R5-6-7-8 &#124; Rarity
+
+### Game Related Abbreviations:
+
+MU &#124; Match-Up
+
+LR &#124; Low Rank
+
+HR &#124; High Rank
+
+MR/G &#124; Master/G Rank (Expansion)
+
+MV &#124; Motion Values
+
+HA &#124; Hyper Armor
+
+### Main Gameplay Loop
+
+To start off, you must have QS3. It makes a big difference compared to World LS and is mandatory to have for optimal gameplay. Essentially, you’d want to master the monster’s animations such as when they enter neutral state or recovery state all in relation to your timing to get into sheathe. So what are these states I am talking about?
+
+<strong>Neutral State</strong> is when the monster is in default combat state neither attacking nor disengaged but locked on to you and will swing at you at any given time. <strong>Recovery State</strong> is how long a monster recovers from said attack it does for you to re-enter the sheathe again to line up the next counter off a CS1-SB1.
+
+Your main counter and the source of your primary damage is ISS which is the sheathe counter. Off a successful ISS you can input sheathe again to do back-to-back counters or ISS paired with CS1-SB1 in between those counters before you sheathe. How many CS1-SB1 loops you can or can’t squeeze completely depends on the move the monster does and its recovery after it does that move. You can do a single loop of CS1-SB1 after each attack the monster does and re-enter the sheathe again to figure out if you have entered too early or too late. This way you will build the muscle memory required to play optimally in relation to each move the monster does.
+
+<strong>If you entered the sheathe too early</strong> you can observe the monster as you are sheathed and it slowly leaving the recovery state back to the neutral state to line up another attack and within that time frame you can gauge how many CS1-SB1 loop(s) you could’ve fit while also gauging/calculating in your mind how long also would it take you to re-enter the sheathe after those CS1-SB1 loop(s).
+
+<strong>If you’ve entered the sheathe too late</strong> off a CS1-SB1 that can either mean bad moveset RNG (which does happen with Lagiacrus fast bites which also can happen due to distance via AI manipulation but won’t get into that here.) or it can mean that you made a misplay which tells you to chain your sheathe off a successful ISS back to another sheathe. You can generally tell which punishes are best in slot or generally done via watching speedrunners on YT, BiliBili regarding a specific MU you are struggling with. Pay attention and try to emulate the gameplay. <strong>Do not use</strong> Heroics/Piping-Hot Meal builds as your main build for that specific MU unless you are going to be doing Heroics/Piping as the playstyles of non- heroics and heroics differ a lot and have many nuances to it. Stick to non-heroics freestyle or TA run builds for your preferred match-up if you do not want to use a meta build but rather MU specific builds.
+
+### SHB-SRS
+
+If you are coming from World IB you might be wondering why SHB is not used in this game or its new follow-up move SRS as the primary source of damage. The reason being is that SHB MVs were reduced coming from World IB and SRS MVs were nerfed from the OBT (Open Beta Test) version however with the introduction of Crimson Slashes (Specifically CS1-SB1) which are low commitment high reward and high MV the general gameplay loop of Wilds LS became ISS and CS1-SB1 in between. You can also cancel the animation of CS1-2-3 animations mid swing into sheathe or an FSS hence the low commitment comment.
+
+Higher difficulty tiers such as 9 and 10 Star MUs you simply do not have time to get the full animation of SHB SRS to play out then go into sheathe without losing the rhythm of the fight and going out of the loop of the counter game since 9 and 10 stars have faster recovery animations which gives you the illusion that their attacks are faster. On lower stars SHB SRS can be equal to CS1-SB1 loop if you are using an SHB SRS off a topple then SB1 (or an additional attack depending on topple duration) into sheathe as the monster gets up from the topple animation and getting back to red within 6 seconds or so via ISS. This doesn’t mean you can’t use SHB SRS in 9 or 10 star MUs but it is very nuanced.
+
+Specific cases for SHB can be Rey Dau’s/Arkveld’s novas (Ultimate Attack). If you are close/under you could SHB into focus strike as they leave a vulnerable spot after doing their respective novas or you could SHB SRS into sheathe as well which is an option as they have long recovery animations when they do their big moves. Keep in mind the weak spot after these novas do have a cooldown if you take the focus strike so make sure to not expect to get it at face value again if they do it back-to-back or in a short period of time. Another case is if there is a wound you could SHB into a focus strike but keep in mind this depends on the window of the move the monster does and its recovery for you to grab the wound after landing the SHB. There are also MUs where SHB SRS does benefit more than the CS1-SB1 spam such as Gore Magala which uses a couple of SHB SRS punishes on certain moves you can find on YT, BiliBili.
+
+SHB thrust start-up also has HA which can be helpful to proc skills such as CS, Resentment and LP but to proc these skills you’d ideally want to use IS or SC SB as both also have HA as well but with a tighter timing than the SHB thrust but without the commitment to the move so that you do not lose uptime while waiting for a move long enough for you to SHB into sheathe or focus strike.
+
+### FSS/SC Cancel/Focus Mode
+
+SC cancel is where some of the skill expression of LS comes into play which is basically if you miss an ISS and you are stuck in missed ISS recovery frames you can tap and hold (never hold as it takes longer) SC input and as the weapon lays on your side you can either input SS or an FSS depending on what the monster is doing at the given time for example Seregios’ double sweep which many players struggle with you can counter this by ISS into SC FSS. Do not use the SC cancel while holding the focus mode as it messes up your directional inputs.
+
+Now to execute an FSS you need to have at least 1% inner gauge meter otherwise your FSS won’t have i-frames unless you frame perfect it, but it still won’t count as a counter resulting in no gauge gain. FSS is very beginner friendly and more accessible as it has longer i-frames than ISS downsides are it has significantly lower damage, it nukes your MM uptime which then affects your affinity and damage output and on higher stars such as 9 or 10 sometimes you will not have enough time to re-enter the sheathe as the monsters have fast recovery animations and even more so if you are doing FSWS which is a longer animation than base/white/yellow FSS.
+
+So I only ever recommend doing FSS in niche/specific cases such as the Seregios double sweep or let’s say your gauge runs out and the monster is chaining a move you could input SC into SS or FSS (as SC fills your inner gauge meter the longer you charge resulting in your FSS being successful). FSS also has HA in the first swing so you could also use that in your advantage. You could also drop a barrel bomb following up with a sneak attack into an FSS as the bomb explodes or an ISS then ISS’ing the roar. Outside of these cases you ideally would never want to use FSS as it isn’t as optimal as ISS.
+
+<strong>Focus Mode</strong> is important for LS whether it is to gain a gauge off a focus strike but more so to change the direction you are facing when lining up an ISS to where the monster would be after an attack so that you are within range for CS1-SB1 or if you are not you could use directional input while holding (toggle generally not used for LS) the focus mode doing CS1- SB1 towards the monster to close the gap. Keep in mind focus mode will give you extra reach on your attacks.
+
+### ISS/IS/HA/Uptimes
+
+This is basically the real deal of Wilds LS which basically covers everything I’ve mentioned above and implementing them while doing the things I will be addressing below.
+
+If you land a successful ISS you have 2 seconds of HA regardless of if the hit connects or not but you hear the counter sound. If the first hit of the ISS connects the second hit is confirmed. Now with this HA you can tank an upcoming hit to proc skills (e.g. Arkveld’s single chain slam after flying chain drag or simply CS1-SB1 into FSS if your distance is farther or SC FSS) or refresh their timer in the case for CS or have higher uptime on Resentment or to proc LP. The more you pay attention to your uptimes the faster your capture/kill times will be.
+
+Solely landing your ISS and CS1-SB1 in between won’t improve your clear times if you are
+
+aiming to get faster clear times that is.
+
+If you do not care about clear times at least landing almost every single one of your ISS as well as CS1-SB1 in between is mandatory for optimal gameplay and that would be the default playstyle regardless of caring about uptimes.
+
+For Resentment (ideally at level 5) (Increases attack when you have recoverable damage (the red portion of your Health Gauge)). uptime as I had mentioned in the SHB-SRS tab you’d ideally want to use IS even though it is very punishing if you miss but it comes without the commitment or the wait time for a move that has recovery long enough to SHB to get that thrust HA off while it can be a way to get into doing HA as a beginner I wouldn’t solely recommend that move to proc your skills such as CS/LP/Res. As it is a high commitment move that can throw you off rhythm or loop. Learn how to work off ISS/IS HA.
+
+For LP uptime you must take 130 damage total to proc it and it lasts 120 seconds which can be extended by Rey Dau's Voltage to 150 sec (2 pieces) and 210 sec (4 pieces). Generally, for LP variants you use 2 pieces as it suffices.
+
+For CS uptime 30 sec at level 1, 35 sec at level 2 and 45 sec at level 3 (ideally at level 3) any move that you HA or get hit by that could ragdoll you will either refresh the timer of the skill or will activate the skill.
+
+While and only in Red Gauge any SB moves done via the SC input will also have HA on their release frames you can also use that to proc relevant skills mentioned above.
+
+LS is generally a raw focused weapon you match the element the MU is weak to but build everything else in raw excluding Gogmazios Phase 3, Guardian Ebony Odogaron, Gravios (More so both Raw/Ele MU) where building pure elemental LS is worth it while doing the full CS1-2-3 loop for more elemental damage. You can practice your counter game against Lagiacrus, Arkveld, Rey Dau or Seregios as these MUs are ISS heavy.

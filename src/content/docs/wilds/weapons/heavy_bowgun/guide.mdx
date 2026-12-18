@@ -1,0 +1,567 @@
+---
+title: "Heavy Bowgun — Gameplay Guide"
+description: "Heavy Bowgun — Gameplay Guide for Monster Hunter Wilds"
+publication:
+  status: available
+  sourceUrl: "https://docs.google.com/document/d/17atnsKzYrQlEy_70Z2zzlEBJrN3OtiTYurKCHzMLIn8/edit"
+  version: "1.4.5 (TU4.5)"
+---
+import ControlSchemeSwitcher from '@components/ControlSchemeSwitcher.astro';
+import ControlDisplay from '@components/ControlDisplay.astro';
+import ControlCombo from '@components/ControlCombo.astro';
+
+> [Source](https://docs.google.com/document/d/17atnsKzYrQlEy_70Z2zzlEBJrN3OtiTYurKCHzMLIn8/edit) · Cylon, Dingus, Damo, UnkemptHerald, Scrub, Kat and Frosty · 1.4.5 (TU4.5)
+
+![Heavy Bowgun guide header](/wilds/heavy_bowgun/images/hbg-23e524cc39dc.png)
+
+Contact info:
+
+Discord:
+
+Cylon - cylon&#95;
+
+Damo - damo3124
+
+Dingus - dingusassley
+
+UnkemptHerald - unkemptherald
+
+Scrub - Scrubadumb<br />Kat - kat&#95;wastaken<br />Frosty - cryosaurus
+
+You can find us all in the #heavy-bowgun channel in the MHGH discord server:
+
+[https://discord.gg/monsterhunter](https://discord.gg/monsterhunter)
+
+Special thanks to:
+
+Damo, Dingus, UnkemptHerald, AngBata, eichigo, kittibyou, kat, Scrub, Laskyy, Jonboy and the rest of the MHGH Bowgun community.
+
+## 1. About the Authors
+
+Cylon is a Monster Hunter veteran. He has many years of Bowgun experience, starting with the original Monster Hunter on PS2. Creator and writer of the Light Bowgun guide that we copied for all the shared information between HBG and LBG
+
+Damo is an avid Bowgunner and spreadsheet enjoyer. Without his time spent coding simulations and various damage calculations, a large part of this guide would have been impossible.
+
+Dingus is a long-time member of the MHGH community and veteran of the series, as well as the author of the original version of the Light Bowgun guide. Without his work, this guide would not exist as it does today.
+
+UnkemptHerald is another long-time MHGH community member and Bowgun veteran whose datamining work, testing and input have been invaluable for the research of this guide.
+
+Kat is a long-time member of the MHGH community and veteran of the series. He was the author of the original meta guide for Heavybowgun.
+
+Frosty is a long-time veteran of the series and is the tester for the builds that TCers and Builders come up with. Also the writer of the HBG specifics of the guide.
+
+Scrub is an active wilds hunter who makes build and playstyle optimizations. He has edited much of the written guide and provides speedrunning insights.
+
+## 2. Introduction to the Weapon
+
+Heavy Bowgun (HBG) is a slow but versatile weapon. It can output consistent damage and stand its ground against any monster attacks, going head to head with them and locking them down.  While it may not boast the high damage numbers of other weapons, it is able to output high damage-per-second while still bringing plenty of utility to a hunt, whether it be solo or multiplayer. Compared to previous games, HBG has seen major changes in Wilds.
+
+## 3. Inputs and Basics
+
+<ControlSchemeSwitcher />
+
+Bowguns rely on ammo, most of which has to be purchased or crafted. This will be detailed further in Section 4 of the guide.
+
+<table>
+<tr><th>Action</th><th>Input</th></tr>
+<tr><td>Move</td><td><ControlDisplay action="move" /></td></tr>
+<tr><td>Evade</td><td><ControlDisplay action="evade" /></td></tr>
+<tr><td>Fire/Unsheathe</td><td><ControlDisplay action="heavy_bowgun_fire" /></td></tr>
+<tr><td>Aim/Focus Mode</td><td><ControlDisplay action="heavy_bowgun_aim_focus" /></td></tr>
+<tr><td>Sidestep (after firing)</td><td><ControlDisplay action="evade" /></td></tr>
+<tr><td>Reload</td><td><ControlDisplay action="heavy_bowgun_reload" /></td></tr>
+<tr><td>Sheathe</td><td><ControlDisplay action="sheathe" /></td></tr>
+<tr><td>Sprint/Sheathe (while not aiming)</td><td><ControlDisplay action="sprint" /></td></tr>
+<tr><td>Enter/Exit Ignition Mode</td><td><ControlDisplay action="heavy_bowgun_ignition_mode" /></td></tr>
+<tr><td>Manual Guard</td><td><ControlDisplay action="heavy_bowgun_guard" /></td></tr>
+<tr><td>Focus Blast (while aiming)</td><td><ControlDisplay action="heavy_bowgun_focus_blast" />, hold to charge</td></tr>
+<tr><td>Cycle Ammo</td><td><ControlDisplay action="heavy_bowgun_select_ammo" /></td></tr>
+<tr><td>Cycle Item Pouch</td><td><ControlDisplay action="cycle_items" /></td></tr>
+<tr><td>Use Item (while sheathed)</td><td><ControlDisplay action="sheathe" /></td></tr>
+<tr><td>Fire Slinger (while aiming)</td><td><ControlDisplay action="slinger_shot" /></td></tr>
+<tr><td>Fire Primary Special Ammo (Only in Ignition Mode)</td><td><ControlDisplay action="heavy_bowgun_fire" /></td></tr>
+<tr><td>Fire Secondary Special Ammo (only in Ignition Mode)</td><td><ControlDisplay action="heavy_bowgun_secondary" /></td></tr>
+</table>
+
+Figure 3A, Basic Input List
+
+## 4. Mechanics
+
+![4. Mechanics](/wilds/heavy_bowgun/images/hbg-1eec5bc63868.png)
+
+Figure 4A, bowgun UI elements
+
+Bowguns play very differently and have several unique mechanics to separate them from other weapons, all detailed individually in the subsections below.
+
+### 4.1 Bowgun Mods
+
+![4.1 Bowgun Mods](/wilds/heavy_bowgun/images/hbg-fbeb75afac8b.png)
+
+Figure 4.1A, the Customize Bowgun interface
+
+Bowguns uniquely have mods associated with them, which can be selected from the Customize Bowgun menu at camp. Mods in Wilds are fairly simple compared to previous games, mostly affecting only ammo level or capacity (both explained further below in Section 4.2). Which mods are available is determined by the bowgun being customized. Additionally, Special Ammo can be equipped in the Customize Bowgun menu, which is explained in Section 4.3.
+
+<table>
+<tr><th>Mod Name</th><th>Mod Effect</th></tr>
+<tr><td>Normal Ammo Magazine</td><td>Normal Ammo Capacity +1</td></tr>
+<tr><td>Pierce Ammo Magazine</td><td>Pierce Ammo Capacity +1</td></tr>
+<tr><td>Spread Ammo Magazine</td><td>Spread Ammo Capacity +1</td></tr>
+<tr><td>Elemental Boost Magazine</td><td>Elemental Ammo Capacity +1</td></tr>
+<tr><td>Normal Ammo Powder</td><td>Normal Ammo Level +1</td></tr>
+<tr><td>Pierce Ammo Powder</td><td>Pierce Ammo Level +1</td></tr>
+<tr><td>Spread Ammo Powder</td><td>Spread Ammo Level +1</td></tr>
+<tr><td>Elemental Ammo Powder</td><td>Elemental Ammo Level +1</td></tr>
+<tr><td>Ignition Mod</td><td>Faster Ignition Gauge Recovery</td></tr>
+<tr><td>Standard Mode Upgrade</td><td>Grants 10% damage boost to all raw ammo (Normal, Pierce, and Spread), per level</td></tr>
+<tr><td>Ignition Mode Upgrade</td><td>Grants 15% damage boost to all ammo under Ignition Mode, per level</td></tr>
+</table>
+
+Figure 4.1B, Bowgun Mod List
+
+### 4.2 Ammo
+
+![4.2 Ammo](/wilds/heavy_bowgun/images/hbg-ba0f167cc047.png)
+
+Figure 4.2A, the Ammo Pouch interface
+
+Bowguns fire ammo, which have various effects based on the type and level of the ammo used. Most ammo has to be crafted, but “raw” varieties, Normal, Pierce and Spread, are infinite. Ammo is stored in the Ammo Pouch to be carried with you on hunts. Excluding raw ammo types, all ammo has a limited capacity that can be carried with you at one time. By carrying crafting materials with you, this capacity can effectively be extended; examples of this are included in Section 7.1 of the guide.
+
+Ammo can be refilled at camp either through the Item Pouch menu or through the Ammo Pouch menu. Make sure to build a habit of restocking non-raw ammo between every hunt when using it. Note that after TU2, restocking items also automatically restocks ammo.
+
+![4.2 Ammo](/wilds/heavy_bowgun/images/hbg-5ebd08d3359c.png)
+
+Figure 4.2B, the Ammo Info for the Szelatya Clairgun (pretend it’s an HBG)
+
+Ammo types have a level and a magazine capacity that are both determined by the equipped gun; higher level ammo deals more damage or otherwise has increased effects. Raw ammo types have a maximum level of 3, while other ammo types have a maximum level of 1 or 2. The current magazine is shown in the bottom right of the screen (see Figure 4A) as well as beneath the crosshair while aiming.
+
+<table>
+<tr><th>Ammo Type</th><th>Description</th><th>Pouch Limit</th></tr>
+<tr><td>Normal</td><td>Deals raw damage</td><td>Infinite</td></tr>
+<tr><td>Pierce</td><td>Deals high raw damage</td><td>Infinite</td></tr>
+<tr><td>Spread</td><td>Deals raw damage, high recoil</td><td>Infinite</td></tr>
+<tr><td>Flaming</td><td>Deals Fire damage</td><td>60(+120)</td></tr>
+<tr><td>Water</td><td>Deals Water damage</td><td>60(+120)</td></tr>
+<tr><td>Thunder</td><td>Deals Thunder damage</td><td>60(+120)</td></tr>
+<tr><td>Freeze</td><td>Deals Ice damage</td><td>60(+120)</td></tr>
+<tr><td>Dragon</td><td>Deals Dragon damage</td><td>4(+20)</td></tr>
+<tr><td>Tranq</td><td>Works the same as Tranq Bombs</td><td>8(+8)</td></tr>
+<tr><td>Paralysis</td><td>Inflicts Paralysis buildup</td><td>12(+20)</td></tr>
+<tr><td>Poison</td><td>Inflicts Poison buildup</td><td>12(+20)</td></tr>
+<tr><td>Sleep</td><td>Inflicts Sleep buildup</td><td>12(+20)</td></tr>
+<tr><td>Exhaust</td><td>Inflicts KO buildup</td><td>12(+20)</td></tr>
+<tr><td>Demon</td><td>Produces a cloud with Demonpowder effect, it is counted as a seed and does not stack with might seed</td><td>3(+10)</td></tr>
+<tr><td>Armor</td><td>Produces a cloud with Hardshell Powder effect it is counted as a seed and does not stack with Adamant seed</td><td>3(+10)</td></tr>
+<tr><td>Recover</td><td>Produces a cloud with Lifepowder effect</td><td>3(+10)</td></tr>
+<tr><td>Sticky</td><td>Explodes after delay, headshots stun</td><td>9(+45)</td></tr>
+<tr><td>Slicing</td><td>Explodes after delay, deals slashing damage</td><td>12(+45)</td></tr>
+<tr><td>Cluster</td><td>Fires a projectile that splits into 5 when it hits a surface/monster</td><td>3(+10)</td></tr>
+<tr><td>Wyvern</td><td>It is a charging explosive ammo that explodes and deals damage from a short range</td><td>5(+5)</td></tr>
+</table>
+
+Figure 4.2C, Bowgun Ammo List
+
+### 4.3 Ignition Mode
+
+Ignition mode is a separate mode in which changes the HBG into only being capable of firing its special ammos. Special Ammo uses the ignition gauge, which is the blue bar that can be found at the right side of the screen on top of the ammo selection. Each special ammo has its own gauge cost and will consume the gauge differently. If you attempt to fire a special ammo without satisfying the cost, you will enter an animation that will lock your hunter in place.
+
+![4.3 Ignition Mode](/wilds/heavy_bowgun/images/hbg-f1652d6d9aae.png)
+
+Figure 4.3A, selecting Primary Special Ammo
+
+<br />![4.3 Ignition Mode](/wilds/heavy_bowgun/images/hbg-46975a64c850.png)<br />Figure 4.3B, selecting Secondary Special Ammo
+
+Heavy Bowgun can choose between 4 Special Ammo options, 2 being primary and the other 2 being secondary. Wyvernheart or Wyvernpiercer Ammo are the primary Special ammos while Wyvernblast and Wyverncounter are the secondary Special ammos. All 4 are detailed below,.
+
+#### 4.3.1 Wyvernheart
+
+Wyvernheart makes its return from World. This is the famous gatling gun that fires a total of 40 projectiles before switching you back into Standard mode. Wyvernheart has a damage ramp that maxes out at the 9th shot. This damage ramp up falls off if even 1 bullet misses the monster or if you stop firing.
+
+#### 4.3.2 Wyvernpiercer
+
+Wyvernpiercer is a single projectile that continually does tick damage as it travels through the monster. It will continue to travel and or deal damage until it hits a wall. This ammo also has a damage ramp up that maxes out at the 8th tick but also a damage fall off at the 13th tick.
+
+#### 4.3.2 Wyvernblast
+
+Wyvernblast fires two projectiles that, after a short moment travelling in the air, each split off into 3 more projectiles totalling to 6. These projectiles then explode upon hitting a surface or monster. The explosions are hitzone-independent, meaning the damage does not change regardless of what part of the monster it hits.
+
+If the initial projectiles hit a monster before traveling enough, they will explode preemptively without separating, losing 2/3rds of the total damage.
+
+#### 4.3.3 Wyverncounter
+
+Wyverncounter is HBG’s offset attack. It has a lengthy starting animation and is able to be charged for higher damage. If the attack connects with the monster’s attack it will trigger an offset.
+
+### 4.4 Critical Distance
+
+![4.4 Critical Distance](/wilds/heavy_bowgun/images/hbg-bad8436e1d0f.png)
+
+Figure 4.4A, the orange crosshair indicates being within Critical Distance
+
+Bowguns are affected by Critical Distance, which is the range at which your ammo will deal optimal damage. This is indicated by the crosshair turning orange (see Figure 4.5A above). Staying within Critical Distance is an absolute necessity, as firing ammo from outside of it will do significantly reduced damage depending on the ammo fired.. The range of Critical Distance varies based on the ammo type being fired and can be increased by the Ballistics weapon skill.
+
+<table>
+<tr><th>Ammo Type</th><th>Penalty Close</th><th>Penalty Far</th></tr>
+<tr><td>Normal</td><td>-60%</td><td>-90%</td></tr>
+<tr><td>Pierce</td><td>-60%</td><td>-90%</td></tr>
+<tr><td>Spread</td><td>-90%</td><td>-90%</td></tr>
+<tr><td>Elemental</td><td>-50% Raw</td><td>-90% Raw</td></tr>
+</table>
+
+Figure 4.4B, penalties for being outside of Critical Distance by ammo type.
+
+### 4.5 Mounted Combat
+
+![4.5 Mounted Combat](/wilds/heavy_bowgun/images/hbg-884538e1f31d.png)
+
+Figure 4.6A, this target dummy is really gonna get it this time
+
+Another new addition to Wilds is the ability to draw and fire your weapon while mounted on your Seikret. While you are aiming a weapon, your Seikret is unable to sprint and will move significantly slower. You are unable to use RF Mode while mounted. Note that firing while mounted incurs a -60% damage penalty.
+
+Overall, this has limited usefulness, but could be a fun way to get off a cheeky paralyze in a multiplayer hunt, or perhaps build some RF gauge against a particularly mobile monster that you’re having trouble dodging.
+
+## 5. Moveset Breakdown/Tech
+
+While basic inputs were covered in Section 3, this section of the guide will provide a breakdown of what Heavy Bowgun can do, starting from the basics, along with providing explanations of some unique techniques and interactions.
+
+### 5.1 Standard Moveset
+
+This subsection covers the standard moveset in and out of Ignition Mode.
+
+#### 5.1.1 Firing
+
+(image needed)
+
+Figure 5.1.1A, pew pew
+
+The most basic action on a Bowgun is firing. Firing uses one ammo from the magazine (or spends Ignition gauge if inside Ignition mode), does damage, has recoil depending upon the ammo fired, and can be followed up with either a Sidestep (Section 5.1.3) or another shot.
+
+#### 5.1.2 Reloading
+
+(image needed)
+
+Figure 5.1.2A, one sec, gotta feed my gun more bullets
+
+Reloading is a big part of Bowgun gameplay, and one that requires some practice with positioning and timing as it leaves you vulnerable during the animation. Can be triggered automatically by attempting to fire with an empty magazine, or manually with a reload input.
+
+#### 5.1.3 Sidestep
+
+(image needed)
+
+Figure 5.1.3A, let me just get out of your way real quick
+
+After firing a shot, it can be followed up by a quick sidestep to either the left or right, depending on the direction inputted. This has brief iframes.
+
+#### 5.1.4 Focus Blast: Wyvern Howl
+
+(image needed)
+
+Figure 5.1.4A, don’t worry, I brought my grenade launcher
+
+New to Wilds, Heavy Bowgun’s Focus Strike is called Focus Blast: Wyvern Howl, often referred to as just  Focus Strike. This has three charges, displayed in the bottom right of the screen above the Ignition Gauge (see Figure 4A), which take approximately 35 seconds to recharge after firing.
+
+Can be useful for a quick topple from destroying wounds that can topple.
+
+#### 5.1.5 Guarding
+
+(image needed)
+
+Figure 5.1.5A, IM THE WALL
+
+Being able to guard has always been a thing with HBG so long as it has the shield mod in older games. In Wilds, however, the shield is now an innate part of the weapon. You can Auto guard if you just look/aim at the direction where the attack is coming from and do nothing, albeit with chip damage and minor knockback.<br /><br />        New to Wilds is the ability to manually guard by pressing <ControlDisplay action="heavy_bowgun_guard" />. When timed immediately before an attack, this will become a Perfect Guard. This massively lowers the chip damage, stamina use, and knockback when guarding. It also allows you to Hop, Fire, or Reload almost immediately. Hopping right after a Perfect Guard will greatly increase the distance traveled.
+
+## 6. Playstyles/Gameplay Loop
+
+<strong>Rewrite in progress.</strong>
+
+This section of the guide details the main playstyles of Heavy Bowgun, using Special Ammo, Elemental Ammo, or Spread.
+
+### 6.1 Wyvernblast
+
+Wyvernblast is HBG’s highest DPS ammo for most matchups, however it could be quite difficult to properly manage gauge and harder still to pilot against moving monsters, resulting in potentially dreadful downtime outside of highly skilled play. Proper gauge management is key to optimizing this playstyle’s strengths as once you’ve mastered both that and proper positioning, the raw damage output of Wyvernblast is enough to domino into repeated topples. <br /><br /> Additionally, combining Wyvernblast with Elemental ammo helps soften this downside by building around a decently powerful and self-sufficient secondary ammo to use when Ignition Gauge is depleted or when using Wyvernblast would be too dangerous.
+
+The gameplay loop when using Wyvernblast is as follows::<br />
+
+- Familiarize yourself with the proper distance a WyvernBlast Cluster must travel to split from 2 fragments  into 6 (roughly 8 meters). This can be manipulated by aiming slightly higher to shorten required distance if you are a tad close.
+
+- Familiarize yourself with the associated “Ignition cost” of both Wyvernblast and charged Focus strikes. They both consume 15% of your gauge.
+
+- At any point in a hunt when you see a wound, it is important to charge a focus strike to attempt to snipe the wound as a means of regenning the gauge. A charged focus strike regens 50% to 60% of your gauge (depending on charge level).
+
+- <strong>Note:</strong> Focus Strikes can only be charged while <strong>IN</strong> Ignition mode.
+
+- Utilizing both traps and flashes help provide openings to dump WyvernBlast.
+
+- Whenever possible, begin a hunt by unloading a full 6 rounds of Wyvernblast. This allows your gauge to start regenning while frontloading damage (usually enough to trigger a monster's engage roar + enrage roar).
+
+- Corrupted mantle should be used to immediately restore half of your gauge while also providing 1.5x gauge regen rate for 90 seconds.
+
+- If using Peak Performance, Recovery Ammo can be used to quickly offset the HP loss from Corrupted Mantle (once the drain is stopped by doing sufficient damage).
+
+- Paralysis ammo can be used to trigger an on-demand damage opening. Ideally the monster is paralyzed within the 5 shot clip of Paralysis level 2 ammo that comes on the recommended meta gun (though some monsters like Seregios take more). Be sure to have full or close to full gauge when going for the para to get the most out of the opening.
+
+- The rest of the hunt becomes freestyle in the sense that you are weaving in and out of attacks attempting to regen your gauge by shooting Spread ammo (when mid to close range) or Exhaust (when further out).
+
+- Additional means of regenning gauge are:
+
+- Power Clashing monsters (triggered by perfect guarding certain attacks on certain monsters); regens 50% gauge,
+
+- Sneak attacking monsters; regens 50% gauge,
+
+- or weapon swapping to another WyvernBlast HBG for access to a full secondary Ignition Gauge
+
+- Poison Ammo can also be used to regen gauge if you have swapped off the initial Paralysis gun.
+
+- You can both perfect guard and roll out of the WyvernBlast shooting animation
+
+- The overall flow of a hunt should be to use wyvernblast until you are able to chain charged focus strike on wounds for gauge upkeep.
+
+- <strong>Tip:</strong> Putting on your Ignition Gauge can be animation-blended during the HBG’s fat roll. Useful for positioning
+
+- <strong>Tip:</strong> Make your "Equipped Special Ammo” WyvernHeart. Not for actual use but more so because accidentally pressing <ControlDisplay action="heavy_bowgun_fire" /> doesn't trigger a shot as opposed to using WyvernPiercer which has a rather long shooting animation.
+
+<br />The gameplay loop for Elemental + WyvernBlast is as follows:<br />
+
+- Follow the recommended bullet points in the “Element” Section
+
+- The main difference from playing a purely WyvernBlast build or a purely Elemental build is that you are playing Element whilst keeping the core tenet of the Wyvernblast gameplay loop. Simplified, this is “Use Element until the monster is downed then swap to Wyvernblast to capitalize on the down”.
+
+- You can also start any Elemental WyvernBlast hunt in the same manner as a pure WyvernBlast build where you burn through your 6 rounds of WyvernBlast to immediately spend gauge, plus the damage should be enough to trigger a monsters engage roar + enrage roar
+
+- Corrupted mantle should be used to immediately restore half of your gauge while also providing 1.5x gauge regen rate for 90 seconds.
+
+- 4pc Gogmazios’s shield will protect Peak Performance, if active, from Corrupted Mantle’s HP drain. Thus, be sure to put on Corrupted Mantle when the shield is active. If chip damage is taken for whatever reason, Recovery Ammo can be used to quickly recover HP without needing to sheathe and heal.
+
+- Elemental WyvernBlast can regen its gauge with charged focus strikes, sneak attacks, power clashes. and Exhaust ammo .
+
+- <strong>Tip:</strong> Putting on your Ignition Gauge can be animation-blended during the HBG’s fat roll. Useful for positioning
+
+- <strong>Tip:</strong> Make your "Equipped Special Ammo” WyvernHeart. Not for actual use but more so because accidentally pressing <ControlDisplay action="heavy_bowgun_fire" /> doesn't trigger a shot as opposed to using WyvernPiercer which has a rather long shooting animation.<br />
+
+### 6.2 Element
+
+The authors mark the Element and Spread sections as unfinished. Section 6.4 on Wyvernheart and Wyvernpiercer is still in progress.
+
+Pure element involves simply shooting the monster with Elemental ammo, forgoing special ammos entirely. It is a relatively simple and brainless playstyle that is appropriate for incredibly element-weak matchups like Gravios or against monsters who are simply too small to reliably hit with all 6 Wyvernblast bombs, such as Chatacabra.
+
+The playstyle for Element + Wyvernblast is as follows:
+
+- Point and shoot at the optimal hitzone.
+
+- Unlike raw ammos, orange damage numbers do not necessarily equal higher damage; optimal raw hitzones often vary from elemental hitzones. See the matchup guide in Section 6 of Endgame Build for further information.
+
+- Being within Critical Distance (denoted by an inner orange circle appearing on your crosshair) is important for optimal damage. However, HBG’s relative lack of mobility makes this a constant battle to maintain. In general, being too close is better than being too far, as the damage falloff is significantly less in the former.
+
+- Perfect guard attacks to activate Offensive Guard. Sometimes rolling is better, however; this depends on the specific monster attack. Try to maximize Offensive Guard uptime while maintaining Critical Distance as best as possible.
+
+- Perfect guards can be immediately followed up with a hop, which covers significant distance.
+
+### 6.3 Spread
+
+- Bladescale Loading grants 3 free shots with 40% increased damage upon a successful dodge. Maximizing the number of activations of this skill over the course of a hunt is imperative for players who wish to maximize Spread’s potential. Greater emphasis should be placed on dodging through monster attacks and roars.
+
+- If using Evasion Mantle, equip at the beginning of the hunt in order to get the most out of it for the monster’s initial roars. It can also be saved for a difficult portion of a hunt if desired.
+
+## Earlier gameplay loops
+
+The authors mark the following raw and elemental loops as outdated pending revision.
+
+### 6.1 Raw
+
+#### 6.1.1 Wyvernheart
+
+Wyvernheart is the main option for Raw, as all other Special ammos either need specific situations to be better or have lower damage overall. Wyvernheart builds can be used against any monster but typically Elemental builds are preferred for all matchups besides Arkveld and Phase 1 Zoh Shia.
+
+The basic game plan for Wyvernheart is as follows:
+
+- While in Ignition Mode, hold <ControlDisplay action="heavy_bowgun_fire" /> and do not let go unless absolutely necessary.
+
+- When Ignition Mode falls off, use standard shots to recharge the gauge.
+
+- Use any type of crowd control available to keep the monster in place for uninterrupted shooting
+
+- Use Corrupted Mantle after or during the first Ignition Gauge to boost affinity, raw and gauge charge rate.
+
+- Flash pods are recommended to stun monsters before shooting for uninterrupted firing.
+
+#### 6.1.2 Wyvernpiercer
+
+Wyvernpiercer is a special ammo that has the potential to out-dps Wyvernheart IF the ticks stay inside the weak point of the monster or if the monster is large enough for the ammo to continuously tick to beat wyvernheart. Example of such a monster is Arkveld and his chains when he is downed.
+
+The basic game plan for Wyvernpiercer is:
+
+- Fire when safe as this ammo locks you in place momentarily for each shot
+
+- Find and fire at an angle for optimal pierce ticks
+
+- When Ignition Mode falls off, use standard shots to recharge the gauge.
+
+- Use Corrupted Mantle after or during the first Ignition Gauge to boost affinity, raw and gauge charge rate.
+
+- Flash pods are recommended before shooting for uninterrupted firing.
+
+#### 6.1.3 Wyvernblast
+
+Wyvernblast is a niche special ammo that cannot out-dps either of the primary special ammo. Even Wyvernpiercer with bad ticks can out-dps it. However it makes its place in the use case where you cannot aim at the right body part of the monster,  if the monster does not have any good hitzone to use, or if there isn't a good angle to shoot from. It is also used if you do not wish to aim at all as the ammo is hitzone independent. <br /><br />The basic game plan for Wyvernpiercer is:
+
+- Fire when safe as this ammo locks you in place for each shot
+
+- Make sure to fire at a distance to give the projectiles a chance to split before landing on the monster
+
+- When Ignition Mode falls off, use standard shots to recharge the gauge.
+
+- Flash pods are recommended before shooting for uninterrupted firing.
+
+#### 6.1.4 Pierce
+
+When not in Ignition mode, Pierce is our preferred Standard ammo to fire. It has the highest recovery gauge modifier and deals marginally better damage than Normal ammo.
+
+The basic game plan for Pierce is:
+
+- Shoot at an angle to apply as much of the damage ticks on the monster’s weak point/s
+
+- Continuously move away from the monster as it moves to you to maintain critical distance as it has the longest minimum critical distance out of all the ammos.
+
+- When ignition gauge is full, switch to ignition mode and fire your special ammos.
+
+#### 6.1.5 Normal:
+
+When not in Ignition mode, Normal is our second preferred Standard ammo to fire. It deals marginally less damage than pierce but it has a much more lenient critical distance and is a lot comfier due its faster reload. It also charges the ignition gauge slower than pierce, only by a few seconds.
+
+The basic game plan for Normal is:
+
+- Constantly shoot at the optimal weak point for massive damage.
+
+- Continuously move away from the monster as it moves to you to maintain critical distance, keeping only a 1 roll distance.
+
+- When Ignition gauge is full, switch to ignition mode and fire your special ammos.
+
+### 6.2 Elemental
+
+Heavy Bowgun has extremely high elemental values, which makes it one of the perfect weapons to take advantage of elemental weaknesses. This playstyle is capable of delivering some of the highest damage-per-second possible in Wilds.
+
+The basic game plan for Elemental is as follows:
+
+- Shoot normally at its elemental weak point for massive damage (this MAY be different from its regular weak point)
+
+- You can use Ignition mode sometimes with elemental if the most accessible elemental weak point is
+
+&lt;= 15 elem hitzone value. Otherwise just keep spamming elemental ammo
+
+## 7. Hunting Preparation
+
+Bowguns are focused more on preparation before hunts than other weapons, and taking the time to optimize your item loadout, ammo pouch and radial menus can save a lot of time in your hunts. This section of the guide will give details and examples on how to make the most of these systems.
+
+<strong>Remember to restock your items and ammo between hunts!</strong>
+
+### 7.1 Item Pouch
+
+![7.1 Item Pouch](/wilds/heavy_bowgun/images/hbg-de4c466c552c.png)
+
+Figure 7.1A, recommended endgame Item Pouch loadout
+
+The Item Pouch holds the items you carry with you on hunts. As mentioned in Section 4.2, most Bowgun ammo must be crafted, and it is recommended to carry materials with you to do so, as this allows for a higher effective ammo capacity.
+
+By pressing <ControlDisplay action="item_loadouts" /> in the Item Pouch menu, you can access the Item Loadouts menu where you can save and restore your item pouch loadout. It is highly recommended to make at least one general use item loadout to help with quickly restocking.
+
+Use of pods, particularly flash pods, is highly recommended as they can be used while your weapon is drawn in Wilds. Craft more pods when you have 1 left, otherwise you’ll have to re-equip them which requires sheathing. When using Elemental or Status ammo, it is very important that you clear dragonblight immediately by using a Nulberry.
+
+<table>
+<tr><th>Item</th><th>Description</th></tr>
+<tr><td>Max Potion</td><td>Used for healing</td></tr>
+<tr><td>Ancient Potion</td><td>Used for healing</td></tr>
+<tr><td>Herbal Medicine/Antidote (Optional)</td><td>Used to cure poison</td></tr>
+<tr><td>Nulberry</td><td>Used to cure blights</td></tr>
+<tr><td>Mega Demondrug</td><td>Attack buff</td></tr>
+<tr><td>Might Seed (Optional)</td><td>Attack buff</td></tr>
+<tr><td>Demon Powder (Optional)</td><td>Attack buff</td></tr>
+<tr><td>Shock Trap</td><td>Used for capturing or damage windows in multiplayer</td></tr>
+<tr><td>Pitfall Trap (Optional)</td><td>Used as a backup  when Shock Trap is ineffective</td></tr>
+<tr><td>Dung Pod (Optional)</td><td>Used to scare off a monster</td></tr>
+<tr><td>Flash Pod</td><td>Used to stun monsters and stop them from leaving</td></tr>
+<tr><td>Luring Pod</td><td>Used as a backup when Flash Pod is ineffective</td></tr>
+<tr><td>Flashbug Phosphor</td><td>Crafting material for Flash Pods</td></tr>
+<tr><td>Snow Herb</td><td>Crafting material for Freeze Ammo</td></tr>
+<tr><td>Flowfern</td><td>Crafting material for Water Ammo</td></tr>
+<tr><td>Fire Herb</td><td>Crafting material for Fire Ammo</td></tr>
+<tr><td>Thunderbug Capacitor</td><td>Crafting material for Thunder Ammo/Shock Trap</td></tr>
+<tr><td>Trap Tool (Optional)</td><td>Crafting material for Shock Trap/Pitfall Trap</td></tr>
+<tr><td>Catalyst (Optional)</td><td>Crafting material for Max Potion</td></tr>
+<tr><td>Mandragora (Optional)</td><td>Crafting material for Max Potion</td></tr>
+<tr><td>Immunizer (Optional)</td><td>Crafting material for Ancient Potion</td></tr>
+<tr><td>Nourishing Extract (Optional)</td><td>Crafting material for Ancient Potion</td></tr>
+<tr><td>Net (Optional)</td><td>Crafting material for Pitfall Trap</td></tr>
+<tr><td>Hot/Cold Drink (Optional)</td><td>Immunity to environmental effects</td></tr>
+<tr><td>Armorcharm</td><td>Passive defense boost</td></tr>
+<tr><td>Powercharm</td><td>Passive attack boost</td></tr>
+</table>
+
+Figure 7.2B, Recommended Item List
+
+### 7.2 Ammo Pouch
+
+![7.2 Ammo Pouch](/wilds/heavy_bowgun/images/hbg-e9793f101560.png)
+
+Figure 7.2A, recommended Ammo Pouch setup
+
+The Ammo Pouch holds the ammo carried with you on hunts, as mentioned in Section 4.2. It also determines the order of ammo while cycling through it in hunts. It is recommended to set up your pouch according to personal preference. An example ammo pouch setup is shown in Figure 7.2A above which ensures quick access to Tranq and Paralysis ammo. If you’re often running a Raw build, you may find it beneficial to move Tranq Ammo above Normal or Paralysis Ammo instead.
+
+### 7.3 Radials and Shortcuts
+
+![7.3 Radials and Shortcuts](/wilds/heavy_bowgun/images/hbg-bff190b6b781.png)
+
+Figure 7.3A, recommended Radial menus
+
+Radial Menus (or shortcuts for KB+M players) allow for quick access to anything you may need to use during a hunt without having to spend time scrolling through the item pouch. Figure 7.3A above provides a simple example Radial setup for general use which can be tweaked to your personal preference.
+
+<table>
+<tr><th>Item Name</th><th>Slot (Clockwise)</th></tr>
+<tr><td>Max Potion</td><td>1</td></tr>
+<tr><td>Flash Pod</td><td>2</td></tr>
+<tr><td>Pitfall Trap</td><td>3</td></tr>
+<tr><td>Luring Pod</td><td>4</td></tr>
+<tr><td>Corrupted Mantle</td><td>5</td></tr>
+<tr><td>Craft Flash Pod</td><td>6</td></tr>
+<tr><td>Craft Elemental Ammo</td><td>7</td></tr>
+<tr><td>Shock Trap</td><td>8</td></tr>
+<tr><td>Optimal Status Recovery</td><td>9</td></tr>
+</table>
+
+Figure 7.3B, Elemental Radial Item List
+
+<table>
+<tr><th>Item Name</th><th>Slot (Clockwise)</th></tr>
+<tr><td>Might Seed</td><td>1</td></tr>
+<tr><td>Mega Demondrug</td><td>2</td></tr>
+<tr><td>Demon Powder</td><td>3</td></tr>
+<tr><td>Hot Drink</td><td>4</td></tr>
+<tr><td>Cold Drink</td><td>5</td></tr>
+</table>
+
+Figure 7.4C, Buff Radial Item List
+
+## 8. Advanced Player Tips
+
+This section of the guide will cover a few tips and tricks for more advanced to expert level players.
+
+- When carrying two Bowguns with you into a hunt, both start with a full Ignition gauge. This means you can bring two of the same gun and swap between them for a free Ignition gauge. Your secondary gun’s Ignition gauge will also continue to slowly recharge while stowed. This requires having duplicates of potentially hard to find decos, and for endgame setups requires crafting duplicate Gogma Artian weapons.
+
+- You can fire a Flash Pod at your feet to immediately detonate the flash on the ground, allowing you to almost instantly dunk a monster out of the air or interrupt a threatening attack. The Blindslider skill makes this reliable even when the monster is not facing you.
+
+- Craft ammo during Reloads to minimize downtime. This is only necessary for Controller players, as KBM players can craft at any time.
+
+- Ignition Mode can be quickly engaged from almost all evasive actions.
+
+- Focus Strike can cause a unique topple when targeting specific monsters during specific attacks (typically available if a monster part glows red after it performs a big attack, e.g. Rey Dau’s face after firing its giant lightning blast).
+
+- Piercing ammos can pass through monsters if the shot does not hit every tick. This can be useful to trigger environmental hazards without worrying about the monster blocking your shot, but can also result in a rock being dropped at the wrong time. Be mindful.
+
+- Buffs from consumables do not tick down when in a Village or Hub. As such, a pre-buffing set with Item Prolonger and Free Meal is useful to extend Mega Demondrug duration to 45 minutes and Might Seed + Demon Powder to 4m30s. Simply switch to this set, use your consumables, then switch back to your regular hunting set (don’t forget!) before departing on a quest.
+
+- Sneak attacks regenerate 30% of the Ignition gauge and have a 5-minute cooldown per monster. Useful in multi-monster hunts or after an area transition (may require Ghillie Mantle).
+
+- As of TU4, the gauge regen from charged focus strikes in Ignition Mode, combined with weapon switching as needed, can allow for near-permanent Ignition Mode uptime.
+
+- Focus Strikes become a genuine DPS increase, even irrespective of their gauge regen, if they ricochet favorably.
+
+## 9. Closing Thoughts
+
+Heavy Bowgun is in a solid place in Wilds, with lots of new moves and a completely distinct Ignition Mode playstyle, although some playstyles like Pure Element simply ignore it entirely.
