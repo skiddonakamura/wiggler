@@ -8,26 +8,26 @@ publication:
 ---
 import ControlSchemeSwitcher from '@components/ControlSchemeSwitcher.astro';
 import ControlDisplay from '@components/ControlDisplay.astro';
-
-<ControlSchemeSwitcher />
+import ControlCombo from '@components/ControlCombo.astro';
 
 ![Monster Hunter Wilds Greatsword guide header](/wilds/greatsword/images/header.webp)
 > Version 1.4.2. Migrated from [A Comprehensive Guide to Wilds Greatsword](https://docs.google.com/document/d/1wQjsfk208s7LoyMYDBHZ2gs0JFQPLXw5-qAAyd91pyE/edit?tab=t.uxzdikkgwy7v).
-## Gameplay Guide
+
+> Jackscin and OPGZ2 mark the gameplay tab as a work in progress. Header by T3h Phish.
+
 ## 1. About the Author
 Jackscin. He plays Greatsword with a sense of whimsy and wonder.
-## 2. Introduction to the Weapon
 ## 3. Inputs and Basics
 
-The following is a list of the used moves:<br />
-Terms:<br />
-CS = Overhead Slash<br />
+<ControlSchemeSwitcher />
+
+CS = Overhead Slash (<ControlDisplay action="attack_primary" />)<br />
 SCS = Strong Charge Slash<br />
 TCS = True Charge Slash<br />
-ORS = Offset Rising Slash<br />
+ORS = Offset Rising Slash (hold <ControlCombo name="both" />, then release)<br />
 FCS = Follow-Up Cross Slash<br />
-PG = Perfect Guard<br />
-Perforate = Focus Strike<br />
+PG = Perfect Guard (time <ControlDisplay action="special_attack" /> just before impact)<br />
+Perforate = Focus Strike (<ControlCombo name="focusStrike" />)<br />
 SWS = Strong Wide Slash<br />
 LWS = Leaping Wide Slash
 ## 4. Mechanics
@@ -50,15 +50,15 @@ Level 3 = 200
 Overcharged is the same as level 3.
 ### 4.2 Focus Mode/Slash
 Focus Mode is Wild’s most standout feature that allows you to fully turn, spin, 360 attacks in the middle of its animation; not only that, when being Focus Mode will significantly move you forward towards the monster.<br />
-If you press <ControlDisplay game="wilds" action="focus_mode" /> + <ControlDisplay game="wilds" action="attack_primary" />, you will perform Focus Slash. It has two variations: pressing forward performs the overhead version, while pressing left or right performs a sideways version. For the overhead version, you can control which direction your hunter is perforating in after connecting by using a directional input. You can then perform either a Leaping Wide Slash, Strong Charge Slash, or go into Offset Rising Slash. You can also perform this motion after almost any other attack, and it carries over charge.
+If you press <ControlCombo name="focusStrike" />, you will perform Focus Slash. It has two variations: pressing forward performs the overhead version, while pressing left or right performs a sideways version. For the overhead version, you can control which direction your hunter is perforating in after connecting by using a directional input. You can then perform either a Leaping Wide Slash, Strong Charge Slash, or go into Offset Rising Slash. You can also perform this motion after almost any other attack, and it carries over charge.
 So if you did a level 3 Strong Charge Slash, the Focus Slash will also be level 3; and if you choose to follow up with Leaping Wide Slash, that will also retain its level. When performing Focus Slash on a wound, you will do an extended version of this with many more strikes involved and will allow you to go into TCS. (TCS does not retain a level, it will start at level 1).
 ### 4.3 Perfect Tackle
-Tackle is multi-faceted motion. It deals KO damage, negates oncoming damage by 90% and allows you to<br />
+Press <ControlDisplay action="attack_secondary" /> while charging with <ControlDisplay action="attack_primary" /> to tackle. It deals KO damage, negates oncoming damage by 90% and allows you to<br />
 shortcut into the next charge. In Wilds, Tackle was given a buff in “Perfect Tackle”. Normal tackle does skip into the next charge, however, outside of Leaping Wide Slash, tackle does not hold the previous charge; but,<br />
  Perfect Tackle does. So say, you were holding a Strong Charge Slash 3, and you Perfect Tackle a monster’s attack, your next motion, True Charge Slash, will immediately be level 3. To perform a perfect tackle, you react with a tackle right before the monster’s attack touches you.
 ### 4.4 Perfect Guards
 Guarding has always been a no-no with Greatsword. A last resort if you had literally no other option to deal with a monster’s oncoming attack; until now. Unlike normal guarding, which is slow and clunky, consumes sharpness and un-offensively non-beneficial, Perfect Guard is the opposite of all that. If you press the guard button at the right time upon reacting to a monster’s motion, you will hear a very distinct guard sfx along with a different guarding animation.
-As stated before, Perfect Guarding doesn’t consume any sharpness and is significantly faster than a standard guard. This speed allows you to respond rapidly with a motion coming out of your guard. You can perform either Overhead, Focus Strike and even Offset Rising Slash significantly after Perfect Guarding compared to standard guard. This is something you definitely want to master. The biggest advice for activating Perfect Guards is to press forward + <ControlDisplay game="wilds" action="special_attack" /> at the same time after ending any of your motions. This allows guarding to come out much faster than just holding the guard button.
+As stated before, Perfect Guarding doesn’t consume any sharpness and is significantly faster than a standard guard. This speed allows you to respond rapidly with a motion coming out of your guard. You can perform either Overhead, Focus Strike and even Offset Rising Slash significantly after Perfect Guarding compared to standard guard. This is something you definitely want to master. The biggest advice for activating Perfect Guards is to press forward + <ControlDisplay action="special_attack" /> at the same time after ending any of your motions. This allows guarding to come out much faster than just holding the guard button.
 ## 5. Playstyles, Assumed Movesets, and Utility Moves
 Greatsword has 2 playstyles. The standard one where you utilize the whole kit, and the other one being<br />
 Critical Draw. The former resolves maximizing Charge Slash, Strong Charge Clash, Jumping Wide Slash, True Charge Slash and Offset Rising Slashes to combat the monster. This is the strongest playstyle. The latter revolves around returning to the traditional Greatsword playstyle of hit -> sheathe -> run -> repeat. It is significantly weaker than the playing normally, but it is the strongest it has ever been for a modern MH.
@@ -99,7 +99,7 @@ As mentioned prior, holding forward + Guard button will allow for faster PG afte
 PG animation which can be deadly for yourself. Fighting Sir Regios for example where it jumps in the air and does the double kick. If you were to PG whilst holding a movement, you would block the first kick, but then get hit by the second one because of the recovery animation your hunter is doing. To deal with attacks like this, just press your PG button without inputting a movement motion. This will keep your hunter in blocking stance longer allowing you to PG multiple times after another. Sensational defensive option for dealing with consecutive attacks.<br />
 **Perforate from sheathed**<br />
 Greatsword can use a focus strike from a sheathed state. This is a godsend to perform when you want to pop<br />
-a wound that may be located in a different spot from where you are currently positioned. To perform this, press <ControlDisplay game="wilds" action="focus_mode" /> + <ControlDisplay game="wilds" action="focus_strike" /> + <ControlDisplay game="wilds" action="attack_primary" />.
+a wound that may be located in a different spot from where you are currently positioned. To perform this, press <ControlCombo name="focusFinisher" />.
 ## 8. Player Skill Benchmarks
 - **Inexperienced** - Players who constantly get hit. Miss their timings.
 - **Intermediate** - Players who have an understanding of the weapons moveset, can hit about half of their counters, and can clear quests reliably within 7-14 minutes.

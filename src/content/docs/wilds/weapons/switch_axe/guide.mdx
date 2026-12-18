@@ -1,30 +1,32 @@
 ---
-title: "How to: Switch Axe - Wilds Edition" 
+title: "How to: Switch Axe - Wilds Edition"
 description: "Switch Axe weapon guide for Monster Hunter Wilds"
 publication:
   status: available
+  sourceUrl: "https://wiggler.pet/wilds/guide/switch_axe"
 ---
 import ControlSchemeSwitcher from '@components/ControlSchemeSwitcher.astro';
 import ControlDisplay from '@components/ControlDisplay.astro';
+import ControlCombo from '@components/ControlCombo.astro';
 import { YouTube } from 'astro-embed';
 import StarlightPage from '@astrojs/starlight/components/StarlightPage.astro';
 import { Badge } from '@astrojs/starlight/components';
 
-<ControlSchemeSwitcher />
+> [Original written guide](https://wiggler.pet/wilds/guide/switch_axe) · The Gathering Hall pin flags the earlier gameplay video as outdated. Full Release Slash no longer ranks first. See [the AT Arkveld builds](/wilds/weapons/switch_axe/endgame/).
 
 ## A Word from the Author
 
-This guide was written by [Sasch](https://www.youtube.com/@iamsasch),  
-Feedback is very welcome either via DMs or in the Monster Hunter Gathering Hub’s Switch Axe Channel.  
-Remember to take your time. Don’t compare yourself to others, don’t let anyone tell you how you can and can’t enjoy the game you paid for.  
+This guide was written by [Sasch](https://www.youtube.com/@iamsasch),
+Feedback is very welcome either via DMs or in the Monster Hunter Gathering Hub’s Switch Axe Channel.
+Remember to take your time. Don’t compare yourself to others, don’t let anyone tell you how you can and can’t enjoy the game you paid for.
 This guide does not exist to push a meta onto you, merely to guide those who are a little lost on their way to achieve measurable greatness.
 
 ## Introduction to the Weapon
 
-Despite being a ginormous Weapon, the Switch Axe has a rather short reach, with relatively low mobility for chasing or dodging monsters.  
+Despite being a ginormous Weapon, the Switch Axe has a rather short reach, with relatively low mobility for chasing or dodging monsters.
 Despite this rather heavy nerf compared to previous iterations of the weapon, it can more than make up for it with the new changes and additions to the moveset:
-a frame 1 counter, several hyper armor moves, and a strong sword combo that allows for mid-combo repositioning.  
-Switch Axe as a weapon relies on tight positioning to perform at its best, and iframe hops and rolls in a pinch.  
+a frame 1 counter, several hyper armor moves, and a strong sword combo that allows for mid-combo repositioning.
+Switch Axe as a weapon relies on tight positioning to perform at its best, and iframe hops and rolls in a pinch.
 This Weapon is for you if you:
 
 - Have the patience to learn from mistakes,
@@ -35,38 +37,40 @@ This Weapon is for you if you:
 
 ## Inputs and Basics
 
+<ControlSchemeSwitcher />
+
 The following is a list of the most commonly used moves:
 
 ### Basic Moves
 
-- **Axe - Fade Slash:** Backwards + <ControlDisplay control="A" /> after any move that ends in axe
-- **Axe - Forward Overhead Slash/Axe:** Forward Slash: Forward + <ControlDisplay control="X" />
-- **Axe - Overhead Slash:** <ControlDisplay control="X" />
-- **Axe - Wild Swing:** <ControlDisplay control="A" />
-- **Axe - Offset Rising Slash:** <ControlDisplay control="X" /> + <ControlDisplay control="A" />
-- **Morph:** <ControlDisplay control="ZR" /> after any attack, sword→axe, axe→sword only if you have gauge
-- **Dodgemorph:** <ControlDisplay control="ZR" /> after any dodge
-- **Sword - Double Slash:** <ControlDisplay control="A" />
-- **Sword - Overhead Slash:** <ControlDisplay control="X" />
-- **Sword - Counter:** <ControlDisplay control="ZR" /> + <ControlDisplay control="X" />
-- **Sword - Overhead Forward Morph:** Forward + <ControlDisplay control="ZR" /> + <ControlDisplay control="A" />
-- **Drawmorph:** <ControlDisplay control="ZR" /> while sheathed
-- **Finishing/Zero Sum Discharge:** <ControlDisplay control="X" /> + <ControlDisplay control="A" />, then <ControlDisplay control="X" /> repeatedly
-- **Sheathe:** <ControlDisplay control="Y" />
-- **Dodge:** <ControlDisplay control="B" />
-- **Focus Mode:** <ControlDisplay control="ZL" />
-- **Focus Strike (either mode):** <ControlDisplay control="ZL" /> + <ControlDisplay control="R" /> on wound
-- **Slinger:** <ControlDisplay control="ZL" /> (hold/toggle) + <ControlDisplay control="ZR" /> (sheathed); Focus mode (<ControlDisplay control="ZL" />) + <ControlDisplay control="Left Stick Press" /> (Weapon Drawn)
+- **Axe - Fade Slash:** Backwards + <ControlDisplay action="attack_secondary" /> after any move that ends in axe
+- **Axe - Forward Overhead Slash/Axe:** Forward Slash: Forward + <ControlDisplay action="attack_primary" />
+- **Axe - Overhead Slash:** <ControlDisplay action="attack_primary" />
+- **Axe - Wild Swing:** <ControlDisplay action="attack_secondary" />
+- **Axe - Offset Rising Slash:** <ControlCombo name="both" />
+- **Morph:** <ControlDisplay action="special_attack" /> after any attack, sword→axe, axe→sword only if you have gauge
+- **Dodgemorph:** <ControlDisplay action="special_attack" /> after any dodge
+- **Sword - Double Slash:** <ControlDisplay action="attack_secondary" />
+- **Sword - Overhead Slash:** <ControlDisplay action="attack_primary" />
+- **Sword - Counter:** <ControlCombo name="specialPrimary" />
+- **Sword - Overhead Forward Morph:** Forward + <ControlCombo name="specialSecondary" />
+- **Drawmorph:** <ControlDisplay action="special_attack" /> while sheathed
+- **Finishing/Zero Sum Discharge:** <ControlCombo name="both" />, then <ControlDisplay action="attack_primary" /> repeatedly
+- **Sheathe:** <ControlDisplay action="sheathe" />
+- **Dodge:** <ControlDisplay action="evade" />
+- **Focus Mode:** <ControlDisplay action="focus_mode" />
+- **Focus Strike (either mode):** <ControlCombo name="focusStrike" /> on wound
+- **Slinger:** <ControlCombo name="sheathedSlinger" /> (sheathed); Focus mode <ControlCombo name="drawnSlinger" /> (Weapon Drawn)
 
 ### Important Combos
 
-- **Amp Combo (sword):** Double Slash → Heavenward <ControlDisplay control="A" /> → <ControlDisplay control="A" />
-- **Full Release Loop (sword):** Full Release Slash → Spiral Burst Slash → Rising Double Slash <ControlDisplay control="ZR" /> + <ControlDisplay control="A" /> + <ControlDisplay control="X" /> → <ControlDisplay control="X" /> → <ControlDisplay control="ZR" />
-- **Triple Slash Loop (sword):** Overhead Slash → Rising Slash → Rising Slash → Triple Slash <ControlDisplay control="X" /> → <ControlDisplay control="X" /> → <ControlDisplay control="X" /> → <ControlDisplay control="A" />
-- **Rising Slash Combo (sword):** Overhead Slash → Rising Slash → Rising Slash <ControlDisplay control="X" /> → <ControlDisplay control="X" /> → <ControlDisplay control="X" />
-- **ZSD (sword):** While amped: Hold <ControlDisplay control="X" /> + <ControlDisplay control="A" />, then mash <ControlDisplay control="X" /> while attached
-- **Sword Gauge Combo (Axe):** Overhead Slash (axe) → Side Slash → Spiral Burst Slash <ControlDisplay control="X" /> → <ControlDisplay control="X" /> → <ControlDisplay control="X" />
-- **Wild Morph:** Wild Swing → Morph <ControlDisplay control="A" /> → <ControlDisplay control="A" /> → <ControlDisplay control="ZR" />
+- **Amp Combo (sword):** Double Slash → Heavenward <ControlCombo name="doubleSecondary" />
+- **Full Release Loop (sword):** Full Release Slash → Spiral Burst Slash → Rising Double Slash <ControlCombo name="fullRelease" />
+- **Triple Slash Loop (sword):** Overhead Slash → Rising Slash → Rising Slash → Triple Slash <ControlCombo name="tripleSlash" />
+- **Rising Slash Combo (sword):** Overhead Slash → Rising Slash → Rising Slash <ControlCombo name="triplePrimary" />
+- **ZSD (sword):** While amped: <ControlCombo name="discharge" />, then mash <ControlDisplay action="attack_primary" /> while attached
+- **Sword Gauge Combo (Axe):** Overhead Slash (axe) → Side Slash → Spiral Burst Slash <ControlCombo name="triplePrimary" />
+- **Wild Morph:** Wild Swing → Morph <ControlCombo name="wildMorph" />
 
 You will learn more about the combos in [Section 5](#playstyles-moveset-and-utility). These are the Stats Switch Axe users should care about:
 
@@ -121,7 +125,7 @@ Power Axe boosts your raw for Axe Attacks only, by 10 flat. Power Axe is activat
 
 ### Focus Mode/Strike
 
-Like all other weapons, we can enter Focus Mode with <ControlDisplay control="ZL" />, and press <ControlDisplay control="R" /> for a small hit. If it hits a wound as shown on the left, it unleashes a strong multi-hit attack. You can morph up to twice during this onslaught. If you end in Axe Mode, it finishes with a weaker Heavy Slam, which still grants Power Axe buff. Sword on the other hand ignores your gauge and forces you into sword, gives a reasonable amount of amp, deals about 50% more damage than axe, and ends on a discharge, which itself can be followed up by Full Release Slash.
+Like all other weapons, we can enter Focus Mode with <ControlDisplay action="focus_mode" />, and press <ControlDisplay action="focus_strike" /> for a small hit. If it hits a wound as shown on the left, it unleashes a strong multi-hit attack. You can morph up to twice during this onslaught. If you end in Axe Mode, it finishes with a weaker Heavy Slam, which still grants Power Axe buff. Sword on the other hand ignores your gauge and forces you into sword, gives a reasonable amount of amp, deals about 50% more damage than axe, and ends on a discharge, which itself can be followed up by Full Release Slash.
 
 ![](/wilds/switch_axe/images/guide-switch_axe4.webp)
 *Fig. 4.0C - Focus Strike Comparison*
@@ -170,7 +174,7 @@ This can be used for simple repositioning, but also aggressively to sneak in a f
 
 ### Axemode: Fade Slash
 
-Holding Backwards and pressing <ControlDisplay control="A" /> is the input for the Fade Slash. It can be chained to any move that ends in axe mode, including (but not limited to):
+Holding Backwards and pressing <ControlDisplay action="attack_secondary" /> is the input for the Fade Slash. It can be chained to any move that ends in axe mode, including (but not limited to):
 
 - Heavy Slam
 - All Sword → Axe morphs
@@ -206,7 +210,7 @@ Spiral Burst Slash is the third hit of the “light” axe mode combo, aswell as
 Rising Slash is the strongest loop for raw oriented Sets, and can reach absurd output if used in conjunction with Frenzy Mantle.
 
 In Sword: Overhead Slash → Rising Slash → Rising Slash
-<ControlDisplay control="X" /> → <ControlDisplay control="X" /> → <ControlDisplay control="X" />
+<ControlCombo name="triplePrimary" />
 
 It's simple, fast and can slightly reposition with every move of its combo, even without focus mode. Standing at ~~159~~ 196 MV while amped (~~~44.8~~ ~60MV/s), it is our strongest non-full-release combo.
 
@@ -215,7 +219,7 @@ It's simple, fast and can slightly reposition with every move of its combo, even
 The singular strongest raw-oriented combo in Swaxe's kit. Pretty much at will, while in sword mode:
 
 Full Release Slash → Spiral Burst Slash → Axe: Morph Rising Double Slash → Repeat
-<ControlDisplay control="ZR" /> + <ControlDisplay control="X" /> + <ControlDisplay control="A" />, hold <ControlDisplay control="ZR" /> → <ControlDisplay control="X" /> → <ControlDisplay control="ZR" />, repeat
+<ControlCombo name="triple" />, hold <ControlCombo name="morphLoop" />, repeat
 
 The total loop stands at ~~506~~ 526 MV and 9.5 elemod total (~55 MV and 0.99 Elemod per second, respectively). It requires being in Sword Mode and Amped, and has a pretty long start-up, but from Frame 2 of the actual attack, you gain hyper armor. Almost every other move used to be fluff and window dressing for Raw Sets focused on Full Release, but Rising Slash was buffed into dominance in TU4.
 
@@ -226,14 +230,14 @@ Note that it aims significantly farther to the right than the focus mode rectang
 Similar to the Rising Slash Loop, but it adds the triple slash at the end of it. This combo stands at ~~47.6 MV and 1.49 elemod~~ 56.27 MV and 2.21 elemod per second (for Ele Phials), making it the go-to choice for heavily elementally invested sets.
 
 In Sword: Overhead Slash → Rising Slash → Rising Slash → Triple Slash → Repeat
-<ControlDisplay control="X" /> → <ControlDisplay control="X" /> → <ControlDisplay control="X" /> → <ControlDisplay control="A" />
+<ControlCombo name="tripleSlash" />
 
 ### New Morph Loop
 
 Wilds changed where the Double Axe Morph Swing is, from Double Slash to after any of the Rising Slashes. Unfortunately, in the absolute best case scenario, it'll barely beat out Rising Slash and Triple Slash.
 
 From Axe: Morph → Rising Slash → Morph → Repeat
-<ControlDisplay control="ZR" /> → <ControlDisplay control="X" /> → <ControlDisplay control="ZR" />
+<ControlCombo name="morphLoop" />
 
 This combo can be extended by a second Rising Slash in Sword Mode, which makes it significantly stronger, but in its current iteration, it achieves Meme status at best, at least in terms of efficient playstyles. Hard requires Rapid Morph 3 to be worthwhile, despite its nerf from Risebreak.
 

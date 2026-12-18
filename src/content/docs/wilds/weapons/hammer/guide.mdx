@@ -3,15 +3,15 @@ title: "How to: Hammer - Wilds Edition"
 description: "Hammer weapon guide for Monster Hunter Wilds"
 publication:
   status: available
+  sourceUrl: "https://wiggler.pet/wilds/guide/hammer"
 ---
 import ControlSchemeSwitcher from '@components/ControlSchemeSwitcher.astro';
 import ControlDisplay from '@components/ControlDisplay.astro';
-
-<ControlSchemeSwitcher />
+import ControlCombo from '@components/ControlCombo.astro';
 
 ## A Word from the Author
 
-This guide was written by Kat. Feedback is very welcome either via DMs or in the Monster Hunter Gathering Hub's Hammer channel.
+Kat wrote [this guide](https://wiggler.pet/wilds/guide/hammer). Feedback is very welcome either via DMs or in the Monster Hunter Gathering Hub's Hammer channel.
 
 Remember to take your time. Don't compare yourself to others, and don't let anyone tell you how you can and can't enjoy the game you paid for. This guide does not exist to push a meta onto you; it is here to guide players who feel a little lost on their way to measurable greatness.
 
@@ -30,23 +30,25 @@ Hammer may be for you if you:
 
 ## Inputs and Basics
 
+<ControlSchemeSwitcher />
+
 ### Basic Moves
 
-- **Side Smash:** Forward + <ControlDisplay control="X" /> while walking with the weapon drawn
-- **Overhead Smash 1:** <ControlDisplay control="X" /> from neutral or after certain combos
-- **Overhead Smash 2:** <ControlDisplay control="X" /> after Overhead Smash 1; many moves can chain into it, and it chains into Upswing
-- **Upswing (Golf Swing):** <ControlDisplay control="X" /> after Overhead Smash 2; can offset
-- **Spinning Bludgeon:** <ControlDisplay control="X" /> + <ControlDisplay control="A" /> after any move; best suited to elemental play
-- **Charge:** Hold <ControlDisplay control="ZR" />
-- **Charged Side Blow (Charge 1):** Tap and release <ControlDisplay control="ZR" />
-- **Charged Follow-up:** <ControlDisplay control="X" /> after Charge 1 or Charge 2
-- **Charged Upswing (Charge 2):** Release <ControlDisplay control="ZR" /> at charge level 2; a fast distance closer that can offset
-- **Charged Big Bang (Charge 3):** Release <ControlDisplay control="ZR" /> at charge level 3; a fast, high-damage attack with useful reach
-- **Mighty Charge:** At the end of Upswing, an unreleased Charge 3, Spinning Bludgeon Upswing, or Big Bang 4, press <ControlDisplay control="X" /> + <ControlDisplay control="A" /> to begin Mighty Charge
+- **Side Smash:** Forward + <ControlDisplay action="attack_primary" /> while walking with the weapon drawn
+- **Overhead Smash 1:** <ControlDisplay action="attack_primary" /> from neutral or after certain combos
+- **Overhead Smash 2:** <ControlDisplay action="attack_primary" /> after Overhead Smash 1; many moves can chain into it, and it chains into Upswing
+- **Upswing (Golf Swing):** <ControlDisplay action="attack_primary" /> after Overhead Smash 2; can offset
+- **Spinning Bludgeon:** <ControlCombo name="both" /> after any move; best suited to elemental play
+- **Charge:** <ControlCombo name="holdSpecial" />
+- **Charged Side Blow (Charge 1):** Tap and release <ControlDisplay action="special_attack" />
+- **Charged Follow-up:** <ControlDisplay action="attack_primary" /> after Charge 1 or Charge 2
+- **Charged Upswing (Charge 2):** Release <ControlDisplay action="special_attack" /> at charge level 2; a fast distance closer that can offset
+- **Charged Big Bang (Charge 3):** Release <ControlDisplay action="special_attack" /> at charge level 3; a fast, high-damage attack with useful reach
+- **Mighty Charge:** At the end of Upswing, an unreleased Charge 3, Spinning Bludgeon Upswing, or Big Bang 4, press <ControlCombo name="both" /> to begin Mighty Charge
 - **Mighty Charge Upswing (MCU):** Available immediately after beginning Mighty Charge; quick and able to offset
 - **Mighty Charge Slam (MCS):** The second-strongest move in Hammer's kit and a common combo finisher
-- **Big Bang 1–4:** Press <ControlDisplay control="A" /> repeatedly to advance the combo
-- **Big Bang Finisher:** Press <ControlDisplay control="A" /> after Big Bang 4; lower damage than MCS, but faster
+- **Big Bang 1–4:** Press <ControlDisplay action="attack_secondary" /> repeatedly to advance the combo
+- **Big Bang Finisher:** Press <ControlDisplay action="attack_secondary" /> after Big Bang 4; lower damage than MCS, but faster
 
 ## Mechanics
 
@@ -55,7 +57,7 @@ Hammer's two central mechanics in Wilds are charging and offsets.
 ![Hammer charge-level glow indicators](/wilds/hammer/images/hammer-charge-indicators.webp)
 *Fig. 4.0A — Charge level indicated by the Hammer's glow.*
 
-Press <ControlDisplay control="X" /> + <ControlDisplay control="A" /> at an unreleased Charge 3 to initiate Mighty Charge.
+Press <ControlCombo name="both" /> at an unreleased Charge 3 to initiate Mighty Charge.
 
 ![Hunter holding an Upswing for an offset](/wilds/hammer/images/hammer-upswing-offset.webp)
 *Fig. 4.1A — Hunter holding an Upswing.*
@@ -66,13 +68,13 @@ Time any Upswing—standard, Spinning Bludgeon, Charged, or Mighty Charge—agai
 
 Hammer has three notable playstyles:
 
-- **Charge:** Focuses on <ControlDisplay control="ZR" />, landing Charge 3 and Mighty Charge attacks, and using a snipe or hit-and-run approach
+- **Charge:** Focuses on <ControlDisplay action="special_attack" />, landing Charge 3 and Mighty Charge attacks, and using a snipe or hit-and-run approach
 - **Triple Pound:** A riskier, offset-heavy style that weaves attacks between monster moves and offsets them whenever possible
 - **Spin:** An elemental style centered on Spinning Bludgeon
 
 ### Utility: Charge Step
 
-While charging, press <ControlDisplay control="A" />. Immediately after a dodge, press <ControlDisplay control="ZR" /> + <ControlDisplay control="A" />. Either input initiates a Charge Step, granting iframes while preserving any charge level you had built.
+While charging, press <ControlDisplay action="attack_secondary" />. Immediately after a dodge, press <ControlCombo name="specialSecondary" />. Either input initiates a Charge Step, granting iframes while preserving any charge level you had built.
 
 ## Optimal Combos
 
@@ -82,7 +84,7 @@ The highest-damage combo, reserved for KOs and long downs:
 
 Big Bang 1 → Big Bang 2 → Big Bang 3 → Big Bang 4 → Mighty Charge → Mighty Charge Slam
 
-<ControlDisplay control="A" /> → <ControlDisplay control="A" /> → <ControlDisplay control="A" /> → <ControlDisplay control="A" /> → <ControlDisplay control="ZR" /> + <ControlDisplay control="X" /> + <ControlDisplay control="A" /> → Charge → Release <ControlDisplay control="ZR" />
+<ControlCombo name="mightyCharge" />
 
 This delivers 491 MV of blunt damage. The animation is long, so Focus 3 is recommended if you plan to use it regularly.
 
@@ -92,7 +94,7 @@ When the opening is too short for Mighty Charge, or when maintaining Maximum Mig
 
 Big Bang 1 → Big Bang 2 → Big Bang 3 → Big Bang 4 → Big Bang Finisher
 
-<ControlDisplay control="A" /> → <ControlDisplay control="A" /> → <ControlDisplay control="A" /> → <ControlDisplay control="A" /> → <ControlDisplay control="A" />
+<ControlCombo name="bigBang" />
 
 At 437 MV, it falls slightly behind the previous combo, but it is much faster, does not require Focus, and is more forgiving in smaller windows. It can also chain into Triple Pound to threaten an offset.
 
@@ -102,7 +104,7 @@ Hammer's bread-and-butter combo:
 
 Overhead Smash 1 → Overhead Smash 2 → Upswing
 
-<ControlDisplay control="X" /> → <ControlDisplay control="X" /> → <ControlDisplay control="X" />
+<ControlCombo name="triplePrimary" />
 
 Its short execution time makes it a high-DPS combo. Because the last hit is an offset attack, use it to snipe the head or fish for offsets.
 
@@ -116,13 +118,13 @@ The primary elemental combo for monsters with a strong elemental weakness on the
 
 Any move → Spinning Bludgeon hits 1–5 → Spinning Bludgeon Upswing → Mighty Charge → Mighty Charge Upswing
 
-<ControlDisplay control="X" /> + <ControlDisplay control="A" /> → <ControlDisplay control="X" /> → <ControlDisplay control="ZR" /> + <ControlDisplay control="X" /> + <ControlDisplay control="A" />
+<ControlCombo name="spinCharge" />
 
 ## Advanced Player Tips
 
 ### Spinning Upswing
 
-Hold <ControlDisplay control="X" /> while spinning. This costs one tick but makes your hunter hold the Upswing as soon as it becomes available.
+<ControlCombo name="holdPrimary" /> while spinning. This costs one tick but makes your hunter hold the Upswing as soon as it becomes available.
 
 ### Offset Follow-up
 
@@ -130,7 +132,7 @@ After a successful offset, you can spin up to five times before the spinout. Pre
 
 ### Focus Strike
 
-During the Focus Strike spin, hold the Charge button to chain directly into Mighty Charge. If you do not hold it, the attack transitions into Overhead Smash and another Upswing route.
+During the Focus Strike spin, hold the Charge button (<ControlDisplay action="special_attack" />) to chain directly into Mighty Charge. If you do not hold it, the attack transitions into Overhead Smash and another Upswing route.
 
 ## Player-Skill Benchmarks
 

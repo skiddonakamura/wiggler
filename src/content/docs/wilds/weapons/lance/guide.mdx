@@ -1,0 +1,440 @@
+---
+title: "Lance — Gameplay Guide"
+description: "Lance — Gameplay Guide for Monster Hunter Wilds"
+publication:
+  status: available
+  sourceUrl: "https://mhlance.com/wilds"
+---
+import ControlSchemeSwitcher from '@components/ControlSchemeSwitcher.astro';
+import ControlDisplay from '@components/ControlDisplay.astro';
+import ControlCombo from '@components/ControlCombo.astro';
+
+> [Source](https://mhlance.com/wilds) · J9 and the Monster Hunter Lance community
+
+## Combos
+
+<ControlSchemeSwitcher />
+
+[Original section](https://mhlance.com/wilds/guides/combos)
+
+Combos are an essential part of lance gameplay in all Monster Hunter games. Lance typically allows three actions before resetting the combo tree. In Wilds specifically, we gain many new options to reset combos beyond the standard back hop or guard dash.
+
+#### Understanding Combo Mechanics
+
+Charge Counter adds an additional layer to lance's combo system, as its power increases depending on how far you are into the combo. In some situations, you might want to use a slower or less powerful attack just to reach the final red level of Charged Counter at the optimal time.
+
+While in focus mode (<ControlDisplay action="focus_mode" />), mid thrusts (<ControlDisplay action="attack_primary" />) allow you to strafe in all four directions, enabling small movement adjustments while attacking. High thrusts let you turn in any direction and reach higher targets, which is sometimes required to properly hit monster hitzones.
+
+#### Neutral
+
+With the august balance update, we saw massive buffs to the the wide sweep, both a raw and elemental damage increase, and when you perform it as the second attack in your combo, the third poke will come out way faster.
+
+This makes it pretty much one of lance's best dps options in terms of damage outside of counters.
+
+In neutral, you want to fit in as many wide sweeps as possible due to their high damage. However, the wide sweep is slow and commits you to the animation, so you can't use it recklessly. Learning which openings allow for a wide sweep becomes essential: Maybe after a power clash, maybe after the monster does attack X there's a long opening...
+
+On the other hand, you also want to maximize the number of red Charged Counters you can pull off. So sometimes it's worth sacrificing a wide sweep if it allows you to reach red counter in time. It all comes down to experience and over time you'll learn these openings and how to maximize your damage output. In the end most of lance's damage comes from counters and the combos are a way to help set them up.
+
+### Bread and Butter Combos
+
+All possible combos in Wilds perform similarly, but here's the ones that stand out and their variations.
+
+#### Mid Thrust Wide Sweep
+
+With the buffs to the triple thrust finisher in Title Update 4, looping <code>Mid Thrust -&gt; Wide Sweep -&gt; Mid Thrust -&gt; Triple Thrust</code> has become the highest damage combo overall.
+
+#### MT Wide Sweep MT Triple Thrust
+
+Hybrid Damage
+
+**Motion Value** · 233 · 49.2/s
+
+**Element Mod** · 8.1 · 1.7/s
+
+**Sharpness** · 4 · 0.8/s
+
+**Duration** · 4.7 · 1.0s
+
+<video class="guide-video" width="480" height="270" controls playsinline preload="none" src="/wilds/lance/images/j9-mt-sweep-mt-triple.mp4" poster="/wilds/lance/images/j9-mt-sweep-mt-triple.webp" aria-label="Lance thrust combo demonstration"></video>
+
+STRENGTHS
+
+- Deals very good raw and element damage
+
+- Low sharpness consumption
+
+CONSIDERATIONS
+
+- The wide sweep requires bigger commitment and is harder to aim
+
+INPUTS
+
+<ControlCombo name="sweepLoop" />
+
+If you are at a distance to the monster, you can always start the combo with a leaping thrust instead of the first mid thrust. The leaping thrust is slower and slightly less damage, but it allows you to quickly close the distance while also dealing damage.
+
+#### Leaping Thrust into Sweep MT Triple Thrust
+
+<video class="guide-video" width="480" height="270" controls playsinline preload="none" src="/wilds/lance/images/j9-lt-sweep-mt-triple.mp4" poster="/wilds/lance/images/j9-lt-sweep-mt-triple.webp" aria-label="Leaping Thrust into Sweep MT Triple Thrust"></video>
+
+Uth Duna lost the veil and topples, we follow up with a Leaping Thrust and transition into a Wide Sweep Mid Thrust, followed by a Triple Thrust.
+
+If you need to rotate by quite a large angle or the monster's weakspot is high up, use high thrusts instead of mid thrusts. Performing this combo with high thrusts is slightly weaker (1-2%) and slower (less reactive + longer to reach red CC) but it has its advantages and niche use cases.
+
+<b>Quick Summary</b>Mid Thrust → Wide Sweep → Mid Thrust → Triple Thrust is the highest damage loop. You can replace the first Mid Thrust with a Leaping Thrust for gap closing or a High Thrust to reach higher up for slightly less damage.
+
+#### Mid Thrust Spam (Corrupted Mantle)
+
+When using the corrupted mantle, we get additional damage ticks on mid thrusts and triple thrusts. The additional damage from corrupted mantle is so significant, it's worth leaving out the wide sweep entirely and just looping mid thrusts and triple thrusts.
+
+#### Triple Mid Thrust into Triple Thrust
+
+Elemental FocusedEasy to ExecuteShort Window
+
+**Motion Value** · 179 · 46.7/s
+
+**Element Mod** · 7.9 · 2.1/s
+
+**Sharpness** · 4 · 1.0/s
+
+**Duration** · 3.8 · 1.0s
+
+<video class="guide-video" width="480" height="270" controls playsinline preload="none" src="/wilds/lance/images/j9-mt-spam.mp4" poster="/wilds/lance/images/j9-mt-spam.webp" aria-label="Lance thrust combo demonstration"></video>
+
+STRENGTHS
+
+- Fastest combo to stack Charge Counter
+
+- Very high elemental damage and easy to execute
+
+- Good for positioning due to strafing
+
+CONSIDERATIONS
+
+- Lower damage
+
+- Consumes slightly more sharpness than other combos
+
+INPUTS
+
+<ControlCombo name="fourPrimary" />
+
+The true power of this combo doesn't come from raw damage, but from its reaction speed, repositioning ability, and being the fastest way to reach red Charged Counter.
+
+Against aggressive monsters where wide sweeps don't fit cleanly, mid thrust spam keeps you safe while still building toward red Charged Counter. It's also useful when you need to strafe slightly to stay on a weakspot, or when you want to end your chain with a counter rather than committing to a slower finisher.
+
+<b>Advanced Tip:</b>Strafing the third mid thrust is slightly slower than not strafing, so the optimal combo is something like: strafe left poke, strafe right poke, neutral poke, then triple thrust. However, this damage difference is very very small.
+
+## Counters
+
+[Original section](https://mhlance.com/wilds/guides/counters)
+
+Wilds introduced a arsenal of new defensive options that fundamentally change how Lance approaches combat. Each guard and counter technique serves distinct purposes, offering different levels of protection, damage potential, and follow-up opportunities. Mastering these tools transforms Lance from a simple poke-and-block weapon into a sophisticated counter-attacking powerhouse.
+
+### Charged Counter (CC)
+
+<ControlCombo name="holdSecondary" /> to charge. Charged Counter is Lance's most powerful new tool: a counter that completely negates all damage and grows stronger the higher the charge level is.
+
+Each attack in your three-hit combo sequence increases your starting charge level. Starting from neutral gives you level 0 (briefly), after one attack you begin at level 1, after two attacks you start at level 2, and after three attacks you immediately reach the maximum level 3 charge. Each level is represented by a different color and
+
+- 1️⃣
+
+Level 1 Charge Counter deals 20% more damage (white)
+
+- 2️⃣
+
+Level 2 Charge Counter deals 40% more damage (yellow)
+
+- 3️⃣
+
+Level 3 Charge Counter deals 70% more damage (red)
+
+#### Charge Counter Transitions
+
+<video class="guide-video" width="480" height="270" controls playsinline preload="none" src="/wilds/lance/images/j9-charged-counter-2.mp4" poster="/wilds/lance/images/j9-charged-counter-2.webp" aria-label="Charge Counter Transitions"></video>
+
+This is a clip of Arch Tempered Uth Duna, where the hunter keeps stacking up to red level with 3 pokes, then performs a max level charged counter, aligning perfectly with the monster's attack pattern.
+
+While you can manually charge from any level to increase damage further, this rarely proves worthwhile in practice as it's faster to simply perform additional pokes to reach the desired charge level.
+
+#### The Counter Mechanism
+
+To successfully perform a Charged Counter you need to release it just before an attack connects. This precise timing triggers a counter that grants i-frames, negating all damage regardless of your guard skill investment. Even attacks that normally require Guard Up become completely "blockable" through this counter window.
+
+Successfully countering an attack delivers two damage instances instead of one, dramatically increasing the total damage output. Combined with the charge level multipliers, a successful red-level counter represents some of the highest damage attacks Lance can perform.
+
+Funnily enough, even though you i-frame through the attack (not block it), it still procs the Offensive Guard skill, making this one of the best counters in the game, especially if used at yellow or red charge level.
+
+#### The true power of the Charged Counter
+
+<video class="guide-video" width="480" height="270" controls playsinline preload="none" src="/wilds/lance/images/j9-charged-counter.mp4" poster="/wilds/lance/images/j9-charged-counter.webp" aria-label="The true power of the Charged Counter"></video>
+
+We transition into a charged counter from the mid-thrust combo, countering Lagiacrus's big AOE thunder attack. This attack actually has 3 hitboxes, but a well timed Charged Counter allows us to negate all of them. We stand still for a bit, until after all hitboxes have passed, before we start poking again.
+
+Charged Counter also has this unique property, that if you counter a multi-hit attack, like Zoh Shia's Flame Breath or the Lagiacrus's Thunder AOE, for as long as you don't press any buttons (including move stick) afterwards, you'll ignore all future hitboxes of that attack. This is very useful, as it allows you to just wait out some longer multi-hit attacks that would otherwise chip you to death.
+
+#### Counter Chaining
+
+You can even chain charged counters together, but the timing is a bit tricky: input the next counter after both damage numbers appear and the lance begins retracting toward neutral position. If you press too early, you will just perform a high thrust, too late and you might not be in time to counter the next attack.
+
+This technique allows back-to-back counters against certain monster attack patterns, though it requires good knowledge of attack timings.
+
+### Perfect Guard (PeG)
+
+Perfect Guard is performed by pressing <ControlDisplay action="special_attack" /> right before the monster hits you. If done right, you will see a white flash and the counter shield attack deals increased damage and KO. Additionally, all follow up attacks are significantly stronger.
+
+For the follow up attacks, you have three different options:
+
+- ⚡
+
+Return Thrust
+
+A very quick thrust that deals medium damage, but allows you to attack or block again immediately. In most cases, this is what you want to use, as it allows you to chain perfect block on very quick attacks while still squeezing in some damage.
+
+- 💥
+
+Retribution Thrust
+
+A slow attack where you jump back and then thrust forward, dealing good damage with the option to follow up with a dash attack. This makes it a really good option for situations where you actually have the time to perform it and the dash attack.
+
+- 💸
+
+Payback Thrust
+
+A slow attack where you jump forward and thrust upwards, dealing mediocre damage. This is option honestly doesn't see much use, as the damage and speed are bad so you usually wanna choose between the first two options.
+
+#### Perfect Guard Chain
+
+<video class="guide-video" width="480" height="270" controls playsinline preload="none" src="/wilds/lance/images/j9-perfect-guard.mp4" poster="/wilds/lance/images/j9-perfect-guard.webp" aria-label="Perfect Guard Chain"></video>
+
+Nu Udra has a very quick attack chain, where the first attack has enough time to perform a charged counter on it, on the second attack we do a perfect guard and because the third attack is very quick, we follow up with a return thrust into another perfect guard. The final attack leaves Nu Udra open so we can perform a Retribution Thrust out of the perfect guard.
+
+#### When to choose Perfect Guard?
+
+Perfect Guard functions best as a defensive safety net rather than your primary defensive option. While Charged Counter and Grand Retribution Thrust typically offer superior damage and utility, Perfect Guard shines in some situations:
+
+- 🔄
+
+Multi-hit attacks or fast attack Chains that Charged Counter struggles to handle
+
+- ⏱️
+
+Panic situations where you lack time to charge a counter
+
+So think of the perfect guard as a last resort option, a panic button.
+
+#### Guard Skill Interactions
+
+So when you compare blocking attacks with guard level 0, using normal block and perfect guard, you will notice that the perfect guard results in less chip damage and faster recovery. This is because perfect guard has some built in levels of guard. Unfortunately, this seems to be fixed though, and does not scale with the guard skill, meaning that you can't improve the perfect guard knockback or chip damage with guard skills.
+
+So no matter if you have guard level 0 or 3, it seems you always take the same amount of knockback and chip damage, when using perfect guard, completely ignoring the guard level, which is a very weird game design choice, basically making it impossible to improve the knockback and lag you take on strong attacks, when using perfect guard.
+
+### Power Guard (PoG)
+
+Power Guard returns from previous games with a new hidden meter mechanic. For Power Guard, hold <ControlDisplay action="special_attack" /> and press <ControlDisplay action="attack_secondary" /> to enter a stance with a 360-degree guard angle. J9 also describes holding dodge (<ControlDisplay action="evade" />) while blocking or charging a counter.
+
+The stance offers several defensive advantages: it allows blocking attacks from all directions, and the continuous stamina drain system allows indefinite blocking as long as stamina remains available. This makes Power Guard excellent for handling complex multi-hit combinations or attacks from multiple angles.
+
+However, Power Guard increases chip damage compared to normal blocking, creating a trade-off for better stamina management and stronger follow ups at the cost of taking more damage. Unlike Iceborne, Wilds does not have the automatic Guard Up effect, so unblockable attacks remain unblockable regardless of Power Guard duration.
+
+#### Grand Retribution Thrust (GRT)
+
+Power Guard's primary value lies in it's strong follow ups and new level mechanic, allowing access to Grand Retribution Thrust, Lance's highest-damage attack when conditions align properly. Blocking any attack while in Power Guard fills a hidden meter visible through your lance's glow intensity.
+
+#### Grand Retribution Thrust
+
+<video class="guide-video" width="480" height="270" controls playsinline preload="none" src="/wilds/lance/images/j9-grt.mp4" poster="/wilds/lance/images/j9-grt.webp" aria-label="Grand Retribution Thrust"></video>
+
+Versus Rey Dau, when he does the double wing attack, you can Charge Counter the first one, then you could do another CC on the second one, but since your combo will be max at level 1 (giving you a low damage CC), you can also do a GRT with guaranteed orange level, dealing slightly more damage and being able to punish the wide opening with a triple thrust or a dash attack immediately after.
+
+Grand Retribution Thrust executes as a backward leap followed by a devastating forward thrust dealing three damage ticks instead of the typical two. A GRT at red level is the highest damage attack Lance can perform, surpassing even the Charged Counter.
+
+GRT isn't the only follow up from Power Guard, there's also other follow-up attacks like Leaping Thrust. In some situations, this boosted leaping thrust can also be a valid option as it's very quick, deals good damage, and closes quite a bit of distance.
+
+The meter progression affects follow up attack damage significantly:
+
+- ⬜
+
+White
+
+minimum you need to perform the Grand Retribution Thrust. Blocking any attack will at least give you this level. It buffs attacks by 10%
+
+- 🟧
+
+Orange
+
+Boosts the damage of follow up attacks by 30%.
+
+- 🟥
+
+Red
+
+Boosts the damage of follow up attacks by 70%.
+
+the level buff only applies to the raw damage part. Element attack does not get boosted.
+
+#### When to use Power Guard and GRT?
+
+Despite its damage potential, GRT carries several practical limitations that prevent it from replacing Charged Counter as the primary Counter option:
+
+- It is slower requiring a longer opening to perform, especially if you want to use its full potential and follow up with the dash attack.
+
+- It requires you to block a strong attack so you can get to red level immediately. Blocking a strong attack often means you will take a lot of chip damage and knockback.
+
+- To prevent chip damage and knockback, you can slot in guard levels, but this means most likely you need to sacrifice other skills you would use otherwise
+
+- Power Guard drains stamina continuously, meaning skills like max might turn off, making you uptime worse.
+
+- Because you are in power guard, its impossible to proc offensive guard, meaning you will not get the damage boost from it unless it's already active
+
+But even with all these downsides, there's still some use cases. First of all, many monsters have roars that for some reason just give you a free red level, in many situations it's also better than doing a charged counter on no combo and you know you get orange or red on the GRT. Additionally, there's an advanced trick (covered in the next section) to increase the range, allowing you to punish attacks you otherwise couldn't reach.
+
+Especially with the august balance patch, increasing GRT damage and reducing power guard chip damage, make this move a lot more viable than before.
+
+So to summarize, Power Guard and Grand Retribution Thrust are good when you have no charge level for a charged counter and you know you can get a red level buff on the power guard. It can also be used for gap closing, as charged counter is very stationary.
+
+#### GRT Jump Tech
+
+Let's look at how to get even more out of GRT: as we learned when performing the Grand Retribution Thrust, you will jump back before jumping forward with a thrust. Now there's a really cool tech where you can combine these two movements into the same direction, allowing you to close even larger gaps and dealing massive damage in the process.
+
+To perform the GRT Jump Tech you want to:
+
+- 🚪
+
+Exit Focus Mode, face away from your target (hold stick backward), begin charging a counter
+
+- ⚡
+
+Enter Power Guard just before impact, then input GRT after blocking
+
+- Re-enable Focus Mode during the backward leap, aiming toward the monster to redirect the forward thrust
+
+#### Styling on Monsters with GRT Jump Tech
+
+<video class="guide-video" width="480" height="270" controls playsinline preload="none" src="/wilds/lance/images/j9-reverse-grt-long.mp4" poster="/wilds/lance/images/j9-reverse-grt-long.webp" aria-label="Styling on Monsters with GRT Jump Tech"></video>
+
+We can see two use cases of the GRT Jump Tech against Mizutsune here. In the first case, both a Charged Counter or a GRT facing the monster don't have enough range to punish. In the second scenario using the GRT Jump Tech allows us to get and punish on the head hitzone instead of being stuck on the tail or body.
+
+This technique is quite complicated and takes some practice to get right, but once you master it, it will open up a way to punish certain attacks harder than ever before + you will look really cool doing it.
+
+### Guard Dash (GD)
+
+Guard Dash is also back in this game, but because of the triple thrust finisher and the nerf of leaping thrust, it barely sees any use.
+
+Even when you want to use it as a gap closer (like you do in up some older games) you now have better options, as you can perform a leaping thrust out of neutral, by pressing both poke buttons (<ControlCombo name="both" />) at the same time. Most of the time (thanks to the august balance patch) this distance is more than enough, making you deal damage and not lose stamina for max migh on top of closing the distance.
+
+## Focus Mode
+
+[Original section](https://mhlance.com/wilds/guides/focus-mode)
+
+Focus Mode is a new mechanic in Wilds that lets you aim your attacks and guards more precisely by turning your character toward wherever your camera is facing. While it's active, your camera zooms in and your character always faces the camera direction, letting you block attacks from any angle and adjust positioning mid-combo.
+
+### why is focus mode op?
+
+In older Monster Hunter games, once you started a combo like the triple poke, your direction was locked in. If you mispositioned, you'd need to hop or wait to reset before you could aim properly again. Focus Mode changes this completely by letting you turn your character significantly while performing combos, and even move a little bit.
+
+High Thrusts (<ControlDisplay action="attack_secondary" />) let you turn into any direction mid-combo, while Mid Thrusts let you strafe into any of the four directions. This means you can make small position and angle adjustments without stopping your combo, making positioning much less critical since you can always adjust, or sometimes even avoid attacks by moving mid-combo. It's incredibly powerful because positioning, which was always a major skill expression factor in previous games, becomes much more forgiving.
+
+- 🎯
+
+Adjust position and angle during any combo without canceling
+
+- 🛡️
+
+Turn to block attacks from any direction regardless of starting position
+
+- ⚡
+
+Recover from positioning mistakes without losing offensive pressure
+
+The downside is that your camera is slightly zoomed in, you don't have access to all items and it makes the game feel more like a hack-and-slash since you can constantly attack while repositioning, rather than the deliberate positioning game Monster Hunter traditionally requires.
+
+### toggle vs hold
+
+The default Focus Mode controls are pretty awkward since you need to hold multiple buttons, often requiring claw grip on controller or uncomfortable hand positions on PC. But since there's really no downside to Focus Mode except the zoom and needing to disable it for sheathing/using certain items, why not just stay in Focus Mode for the entire fight?
+
+![Focus Mode Settings](/wilds/lance/images/j9-focus-mode-settings.D6E-ReE2_2bkCbx.webp)
+
+To make this easier, you can change the Focus Mode controls to a toggle instead of a hold. This way, you can just press the button to enter Focus Mode and press it again to exit, without needing to hold it down.
+
+<code>Settings → Keyboard/Controller Configuration → All Melee Weapons → "Focus Mode/Aim Slinger Hold" to a button of your choice</code>
+
+Now you can just press the button when engaging a monster and press it again to turn it off when you want to sheathe. Much cleaner and lets you actually use Focus Mode without hand cramps.
+
+### wounds and weakspots
+
+With the addition of focus mode we also got a new wound system. When you repeatedly hit the same monster part, it eventually gets wounded. In Focus Mode, wounds are super easy to spot since they're highlighted in red (or blue for tempered wounds), giving you another reason to stay in Focus Mode most of the time.
+
+- Wounded parts take increased damage until destroyed
+
+- Some wounds cause flinches or topples when destroyed (like leg trips)
+
+- Blue wounds on tempered monsters always cause free topples
+
+- Skills like Weakness Exploit and Flayer synergize with wounds
+
+Preparing and destroying wounds is a very important part of optimal gameplay, since it lets you play much more aggressively by constantly getting flinches and free topples.
+
+![Wounds on a Arkveld](/wilds/lance/images/j9-wounds.DC5ypMsj_ZHGzC0.webp)
+
+While we are in Focus Mode, we can easily spot open wounds as they are higlighted with red glows. In the Image we can see Arkveld with 2 open wounds on his wing arm.
+
+The extra blue wounds on tempered monsters that always result in free topples actually make some fights easier than their regular counterparts, since they make the monster fall on the ground even more.
+
+### Focus Strike
+
+While in Focus Mode, you can perform Focus Strikes on wounded parts that instantly destroy the wound and deal significant damage. They can even cancel some monster attacks, lock them in place (looking at you switch axe) or just give free flinches.
+
+#### Focus Strike in Action
+
+<video class="guide-video" width="480" height="270" controls playsinline preload="none" src="/wilds/lance/images/j9-focus-strike.mp4" poster="/wilds/lance/images/j9-focus-strike.webp" aria-label="Focus Strike in Action"></video>
+
+We can see a bunch of open wounds on the Chatacabara. Right after it recovers from a long attack, we perform a Focus Strike on the face.
+
+After the Focus Strike, often the monster ends up at a distance, so you usally want to follow up with a leaping thrust. In the clip we somehow open a blue tempered wound on the arm and pop it, resulting in a topple.
+
+Lance's Focus Strike (<ControlCombo name="focusStrike" />) is a shield bash that triggers a long charge attack when it connects with a wound. The charge looks cool but is actually pretty wonky and often makes you miss the wounded part with the finisher.
+
+#### The Cancel Trick
+
+The best way to use the Focus Strike is to: immediately cancel the charge attack by pressing <ControlDisplay action="focus_strike" /> again. This gives you a quick thrust that's much easier to land on the wounded part and deals better DPS than the full animation.
+
+#### Temporary Monster Weakpoints
+
+Certain special monster attacks create temporary weakpoints that appear with the same red highlight as wounds. These include attacks like Uth Duna's jump, Rey Dau's big thunder explosion, and more.
+
+You can use Focus Strikes on these temporary weakpoints to deal bonus damage. If you successfully destroy them, they deal additional damage and go on cooldown. If you don't destroy them in time, they disappear after a short duration.
+
+#### Taking Advantage of Temporary Weakpoints
+
+<video class="guide-video" width="480" height="270" controls playsinline preload="none" src="/wilds/lance/images/j9-weakpoint.mp4" poster="/wilds/lance/images/j9-weakpoint.webp" aria-label="Taking Advantage of Temporary Weakpoints"></video>
+
+Gravios is a monster that leaves a lot of temporary weakpoints. One example is the fire beam showin in the clip, where after the beam ends, the head glows red temporarily and allows for a Focus Strike. Against this certain attack, performing a successful Focus Strike even ends in a free down of the monster.
+
+As you can see we use the Cancel Trick to quickly get the topple.
+
+Depending on how long the fight lasts, these temporary weakpoints may become available again once their cooldown expires, and the attack is used again.
+
+### power clash
+
+A Power Clash is a special interaction that some weapons with perfect guard mechanics can perform. Essentially, it's a forced clash, where you need to spam the guard button to win the clash. If you win, you will deal a high damage finisher and knock the monster back slightly.
+
+Just like not all weapons have this interaction, not all monsters can be power clashed. There's only a few of them, and even then only a limited selection of attacks can start the interaction. For example, Arkveld never triggers the Power Clash when chargin through you, it's always the follow up chain slam attack that does.
+
+If you performed a Power Clash, it will go on cooldown (the CD depends on the monster) before it can be provoked again.
+
+#### Eat my Shield
+
+<video class="guide-video" width="480" height="270" controls playsinline preload="none" src="/wilds/lance/images/j9-power-clash.mp4" poster="/wilds/lance/images/j9-power-clash.webp" aria-label="Eat my Shield"></video>
+
+In this clip we can see a successful Power Clash after we Perfect Guard Uth Duna's quick bite attack. Since we are left at a distance, we follow up with a Leaping Thrust.
+
+There's a few armor skills that interact with Power Clash, like Binding Counter from Jin Dahaad. Other than that, Power Clash is not really a good damage mechanic (it's like a forced DPS loss), but since you will perfect guard from time to time, you get forced to do it anyway. In multiplayer, Power Clash can be a nice opener for your teammates to deal some damage, while the monster is clashing with you.
+
+## Arcah’s earlier Lance diagrams
+
+These images predate the AT Arkveld builds. Use them for input sequences. Their patch version is unspecified.
+
+[![Basic Lance combos](/wilds/lance/images/arcah-9jEgge5.png)](https://imgur.com/9jEgge5)
+
+[![Perfect Guard followups](/wilds/lance/images/arcah-alQvVVi.png)](https://imgur.com/alQvVVi)

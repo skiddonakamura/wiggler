@@ -3,6 +3,7 @@ title: "Switch Axe - Progression"
 description: "Switch Axe progression sets for Monster Hunter Wilds"
 publication:
   status: available
+  sourceUrl: "https://wiggler.pet/wilds/progression/switch_axe"
 ---
 ![Switch Axe Progression](/wilds/switch_axe/images/switch_axe_progression_intro.webp)
 
@@ -88,3 +89,5 @@ Despite the nerfs to Crit, it's not only the best direction to build a set, it's
 ![Wilds HR40 Switch Axe Set](/wilds/switch_axe/images/switch_axe7.webp)
 
 From here, consider following the Endgame Guide via the Side Menu or the buttons on the bottom of the page.
+
+[Original progression guide by Sasch](https://wiggler.pet/wilds/progression/switch_axe)
